@@ -201,11 +201,11 @@
     <div class="section-intro">
       <span class="label reveal">// 01 · Foundations</span>
       <h2 class="reveal d1">Built on infrastructure that's <span class="coral">already certified.</span></h2>
-      <p class="lead reveal d2">Quarri runs on AWS cloud infrastructure and an isolated, SOC 2 Type II certified data platform, and connects to Anthropic's Claude for reasoning. We inherit their compliance and add tenant isolation on top.</p>
+      <p class="lead reveal d2">Quarri's application runs on Fly.io, your data sits in an isolated, SOC 2 Type II certified data platform on AWS, and Quarri connects to Anthropic's Claude for reasoning. We inherit their compliance and add tenant isolation on top.</p>
     </div>
     <div class="prob-grid reveal d2">
-      <div class="prob"><span class="pn">// Cloud infrastructure</span><h3>AWS</h3><p>Multi-AZ deployment in US or EU regions. SOC 2, ISO 27001 and FedRAMP certified. You choose the region; your data never leaves it.</p></div>
-      <div class="prob"><span class="pn">// Data platform</span><h3>Isolated by design</h3><p>A SOC 2 Type II certified data platform with database-per-customer isolation at the platform level, physically separated, OAuth-bound, encrypted at rest with AES-256.</p></div>
+      <div class="prob"><span class="pn">// Application hosting</span><h3>Fly.io</h3><p>Application servers on Fly.io, SOC 2 Type II audited, on hardware in ISO 27001-certified data centres. Hosted in US East, or in the EU under an Enterprise agreement.</p></div>
+      <div class="prob"><span class="pn">// Data platform</span><h3>Isolated by design</h3><p>A SOC 2 Type II certified data platform on AWS with database-per-customer isolation at the platform level, physically separated, OAuth-bound, encrypted at rest with AES-256.</p></div>
       <div class="prob"><span class="pn">// AI integration</span><h3>Anthropic Claude</h3><p>Used for reasoning over your data via Quarri's tools. Customer data is never used to train models, under Anthropic's enterprise data terms.</p></div>
     </div>
   </div>
@@ -312,7 +312,7 @@
       <div class="promise"><span class="pnum">01</span><h3>No PII or PHI storage</h3><p>Quarri does not store personally identifiable or protected health information. Data scope is contractual.</p></div>
       <div class="promise"><span class="pnum">02</span><h3>No model training</h3><p>Customer data is never used to train Quarri's models, nor passed to Anthropic for training under our enterprise terms.</p></div>
       <div class="promise"><span class="pnum">03</span><h3>No cross-tenant access</h3><p>No application or API path exists to read another customer's data. Isolation is enforced below the application layer.</p></div>
-      <div class="promise"><span class="pnum">04</span><h3>No user-injected code</h3><p>Users cannot directly inject or execute code. Pipelines are generated only by controlled agents running in subprocess isolation.</p></div>
+      <div class="promise"><span class="pnum">04</span><h3>Code runs sandboxed</h3><p>Scripts, whether an agent or your team writes them, run in a sandbox with your workspace's own credentials and an allowlist for outbound connections.</p></div>
     </div>
   </div>
 </section>
