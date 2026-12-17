@@ -327,3 +327,7 @@ p{ text-wrap:pretty }
   .footer-top{ grid-template-columns:1fr 1fr; gap:30px 24px } .footer-top > div:first-child, .footer-top > div:last-child{ grid-column:1 / -1 }
   .footer-top > div:last-child ul{ display:block; columns:2; column-gap:24px } footer li{ break-inside:avoid } footer li a{ display:inline-block; padding:5px 0 }
 }
+
+/* Homepage hero: the one line nobody should miss, on its own line above the buttons (Theo, 17 Dec 2026) */
+.lead .must{ display:table; margin-top:.75em; color:#fff; font-weight:500; white-space:nowrap;
+  text-decoration:underline; text-decoration-color:var(--coral); text-decoration-thickness:2px; text-underline-offset:.24em }
