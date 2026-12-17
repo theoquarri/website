@@ -18,6 +18,7 @@
   });
   const THEMES = {
     forest: { bg: "#102a1c", a: "#f7f6f3", b: "#a8bdae", cut: "#da7756", line: "#102a1c", g1: "#1a3927", g2: "#163222", rule: "#48604f" },
+    deep: { bg: "#0b1f14", a: "#f7f6f3", b: "#a8bdae", cut: "#da7756", line: "#0b1f14", g1: "#152f20", g2: "#11281a", rule: "#3d5446" }, // the site footer's green
     bone: { bg: "#f7f6f3", a: "#111111", b: "#555555", cut: "#da7756", line: "#111111", g1: "#e5e4e0", g2: "#edece8", rule: "#bdb9ae" },
   };
   const T = Math.tan(Math.PI / 6), C30 = Math.cos(Math.PI / 6), DEG = Math.PI / 180;
@@ -199,7 +200,7 @@
   var el = document.querySelector("[data-stump]");
   if (!el || !("IntersectionObserver" in window) || matchMedia("(prefers-reduced-motion:reduce)").matches) return;
   var END = 3.6, at = 0, seen = false, last = 0, raf = 0;
-  function draw() { var r = el.getBoundingClientRect(); if (r.height) el.innerHTML = QuarriStump.scene(at, { id: "sr", h: 1000, w: Math.max(760, 1000 * r.width / r.height) }); }
+  function draw() { var r = el.getBoundingClientRect(); if (r.height) el.innerHTML = QuarriStump.scene(at, { id: "sr", theme: "deep", h: 1000, w: Math.max(760, 1000 * r.width / r.height) }); }
   function tick(now) {
     if (last) at += Math.min(0.1, (now - last) / 1000); last = now;
     if (at >= END) { at = QuarriStump.DUR; draw(); io.disconnect(); return; }

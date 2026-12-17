@@ -757,7 +757,7 @@ html:not(.js) .gdoc,html:not(.js) .glass,html:not(.js) .arrow2{opacity:1!importa
 @media(max-width:400px){.qs-win .po{font-size:.92em}}
 
 /* Homepage closing call to action: copy left, the tree that becomes the logo right (assets/stump.js) */
-.cta-stump{background:var(--forest);padding-block:36px;overflow:hidden}
+.cta-stump{background:var(--forest-2);padding-block:36px;overflow:hidden}
 .cta-stump .container{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:clamp(20px,3vw,48px)}
 .cta-stump h2.display{font-size:var(--t-h2)!important}
 .cta-stump .lead{margin-top:22px;max-width:40ch;color:var(--on-forest);text-wrap:balance}
