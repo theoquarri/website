@@ -895,7 +895,7 @@
 }
 .cs-value .v-t{ font-size:15px; color:var(--ink-2); line-height:1.62 }
 
-/* --- Customer voice. Attribution is anonymised by policy, so the oversized
+/* --- Customer voice. The oversized
        opening mark is what tells a reader this is speech rather than
        narration. Stacked quotes get real separation. --- */
 .cs-quote{
@@ -1923,7 +1923,7 @@ p.cap::before{
 
 /* -- Gutter ink, used by the grain and the gutter rules ------------------ */
 :root{
-  --bpr:   rgba(17,17,17,.30);
+  --bpr:   rgba(17,17,17,.13);
   --bpr-d: rgba(255,255,255,.20);
 }
 
@@ -2590,3 +2590,32 @@ details.faq-q .faq-a{padding:0 0 clamp(22px,2.6vw,30px) 28px}
   .cs-flow .cf-grid > .wf-panel svg :is(.mono-s, .mono-g, .mono-r){ font-size:9.5px; letter-spacing:-.03em }
   .cs-flow .cf-grid > .wf-panel svg .mono-w{ font-size:9.9px; letter-spacing:-.03em }
 }
+
+/* Escape closes a menu (UAT D-8) */
+@media (min-width:1081px){ .nav-group.esc .nav-pop{ opacity:0 !important; visibility:hidden !important } }
+/* a link to one question stops below the menu bar (UAT D-6) */
+details.faq-q{ scroll-margin-top:92px }
+
+/* ---- PHONES (Opus visual test, 15 Dec 2026) ---- */
+.art-hero .meta{ color:#fff } .art-hero::after{ background:linear-gradient(180deg,rgba(8,20,13,.2),rgba(8,20,13,.62) 45%,rgba(8,20,13,.9)) }
+.err-code, .cs-metrics .m-n, .cs-value .v-n{ font-family:var(--font); font-weight:300; letter-spacing:-.03em } .cs-metrics .m-n{ font-size:clamp(26px,2.8vw,34px) }
+.conveyor{ scroll-padding-left:max(var(--gutter), calc(50vw - var(--content)/2)) }
+@media (max-width:760px){
+  .art-fig{ overflow-x:auto; -webkit-overflow-scrolling:touch; padding-bottom:6px }
+  .art-fig svg{ min-width:660px }
+  .art-fig::before{ content:"Swipe to see the whole diagram"; display:block; position:sticky; left:0; width:max-content; font-size:13.5px; color:#c25a37; margin-bottom:10px }
+  .art-fig figcaption{ position:sticky; left:0; width:calc(100vw - 2*var(--gutter)) }
+  .modrow:has(.sched-shell){ display:flex; flex-direction:column; gap:0 } .modrow:has(.sched-shell) .mr-copy{ display:contents }
+  .modrow:has(.sched-shell) .mr-vis{ order:1; width:100%; margin:26px 0 30px } .modrow:has(.sched-shell) .expect{ order:2 } .modrow:has(.sched-shell) .faq-inline{ order:3 }
+}
+@media (max-width:900px){
+  .fstats{ display:block !important; padding-top:6px !important } .fstats > div{ display:block !important; padding:15px 0; border-bottom:1px solid rgba(255,255,255,.12) } .fstats > div:last-child{ border-bottom:0 }
+  .fstats b, .fstats span{ display:block; padding:0 !important; border:0 !important } .fstats span{ margin-top:4px }
+}
+@media (max-width:520px){ .fhead img{ width:96px !important; height:96px !important } }
+/* simple bar charts: on a phone the svg is swapped for bars that fit the screen */
+.art-bars{display:none}
+@media(max-width:700px){.art-fig.fits{overflow:visible}.art-fig.fits::before,.art-fig.fits svg{display:none}.art-fig.fits .art-bars{display:block}.art-fig.fits figcaption{position:static;width:auto}
+.art-bars b{display:block;font-weight:500;font-size:18px;line-height:1.3;color:var(--ink)}.art-bars small{display:block;font-size:15px;color:var(--ink-3);margin-top:2px}.art-bars .abk{display:flex;flex-wrap:wrap;gap:4px 18px;margin-top:10px;font-size:15px;color:var(--ink-2)}.art-bars .abk i{display:inline-block;width:12px;height:12px;margin-right:7px}
+.art-bars .abr{margin-top:18px}.art-bars .abr > span{display:block;font-size:16px;color:var(--ink)}.art-bars .abr > span em{font-style:normal;color:var(--ink-3)}.art-bars .abv{display:flex;align-items:center;gap:10px;margin-top:6px;font-size:16px;font-weight:500;white-space:nowrap}.art-bars .abv u{flex:1;display:flex;height:16px;text-decoration:none}.art-bars .abv u i{display:block;height:100%}.art-bars .abv > span{min-width:4.2em;text-align:right}.art-bars .abn{margin-top:16px;font-size:15px;color:var(--ink-2)}}
+@media(max-width:1100px){html.menu-open,html.menu-open body{overflow:hidden}}

@@ -35,8 +35,9 @@
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap"></noscript>
-<link rel="stylesheet" href="../styles.css?v=153">
-<link rel="stylesheet" href="../components.css?v=153">
+<link rel="stylesheet" href="../styles.css?v=245">
+<link rel="stylesheet" href="../components.css?v=245">
+<meta name="quarri-modified" content="2026-12-17">
 <meta name="quarri-corpus" content="article">
 <meta name="quarri-section" content="Public timber and lumber data">
 <meta name="quarri-section-url" content="https://quarri.ai/insights/public-timber-and-lumber-data.html">
@@ -46,6 +47,7 @@
 <meta name="quarri-hero" content="https://quarri.ai/images/opt/lumber-pack-yard.webp">
 <meta name="quarri-hero-alt" content="A yard of banded lumber packs under overcast light">
 <link rel="preload" as="image" href="../images/opt/lumber-pack-yard.webp" fetchpriority="high">
+<script src="../assets/slide.js?v=245"></script>
 
 <script type="application/ld+json" id="quarri-schema">
 {
@@ -155,7 +157,8 @@
       "breadcrumb": {
         "@id": "https://quarri.ai/insights/how-do-you-combine-public-market-data-with-your-own-numbers.html#breadcrumb"
       },
-      "datePublished": "2026-09-28"
+      "datePublished": "2026-09-28",
+      "dateModified": "2026-12-17"
     },
     {
       "@type": "Person",
@@ -211,8 +214,8 @@
       <div class="nav-group">
         <a href="../how-it-works.html" tabindex="0" data-t="open" onclick="if(innerWidth<=1080){event.preventDefault();this.parentNode.classList.toggle(this.dataset.t)}">How it works</a>
         <div class="nav-pop">
-          <a class="np-ic" href="../index.html#platform"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
-          <a class="np-ic" href="../how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">A layer, not a migration</span></a>
+          <a class="np-ic" href="../platform.html"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
+          <a class="np-ic" href="../how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">From first connection to training</span></a>
         </div>
       </div>
       <div class="nav-group">
@@ -239,15 +242,15 @@
         </div>
       </div>
       <a href="../about.html">About</a>
-      <a href="https://app.quarri.ai/signup" class="nav-login">Sign in</a>
-      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Start free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="../book-a-demo.html">Request a demo <span class="arw" aria-hidden="true">&rarr;</span></a></span>
+      <a href="https://app.quarri.ai/login" class="nav-login">Sign in</a>
+      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Try Quarri free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="../book-a-demo.html">Book a call <span class="arw" aria-hidden="true">&rarr;</span></a></span>
     </nav>
   </div>
 </header>
 
 <div role="img" aria-label="A yard of banded lumber packs under overcast light" class="art-hero" style="background-image:url('../images/opt/lumber-pack-yard.webp')">
   <div class="in">
-    <span class="meta">Public timber and lumber data &middot; 28 Sep 2026</span>
+    <span class="meta">Public timber and lumber data &middot; 28 Sep 2026 &middot; Updated Dec 2026</span>
     <h1>How do you combine public market data with your own numbers?</h1>
     <p class="byline">Theo Leslie &middot; 4 min read</p>
   </div>
@@ -257,8 +260,8 @@
   <a class="art-back" href="public-timber-and-lumber-data.html">&larr; Public timber and lumber data</a>
 
   <p class="standfirst">Join each internal record to the public figure as it stood when the record was made, on the same unit, definition and price level. For most aggregated price indexes, revisions are small and the first release will do. For detailed indexes, rail data and thin price reports, store every release with its date and join by that date. Then compare changes as well as levels. The step most often missed is timing. Public series change after release, and AI models may already know what happened next. Either can make a comparison look sharper than it was.</p>
-  <h2>What the usual answer says</h2>
-  <p>The usual answer is about tools and alignment: load both sets into one database or dashboard, standardise units and periods, match categories, and chart the variances. That is necessary. The time problem gets less attention.</p>
+  <h2>Aligning units, periods and categories</h2>
+  <p>Most guides are about tools and alignment: load both sets into one database or dashboard, standardise units and periods, match categories, and chart the variances. They give less attention to when each figure was published.</p>
   <figure class="art-fig">
   <svg viewBox="0 0 720 360" role="img" aria-label="Timeline of one month's public price from first release through interim updates to final, with a purchase joined to the version available on its date compared with the same purchase joined to the final figure, and a note on how much each series is revised">
     <g font-family="Archivo, sans-serif">
@@ -302,11 +305,11 @@
   <p>The fix is well established in data tools. Keep each public figure with the date it was released, and join each internal record to the latest version released on or before its own date. The <a href="https://pandas.pydata.org/docs/reference/api/pandas.merge_asof.html" target="_blank" rel="noopener">pandas documentation</a> describes this as a merge "similar to a left-join except that we match on nearest key rather than equal keys". Its backward search "selects the last row in the right DataFrame whose 'on' key is less than or equal to the left's key". Most databases support the same pattern.</p>
   <p>You may not need to store the vintages yourself. The <a href="https://alfred.stlouisfed.org/" target="_blank" rel="noopener">ALFRED</a> archive, run by a regional central bank, "allows you to retrieve each economic data release (vintage) that was available on a specific date in history". Its home page lists more than 25,000 price series, and its page for the lumber producer price index lists releases from March 2015 to September 2026. Rail carloads, stumpage reports and trade association surveys generally have no such archive, which is where keeping your own dated copies pays off.</p>
   <p>With vintages available, a business can ask two questions cleanly. How did our buying compare with the market as we saw it then? And how does it compare with the market as we now know it was?</p>
-  <h2>The AI version of the same problem</h2>
+  <h2>Language models that already know the outcome</h2>
   <p>AI brings a new form of the same trap. Language models are trained on text up to a cutoff date, and that text includes what happened to prices and markets. Asked to explain or forecast a past period, a model may use knowledge it could not have had at the time.</p>
   <p>A <a href="https://arxiv.org/abs/2512.23847" target="_blank" rel="noopener">December 2025 study</a> by Gao, Jiang and Yan built a test for this and applied it to forecasts of stock returns from news headlines and of capital expenditure from earnings calls. It measures the chance a model "has internalized information about the realized outcome". That chance was "materially positive throughout the in-sample period" and "collapses essentially to zero right after the training-data cutoff". Forecasts looked more accurate where the model already knew the answer. Timber prices weren't tested, but the mechanism is the same.</p>
   <p>Researchers are responding with models trained only on text available up to each date. A <a href="https://arxiv.org/abs/2607.11889" target="_blank" rel="noopener">2026 paper</a> by Kelly, Malamud, Schwab and Xu describes "point-in-time language models" with up to 4 billion parameters, trained on "1 trillion chronologically filtered tokens" with monthly checkpoints from 2013 to 2024. They narrow the gap with open models of similar size trained without date limits, though a gap remains on several tasks. The authors note that models trained on unrestricted text "inevitably embed information from the future". The practical test for any AI analysis of past periods is to check how it performs on periods after its training data ends.</p>
-  <h2>When it doesn't apply</h2>
+  <h2>When final figures are enough</h2>
   <p>Purely descriptive comparisons of settled history, where no decision is being judged and the public series has stopped changing, can use final figures. So can most comparisons against broad, aggregated indexes, given how small their revisions normally are.</p>
   <p><a href="../finance-and-strategy-teams.html">Quarri for finance and strategy teams</a> is built for the people who close the month, explain the margin and answer the board.</p>
 
@@ -336,8 +339,8 @@
 <section class="on-dark cta cta-forest" style="background-image:url('../images/opt/pexels-nc-farm-bureau-mark-12278574.webp')">
   <div class="container">
     <h2 class="display reveal">See it on <span class="coral">your own data.</span></h2>
-    <p class="lead reveal d1">Live in two weeks, on the systems you already run.</p>
-    <div class="hero-cta reveal d2"><a href="../book-a-demo.html" class="btn btn-primary">Request a demo <span class="arw">&rarr;</span></a></div>
+    <p class="lead reveal d1">Quarri live on your ERP within 30 days.</p>
+    <div class="hero-cta reveal d2"><a href="../book-a-demo.html" class="btn btn-primary">Book a call <span class="arw">&rarr;</span></a></div>
   </div>
 </section>
 
@@ -351,9 +354,10 @@
       <div>
         <h4>Platform</h4>
         <ul>
-          <li><a href="../index.html#platform">Modules</a></li>
+          <li><a href="../platform.html">Quarri Platform</a></li>
           <li><a href="../how-it-works.html">How We Work</a></li>
           <li><a href="../security.html">Security</a></li>
+          <li><a href="../pricing.html">Pricing</a></li>
         </ul>
       </div>
       <div>
@@ -362,17 +366,24 @@
           <li><a href="../forest-management.html">Forest Management</a></li>
           <li><a href="../sawmills.html">Sawmills</a></li>
           <li><a href="../wood-products.html">Wood Products</a></li>
+          <li><a href="../pulp-paper-packaging.html">Pulp, Paper &amp; Packaging</a></li>
+          <li><a href="../finance-and-strategy-teams.html">Finance &amp; Strategy</a></li>
+          <li><a href="../operations-teams.html">Operations</a></li>
         </ul>
       </div>
       <div>
         <h4>Company</h4>
         <ul>
           <li><a href="../about.html">About</a></li>
+          <li><a href="../case-studies.html">Case studies</a></li>
           <li><a href="../insights.html">Insights</a></li>
-          <li><a href="../pricing.html">Pricing</a></li>
           <li><a href="../faq.html">FAQ</a></li>
-          <li><a href="../book-a-demo.html">Request a demo</a></li>
-          <li><a href="https://app.quarri.ai/signup">Start free</a></li>
+          <li><a href="../support.html">Support</a></li>
+          <li><a href="../book-a-demo.html">Book a call</a></li>
+          <li><a href="https://app.quarri.ai/signup">Try Quarri free</a></li>
+          <li><a href="../privacy.html">Privacy</a></li>
+          <li><a href="../terms.html">Terms</a></li>
+          <li><a href="../free-tier-terms.html">Free tier terms</a></li>
           <li><a href="https://www.linkedin.com/company/quarri" rel="me noopener" target="_blank">LinkedIn</a></li>
         </ul>
       </div>
@@ -395,7 +406,7 @@
   } else { els.forEach(function(e){e.classList.add('in')}); }
 })();
 </script>
-<script src="../assets/consent.js?v=153" defer></script>
-<script src="../assets/blueprint.js?v=153" defer></script>
+<script src="../assets/consent.js?v=245" defer></script>
+<script src="../assets/blueprint.js?v=245" defer></script>
 </body>
 </html>

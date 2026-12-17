@@ -35,8 +35,9 @@
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap"></noscript>
-<link rel="stylesheet" href="../styles.css?v=153">
-<link rel="stylesheet" href="../components.css?v=153">
+<link rel="stylesheet" href="../styles.css?v=245">
+<link rel="stylesheet" href="../components.css?v=245">
+<meta name="quarri-modified" content="2026-12-17">
 <meta name="quarri-corpus" content="article">
 <meta name="quarri-section" content="Software and systems">
 <meta name="quarri-section-url" content="https://quarri.ai/insights/software-and-systems.html">
@@ -46,6 +47,7 @@
 <meta name="quarri-hero" content="https://quarri.ai/images/opt/sawn-boards-heap.webp">
 <meta name="quarri-hero-alt" content="A heap of freshly sawn softwood boards in a mill yard">
 <link rel="preload" as="image" href="../images/opt/sawn-boards-heap.webp" fetchpriority="high">
+<script src="../assets/slide.js?v=245"></script>
 
 <script type="application/ld+json" id="quarri-schema">
 {
@@ -155,7 +157,8 @@
       "breadcrumb": {
         "@id": "https://quarri.ai/insights/what-should-an-ai-vendor-tell-you-about-your-data-before-you-sign.html#breadcrumb"
       },
-      "datePublished": "2026-09-28"
+      "datePublished": "2026-09-28",
+      "dateModified": "2026-12-17"
     },
     {
       "@type": "Person",
@@ -211,8 +214,8 @@
       <div class="nav-group">
         <a href="../how-it-works.html" tabindex="0" data-t="open" onclick="if(innerWidth<=1080){event.preventDefault();this.parentNode.classList.toggle(this.dataset.t)}">How it works</a>
         <div class="nav-pop">
-          <a class="np-ic" href="../index.html#platform"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
-          <a class="np-ic" href="../how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">A layer, not a migration</span></a>
+          <a class="np-ic" href="../platform.html"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
+          <a class="np-ic" href="../how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">From first connection to training</span></a>
         </div>
       </div>
       <div class="nav-group">
@@ -239,15 +242,15 @@
         </div>
       </div>
       <a href="../about.html">About</a>
-      <a href="https://app.quarri.ai/signup" class="nav-login">Sign in</a>
-      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Start free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="../book-a-demo.html">Request a demo <span class="arw" aria-hidden="true">&rarr;</span></a></span>
+      <a href="https://app.quarri.ai/login" class="nav-login">Sign in</a>
+      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Try Quarri free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="../book-a-demo.html">Book a call <span class="arw" aria-hidden="true">&rarr;</span></a></span>
     </nav>
   </div>
 </header>
 
 <div role="img" aria-label="A heap of freshly sawn softwood boards in a mill yard" class="art-hero" style="background-image:url('../images/opt/sawn-boards-heap.webp')">
   <div class="in">
-    <span class="meta">Software and systems &middot; 28 Sep 2026</span>
+    <span class="meta">Software and systems &middot; 28 Sep 2026 &middot; Updated Dec 2026</span>
     <h1>What should an AI vendor tell you about your data before you sign?</h1>
     <p class="byline">Theo Leslie &middot; 4 min read</p>
   </div>
@@ -257,8 +260,8 @@
   <a class="art-back" href="software-and-systems.html">&larr; Software and systems</a>
 
   <p class="standfirst">What the tool reads and under whose permissions. Where the data is stored and processed, what it keeps and for how long, and whether any of it trains models. Which other companies handle it, how each figure in an answer traces back to records, and how you get everything back and deleted when you leave. A vendor should answer all of that in writing, and the terms that matter belong in the contract. For a timber business, two of those questions deserve the most time. Permissions matter because the tool can only be as careful as the systems it reads. Traceability matters because a figure nobody can check can't be used.</p>
-  <h2>What the usual answer says</h2>
-  <p>Published checklists now cover most of the list above: storage, retention, training, subprocessors and exit. One on <a href="https://dev.to/renolu/before-you-sign-how-to-audit-an-ai-vendors-data-practices-2gne" target="_blank" rel="noopener">DEV Community</a> even asks buyers to confirm that source-system permissions are "enforced per user at query time". Two things are missing from the results we read: evidence on how often buyers get these answers into contracts, and any question about whether the tool's answers can be traced to records.</p>
+  <h2>Published vendor checklists</h2>
+  <p>Published checklists now cover most of the list above: storage, retention, training, subprocessors and exit. One on <a href="https://dev.to/renolu/before-you-sign-how-to-audit-an-ai-vendors-data-practices-2gne" target="_blank" rel="noopener">DEV Community</a> even asks buyers to confirm that source-system permissions are "enforced per user at query time". The checklists we read don't show how often buyers get these answers into contracts, and don't ask whether the tool's answers can be traced to records.</p>
   <figure class="art-fig">
   <svg viewBox="0 0 720 476" role="img" aria-label="The questions to put to an AI vendor, each with a box for answered in writing and a box for in the contract, beneath the survey gap: 81% say providers are transparent, 55% require contractual terms">
     <defs><marker id="ah-059" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#888888"/></marker><marker id="ahc-059" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#da7756"/></marker></defs>
@@ -303,17 +306,17 @@
   </svg>
   <figcaption>Most organisations trust their AI providers' answers; far fewer put them in the contract. Each question below needs a written answer, and the terms that matter belong in the contract. Diagram: Quarri.</figcaption>
 </figure>
-  <h2>Buyers trust more than they contract</h2>
+  <h2>What buyers get into contracts</h2>
   <p>Cisco sells security and data-governance products. In September 2025 it surveyed over 5,200 IT, technology and security professionals with data privacy responsibilities, across 12 markets, for its <a href="https://www.cisco.com/c/dam/en_us/about/doing_business/trust-center/docs/cisco-privacy-benchmark-study-2026.pdf" target="_blank" rel="noopener">2026 Data and Privacy Benchmark Study</a>. It found 81% of organisations say their generative AI providers are transparent about data practices. "However, only 55% require contractual terms that define data ownership, responsibility, and liability". At the same time, 70% "acknowledge risk exposure from the use of proprietary or customer data in AI training". The study's reading, framed by regulation, is that "informal assurances are no longer enough".</p>
   <p>The sample is privacy staff in organisations large enough to employ them, and the study gives no figure by company size. A timber business of a few hundred people also has less bargaining power: large vendors rarely change their paper for it. That makes the question it controls directly, what gets connected and under whose permissions, the more important one.</p>
-  <h2>Permissions</h2>
+  <h2>What the tool can see</h2>
   <p>Microsoft's <a href="https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy" target="_blank" rel="noopener">privacy documentation for its workplace AI assistant</a>, updated in August 2026, is a good example of a written answer. It says the assistant "only surfaces organizational data to which individual users have at least view permissions". The same page adds: "It's important that you're using the permission models available in Microsoft 365 services, such as SharePoint, to help ensure the right users or groups have the right access to the right content within your organization".</p>
-  <p>That second sentence is the catch. A tool that respects permissions shows each user whatever the source systems already let them see. In our experience, a shared finance login or a drive of contracts open to the whole office is common in mid-size businesses. A chat window makes that exposure far easier to reach. So ask the vendor how permissions are enforced, then check your own. Before connecting a system, list what each role can see in it, and connect the narrowest scope first.</p>
-  <h2>Traceability</h2>
+  <p>The second sentence matters most. A tool that respects permissions shows each user whatever the source systems already let them see. In our experience, a shared finance login or a drive of contracts open to the whole office is common in mid-size businesses. A chat window makes that exposure far easier to reach. So ask the vendor how permissions are enforced, then check your own. Before connecting a system, list what each role can see in it, and connect the narrowest scope first.</p>
+  <h2>Tracing answers to records</h2>
   <p>Ask whether every figure in an answer links to the records it came from, and whether the user can open them. For stumpage paid, volumes or margins, a figure without its records has to be recomputed before anyone acts on it, which takes back the time the tool was meant to save. A vendor that can't show this in a demo on your data is unlikely to add it after signing.</p>
-  <h2>The rest, in writing</h2>
+  <h2>Other terms to get in writing</h2>
   <p>Ask where the data, copies and processing sit. Ask how long prompts, answers and logs are kept, and whether you can set that period, since questions often contain the sensitive part. Ask whether anything trains or improves models, and what the default is. Microsoft's page, for example, says "Prompts, responses, and data accessed through Microsoft Graph aren't used to train foundation LLMs". Ask which other companies handle the data, including the model provider, and how you will hear of changes. And ask in what format the data, definitions and rules come back on exit, and when deletion is confirmed. Our piece on whether AI trains on company data covers training in more depth.</p>
-  <h2>When it doesn't apply</h2>
+  <h2>Public data, and vendors who won't negotiate</h2>
   <p>AI tools used only on public information, such as market reports or published prices, carry less risk, though retention still matters if staff paste in anything private. Very large vendors may not negotiate terms, in which case the published terms are the contract and should be read as such.</p>
   <p><a href="../security.html">Quarri's security page</a> sets out how customer data is isolated, encrypted and audited.</p>
 
@@ -343,8 +346,8 @@
 <section class="on-dark cta cta-forest" style="background-image:url('../images/opt/pexels-nc-farm-bureau-mark-12278574.webp')">
   <div class="container">
     <h2 class="display reveal">See it on <span class="coral">your own data.</span></h2>
-    <p class="lead reveal d1">Live in two weeks, on the systems you already run.</p>
-    <div class="hero-cta reveal d2"><a href="../book-a-demo.html" class="btn btn-primary">Request a demo <span class="arw">&rarr;</span></a></div>
+    <p class="lead reveal d1">Quarri live on your ERP within 30 days.</p>
+    <div class="hero-cta reveal d2"><a href="../book-a-demo.html" class="btn btn-primary">Book a call <span class="arw">&rarr;</span></a></div>
   </div>
 </section>
 
@@ -358,9 +361,10 @@
       <div>
         <h4>Platform</h4>
         <ul>
-          <li><a href="../index.html#platform">Modules</a></li>
+          <li><a href="../platform.html">Quarri Platform</a></li>
           <li><a href="../how-it-works.html">How We Work</a></li>
           <li><a href="../security.html">Security</a></li>
+          <li><a href="../pricing.html">Pricing</a></li>
         </ul>
       </div>
       <div>
@@ -369,17 +373,24 @@
           <li><a href="../forest-management.html">Forest Management</a></li>
           <li><a href="../sawmills.html">Sawmills</a></li>
           <li><a href="../wood-products.html">Wood Products</a></li>
+          <li><a href="../pulp-paper-packaging.html">Pulp, Paper &amp; Packaging</a></li>
+          <li><a href="../finance-and-strategy-teams.html">Finance &amp; Strategy</a></li>
+          <li><a href="../operations-teams.html">Operations</a></li>
         </ul>
       </div>
       <div>
         <h4>Company</h4>
         <ul>
           <li><a href="../about.html">About</a></li>
+          <li><a href="../case-studies.html">Case studies</a></li>
           <li><a href="../insights.html">Insights</a></li>
-          <li><a href="../pricing.html">Pricing</a></li>
           <li><a href="../faq.html">FAQ</a></li>
-          <li><a href="../book-a-demo.html">Request a demo</a></li>
-          <li><a href="https://app.quarri.ai/signup">Start free</a></li>
+          <li><a href="../support.html">Support</a></li>
+          <li><a href="../book-a-demo.html">Book a call</a></li>
+          <li><a href="https://app.quarri.ai/signup">Try Quarri free</a></li>
+          <li><a href="../privacy.html">Privacy</a></li>
+          <li><a href="../terms.html">Terms</a></li>
+          <li><a href="../free-tier-terms.html">Free tier terms</a></li>
           <li><a href="https://www.linkedin.com/company/quarri" rel="me noopener" target="_blank">LinkedIn</a></li>
         </ul>
       </div>
@@ -402,7 +413,7 @@
   } else { els.forEach(function(e){e.classList.add('in')}); }
 })();
 </script>
-<script src="../assets/consent.js?v=153" defer></script>
-<script src="../assets/blueprint.js?v=153" defer></script>
+<script src="../assets/consent.js?v=245" defer></script>
+<script src="../assets/blueprint.js?v=245" defer></script>
 </body>
 </html>

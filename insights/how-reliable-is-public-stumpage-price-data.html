@@ -35,8 +35,9 @@
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap"></noscript>
-<link rel="stylesheet" href="../styles.css?v=153">
-<link rel="stylesheet" href="../components.css?v=153">
+<link rel="stylesheet" href="../styles.css?v=245">
+<link rel="stylesheet" href="../components.css?v=245">
+<meta name="quarri-modified" content="2026-12-17">
 <meta name="quarri-corpus" content="article">
 <meta name="quarri-section" content="Public timber and lumber data">
 <meta name="quarri-section-url" content="https://quarri.ai/insights/public-timber-and-lumber-data.html">
@@ -46,6 +47,7 @@
 <meta name="quarri-hero" content="https://quarri.ai/images/opt/long-log-deck.webp">
 <meta name="quarri-hero-alt" content="A long deck of logs running beside a track in a mill yard">
 <link rel="preload" as="image" href="../images/opt/long-log-deck.webp" fetchpriority="high">
+<script src="../assets/slide.js?v=245"></script>
 
 <script type="application/ld+json" id="quarri-schema">
 {
@@ -155,7 +157,8 @@
       "breadcrumb": {
         "@id": "https://quarri.ai/insights/how-reliable-is-public-stumpage-price-data.html#breadcrumb"
       },
-      "datePublished": "2026-09-28"
+      "datePublished": "2026-09-28",
+      "dateModified": "2026-12-17"
     },
     {
       "@type": "Person",
@@ -211,8 +214,8 @@
       <div class="nav-group">
         <a href="../how-it-works.html" tabindex="0" data-t="open" onclick="if(innerWidth<=1080){event.preventDefault();this.parentNode.classList.toggle(this.dataset.t)}">How it works</a>
         <div class="nav-pop">
-          <a class="np-ic" href="../index.html#platform"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
-          <a class="np-ic" href="../how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">A layer, not a migration</span></a>
+          <a class="np-ic" href="../platform.html"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
+          <a class="np-ic" href="../how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">From first connection to training</span></a>
         </div>
       </div>
       <div class="nav-group">
@@ -239,15 +242,15 @@
         </div>
       </div>
       <a href="../about.html">About</a>
-      <a href="https://app.quarri.ai/signup" class="nav-login">Sign in</a>
-      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Start free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="../book-a-demo.html">Request a demo <span class="arw" aria-hidden="true">&rarr;</span></a></span>
+      <a href="https://app.quarri.ai/login" class="nav-login">Sign in</a>
+      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Try Quarri free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="../book-a-demo.html">Book a call <span class="arw" aria-hidden="true">&rarr;</span></a></span>
     </nav>
   </div>
 </header>
 
 <div role="img" aria-label="A long deck of logs running beside a track in a mill yard" class="art-hero" style="background-image:url('../images/opt/long-log-deck.webp')">
   <div class="in">
-    <span class="meta">Public timber and lumber data &middot; 28 Sep 2026</span>
+    <span class="meta">Public timber and lumber data &middot; 28 Sep 2026 &middot; Updated Dec 2026</span>
     <h1>How reliable is public stumpage price data?</h1>
     <p class="byline">Theo Leslie &middot; 4 min read</p>
   </div>
@@ -257,8 +260,8 @@
   <a class="art-back" href="public-timber-and-lumber-data.html">&larr; Public timber and lumber data</a>
 
   <p class="standfirst">It depends on two things, and the reports show evidence of only one. How many sales sit behind a figure, how it was averaged and how tons were converted to board feet decide how noisy it is, and most reports print all three. Who reported the sales, or which land they came from, decides whether it is biased, and a large count doesn't fix that. A pine sawtimber price built from a few hundred sales is a steady guide to what reporters saw. A hardwood price in the same table can rest on three.</p>
-  <h2>What the usual answer says</h2>
-  <p>Most descriptions call public stumpage data a useful regional guide that is less reliable than actual sale prices, because it relies on voluntary reports, varies by region and product, and lags the market. That is fair. The reports themselves say more precisely how far a given figure can be trusted.</p>
+  <h2>How public stumpage data is usually rated</h2>
+  <p>Most descriptions call public stumpage data a useful regional guide that is less reliable than actual sale prices, because it relies on voluntary reports, varies by region and product, and lags the market. The reports themselves say more precisely how far you can trust a given figure.</p>
   <figure class="art-fig">
   <svg viewBox="0 0 720 320" role="img" aria-label="Sales behind published stumpage prices: 248 for pine sawlogs and 236 for pine pulpwood, 30 for mixed hardwood sawlogs statewide and three in one region; beside it the unweighted and volume-weighted averages for pine sawlogs in one region, 33.04 and 30.68 per ton">
     <defs><marker id="ah-112" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#888888"/></marker><marker id="ac-112" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#da7756"/></marker></defs>
@@ -298,7 +301,7 @@
   <figcaption>Some published prices rest on hundreds of sales, some on three. The choice of average alone moved one price by about 8%. Diagram: Quarri.</figcaption>
 </figure>
   <h2>What one annual summary shows</h2>
-  <p>One state forest agency's <a href="https://tfsweb.tamu.edu/wp-content/uploads/2026/03/TTPT-2025-AnnualSummary.pdf" target="_blank" rel="noopener">annual stumpage summary for 2025</a>, dated 24 February 2026, prints the working behind each price. Pine sawlogs rest on 248 reported sales across the state, and pine pulpwood on 236. Mixed hardwood sawlogs rest on 30 statewide, and in one of its two regions on three. Its footnote suppresses any figure with "less than three sales", so the three-sale hardwood price sits at the edge of what the agency will publish. Federal sales are excluded.</p>
+  <p>One state forest agency's <a href="https://tfsweb.tamu.edu/wp-content/uploads/2026/03/TTPT-2025-AnnualSummary.pdf" target="_blank" rel="noopener">annual stumpage summary for 2025</a>, dated 24 February 2026, prints the working behind each price. Pine sawlogs rest on 248 reported sales across the state, and pine pulpwood on 236. Mixed hardwood sawlogs rest on 30 statewide, and in one of its two regions on three. Its footnote suppresses any figure with "less than three sales", so the three-sale hardwood price only just met the agency's minimum. Federal sales are excluded.</p>
   <p>The summary prints three averages for every product: unweighted, volume-weighted, and a simple average of the two. For pine sawlogs in one region, the unweighted price was 33.04 per ton and the volume-weighted price 30.68, a gap of about 8% from the choice of average alone. In our reading, the weighted figure suits valuing volume and the unweighted one describes a typical sale.</p>
   <p>Units add another layer. Where a sale reports no conversion factor, the agency applies defaults: "pine sawtimber--1 MBF = 8 tons", hardwood sawtimber 9 tons, and board feet on the Doyle log scale. A buyer converting on a different factor or log rule will see a different price from the same data.</p>
   <h2>Who reports</h2>
@@ -307,9 +310,9 @@
   <p>A state revenue department's <a href="https://revenuefiles.mt.gov/files/Resources/Government/Forest-Land-Taxation-Advisory-Committee/Handouts-and-Attachments/TY2027-Stumpage-Value-Report.pdf" target="_blank" rel="noopener">stumpage value report</a>, used to value private forest land for tax, explains the underlying problem: "private landowners are not required to disclose the terms of timber sales", so it relies on public land sales. Across twelve fiscal years its four zones had 127, 71, 21 and 7 of them. With "few sales in the central zone and almost none in the Eastern zone", the department fits a regression model rather than averaging winning bids. The model's latest output for the thinnest zone was negative, "not economical" to harvest there in fiscal 2025, and the report left it out of the average. That is a model built on seven sales reaching its limit, not an observed price.</p>
   <h2>Checks before using a figure</h2>
   <p>Read the number of sales behind each price; in our rule of thumb, under ten in a year is an indication rather than a price. Know which average is used, and keep to one. Confirm the conversion factor and log rule, and convert the business's own figures on the same basis. Check who reports and what is excluded. Where counts are low, widen the region or period, or use the trend in a related product, and say so.</p>
-  <h2>Where AI helps</h2>
+  <h2>Extracting prices with their sales counts</h2>
   <p>Public stumpage reports come as PDFs and tables with counts and footnotes in small print. AI can extract each price with its sales count, average type, unit and conversion factor, and flag figures below a chosen count. Set beside a business's own sales on the same basis, that shows how much weight a published price can bear.</p>
-  <h2>When it doesn't apply</h2>
+  <h2>Businesses with their own recent sales</h2>
   <p>A business with many recent sales of its own in a liquid market has better data than any public report. And no public average says what a specific stand will fetch.</p>
   <p><a href="../forest-management.html">Quarri for forest management</a> is built around how a forest operation runs, from the cruise to the settled account.</p>
 
@@ -339,8 +342,8 @@
 <section class="on-dark cta cta-forest" style="background-image:url('../images/opt/pexels-nc-farm-bureau-mark-12278574.webp')">
   <div class="container">
     <h2 class="display reveal">See it on <span class="coral">your own data.</span></h2>
-    <p class="lead reveal d1">Live in two weeks, on the systems you already run.</p>
-    <div class="hero-cta reveal d2"><a href="../book-a-demo.html" class="btn btn-primary">Request a demo <span class="arw">&rarr;</span></a></div>
+    <p class="lead reveal d1">Quarri live on your ERP within 30 days.</p>
+    <div class="hero-cta reveal d2"><a href="../book-a-demo.html" class="btn btn-primary">Book a call <span class="arw">&rarr;</span></a></div>
   </div>
 </section>
 
@@ -354,9 +357,10 @@
       <div>
         <h4>Platform</h4>
         <ul>
-          <li><a href="../index.html#platform">Modules</a></li>
+          <li><a href="../platform.html">Quarri Platform</a></li>
           <li><a href="../how-it-works.html">How We Work</a></li>
           <li><a href="../security.html">Security</a></li>
+          <li><a href="../pricing.html">Pricing</a></li>
         </ul>
       </div>
       <div>
@@ -365,17 +369,24 @@
           <li><a href="../forest-management.html">Forest Management</a></li>
           <li><a href="../sawmills.html">Sawmills</a></li>
           <li><a href="../wood-products.html">Wood Products</a></li>
+          <li><a href="../pulp-paper-packaging.html">Pulp, Paper &amp; Packaging</a></li>
+          <li><a href="../finance-and-strategy-teams.html">Finance &amp; Strategy</a></li>
+          <li><a href="../operations-teams.html">Operations</a></li>
         </ul>
       </div>
       <div>
         <h4>Company</h4>
         <ul>
           <li><a href="../about.html">About</a></li>
+          <li><a href="../case-studies.html">Case studies</a></li>
           <li><a href="../insights.html">Insights</a></li>
-          <li><a href="../pricing.html">Pricing</a></li>
           <li><a href="../faq.html">FAQ</a></li>
-          <li><a href="../book-a-demo.html">Request a demo</a></li>
-          <li><a href="https://app.quarri.ai/signup">Start free</a></li>
+          <li><a href="../support.html">Support</a></li>
+          <li><a href="../book-a-demo.html">Book a call</a></li>
+          <li><a href="https://app.quarri.ai/signup">Try Quarri free</a></li>
+          <li><a href="../privacy.html">Privacy</a></li>
+          <li><a href="../terms.html">Terms</a></li>
+          <li><a href="../free-tier-terms.html">Free tier terms</a></li>
           <li><a href="https://www.linkedin.com/company/quarri" rel="me noopener" target="_blank">LinkedIn</a></li>
         </ul>
       </div>
@@ -398,7 +409,7 @@
   } else { els.forEach(function(e){e.classList.add('in')}); }
 })();
 </script>
-<script src="../assets/consent.js?v=153" defer></script>
-<script src="../assets/blueprint.js?v=153" defer></script>
+<script src="../assets/consent.js?v=245" defer></script>
+<script src="../assets/blueprint.js?v=245" defer></script>
 </body>
 </html>

@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en" data-bp-page="article">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#f7f6f3">
+
+<title>What can AI do with LiDAR data in forestry? | Quarri</title>
+<meta name="description" content="AI can separate trees, name species, estimate volume, and map roads and growth from LiDAR. Results hold best in open conifer stands with dense scans.">
+<link rel="canonical" href="https://quarri.ai/insights/what-can-ai-do-with-lidar-data-in-forestry.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Quarri">
+<meta property="og:title" content="What can AI do with LiDAR data in forestry? | Quarri">
+<meta property="og:description" content="AI can separate trees, name species, estimate volume, and map roads and growth from LiDAR. Results hold best in open conifer stands with dense scans.">
+<meta property="og:url" content="https://quarri.ai/insights/what-can-ai-do-with-lidar-data-in-forestry.html">
+<meta property="og:image" content="https://quarri.ai/images/og/what-can-ai-do-with-lidar-data-in-forestry.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="LiDAR density in points per square metre: US national programme minimum 2, Finland second scan 5, France at least 10, Finland third scan about 20, against the 50 above which one tree-separation model held its accuracy">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="What can AI do with LiDAR data in forestry? | Quarri">
+<meta name="twitter:description" content="AI can separate trees, name species, estimate volume, and map roads and growth from LiDAR. Results hold best in open conifer stands with dense scans.">
+<meta name="twitter:image" content="https://quarri.ai/images/og/what-can-ai-do-with-lidar-data-in-forestry.png">
+<meta name="twitter:image:alt" content="LiDAR density in points per square metre: US national programme minimum 2, Finland second scan 5, France at least 10, Finland third scan about 20, against the 50 above which one tree-separation model held its accuracy">
+
+<link rel="icon" type="image/png" href="../assets/favicon.png" media="(prefers-color-scheme: light)">
+<link rel="icon" type="image/png" href="../assets/favicon-dark-mode.png" media="(prefers-color-scheme: dark)">
+<link rel="icon" type="image/png" href="../assets/favicon.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="icon" href="../assets/favicon.ico" sizes="any">
+<link rel="manifest" href="../site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap"></noscript>
+<link rel="stylesheet" href="../styles.css?v=245">
+<link rel="stylesheet" href="../components.css?v=245">
+<meta name="quarri-corpus" content="article">
+<meta name="quarri-section" content="Maps and GIS">
+<meta name="quarri-section-url" content="https://quarri.ai/insights/maps-and-gis.html">
+<meta name="quarri-diagram" content="https://quarri.ai/images/diagrams/what-can-ai-do-with-lidar-data-in-forestry.png">
+<meta name="quarri-diagram-alt" content="LiDAR density in points per square metre: US national programme minimum 2, Finland second scan 5, France at least 10, Finland third scan about 20, against the 50 above which one tree-separation model held its accuracy">
+<meta name="quarri-diagram-caption" content="Most public LiDAR is sparser than the 50 points at which one 2024 tree-separation model held its accuracy. At 10 points it missed more trees.">
+<meta name="quarri-hero" content="https://quarri.ai/images/opt/lumber-pack-ends.webp">
+<meta name="quarri-hero-alt" content="End of a banded lumber pack, each board stamped">
+<link rel="preload" as="image" href="../images/opt/lumber-pack-ends.webp" fetchpriority="high">
+<script src="../assets/slide.js?v=245"></script>
+
+<script type="application/ld+json" id="quarri-schema">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://quarri.ai/#organization",
+      "name": "Quarri",
+      "legalName": "Quarri AI Inc",
+      "alternateName": "Quarri AI",
+      "disambiguatingDescription": "Quarri AI Inc, the timber data platform at quarri.ai. Not affiliated with Quarri Technologies, the Austin, Texas web-security company founded in 2007.",
+      "url": "https://quarri.ai/",
+      "email": "theo@quarri.ai",
+      "sameAs": [
+        "https://www.linkedin.com/company/quarri"
+      ],
+      "description": "Quarri is the timber data platform. AI-native, it connects buying, production, sales and inventory for forest management, sawmill, wood products and pulp, paper and packaging operators.",
+      "logo": {
+        "@type": "ImageObject",
+        "@id": "https://quarri.ai/#logo",
+        "url": "https://quarri.ai/assets/quarri-logo.png",
+        "caption": "Quarri"
+      },
+      "image": {
+        "@id": "https://quarri.ai/#logo"
+      },
+      "knowsAbout": [
+        "Timber supply chain",
+        "Forest management",
+        "Sawmill operations",
+        "Wood products manufacturing",
+        "Pulp, paper and packaging",
+        "Stumpage reconciliation",
+        "Log purchasing and scaling",
+        "Lumber inventory and yield",
+        "Supply chain data integration"
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "email": "theo@quarri.ai",
+        "url": "https://quarri.ai/book-a-demo.html",
+        "availableLanguage": "English"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://quarri.ai/#website",
+      "url": "https://quarri.ai/",
+      "name": "Quarri",
+      "description": "The timber data platform.",
+      "publisher": {
+        "@id": "https://quarri.ai/#organization"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://quarri.ai/insights/what-can-ai-do-with-lidar-data-in-forestry.html#webpage",
+      "url": "https://quarri.ai/insights/what-can-ai-do-with-lidar-data-in-forestry.html",
+      "headline": "What can AI do with LiDAR data in forestry?",
+      "description": "AI can separate trees, name species, estimate volume, and map roads and growth from LiDAR. Results hold best in open conifer stands with dense scans.",
+      "isPartOf": {
+        "@id": "https://quarri.ai/#website"
+      },
+      "author": {
+        "@id": "https://quarri.ai/#theo-leslie"
+      },
+      "publisher": {
+        "@id": "https://quarri.ai/#organization"
+      },
+      "inLanguage": "en",
+      "articleSection": "Insights",
+      "about": {
+        "@id": "https://quarri.ai/#software"
+      },
+      "image": [
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://quarri.ai/images/diagrams/what-can-ai-do-with-lidar-data-in-forestry.png",
+          "url": "https://quarri.ai/images/diagrams/what-can-ai-do-with-lidar-data-in-forestry.png",
+          "caption": "Most public LiDAR is sparser than the 50 points at which one 2024 tree-separation model held its accuracy. At 10 points it missed more trees.",
+          "description": "LiDAR density in points per square metre: US national programme minimum 2, Finland second scan 5, France at least 10, Finland third scan about 20, against the 50 above which one tree-separation model held its accuracy",
+          "width": 1440,
+          "encodingFormat": "image/png",
+          "representativeOfPage": true,
+          "creator": {
+            "@id": "https://quarri.ai/#organization"
+          },
+          "copyrightHolder": {
+            "@id": "https://quarri.ai/#organization"
+          },
+          "creditText": "Quarri"
+        },
+        "https://quarri.ai/images/og/what-can-ai-do-with-lidar-data-in-forestry.png",
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://quarri.ai/images/opt/lumber-pack-ends.webp",
+          "url": "https://quarri.ai/images/opt/lumber-pack-ends.webp",
+          "description": "End of a banded lumber pack, each board stamped",
+          "encodingFormat": "image/webp",
+          "license": "https://www.pexels.com/license/",
+          "acquireLicensePage": "https://www.pexels.com/license/"
+        }
+      ],
+      "breadcrumb": {
+        "@id": "https://quarri.ai/insights/what-can-ai-do-with-lidar-data-in-forestry.html#breadcrumb"
+      },
+      "datePublished": "2026-12-17",
+      "dateModified": "2026-12-17"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://quarri.ai/#theo-leslie",
+      "name": "Theo Leslie",
+      "url": "https://quarri.ai/",
+      "worksFor": {
+        "@id": "https://quarri.ai/#organization"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://quarri.ai/insights/what-can-ai-do-with-lidar-data-in-forestry.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://quarri.ai/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Insights",
+          "item": "https://quarri.ai/insights.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Maps and GIS",
+          "item": "https://quarri.ai/insights/maps-and-gis.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "What can AI do with LiDAR data in forestry?"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="container nav-inner">
+    <a href="../index.html" class="nav-logo" aria-label="Quarri home">
+      <img src="../assets/quarri-logo.png" alt="" width="26" height="26" decoding="async"><span>Quarri</span>
+    </a>
+    <button class="nav-toggle" aria-label="Toggle menu" onclick="document.getElementById('nav').classList.toggle('open')">&#9776;</button>
+    <nav class="nav-links">
+      <div class="nav-group">
+        <a href="../how-it-works.html" tabindex="0" data-t="open" onclick="if(innerWidth<=1080){event.preventDefault();this.parentNode.classList.toggle(this.dataset.t)}">How it works</a>
+        <div class="nav-pop">
+          <a class="np-ic" href="../platform.html"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
+          <a class="np-ic" href="../how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">From first connection to training</span></a>
+        </div>
+      </div>
+      <div class="nav-group">
+        <a href="../index.html#serve" tabindex="0" data-t="open" onclick="if(innerWidth<=1080){event.preventDefault();this.parentNode.classList.toggle(this.dataset.t)}">Who we serve</a>
+        <div class="nav-pop">
+          <span class="np-group">By operation</span>
+          <a class="np-ic" href="../forest-management.html"><span class="ic ic-forest-management" aria-hidden="true"></span><span class="np-t">Forest Management</span><span class="np-s">Land &rarr; log</span></a>
+          <a class="np-ic" href="../sawmills.html"><span class="ic ic-sawmills" aria-hidden="true"></span><span class="np-t">Sawmills</span><span class="np-s">Log &rarr; lumber</span></a>
+          <a class="np-ic" href="../wood-products.html"><span class="ic ic-wood-products" aria-hidden="true"></span><span class="np-t">Wood Products</span><span class="np-s">Lumber &rarr; finished</span></a>
+          <a class="np-ic" href="../pulp-paper-packaging.html"><span class="ic ic-pulp-paper-packaging" aria-hidden="true"></span><span class="np-t">Pulp, Paper &amp; Packaging</span><span class="np-s">Fibre &rarr; board</span></a>
+          <span class="np-group">By team</span>
+          <a class="np-ic" href="../finance-and-strategy-teams.html"><span class="ic ic-finance-strategy" aria-hidden="true"></span><span class="np-t">Finance &amp; Strategy</span><span class="np-s">Cash, margin, reporting</span></a>
+          <a class="np-ic" href="../operations-teams.html"><span class="ic ic-operations" aria-hidden="true"></span><span class="np-t">Operations</span><span class="np-s">Yield, uptime, inventory</span></a>
+        </div>
+      </div>
+      <a href="../security.html">Security</a>
+      <a href="../pricing.html">Pricing</a>
+      <div class="nav-group">
+        <a href="../case-studies.html" tabindex="0" data-t="open" onclick="if(innerWidth<=1080){event.preventDefault();this.parentNode.classList.toggle(this.dataset.t)}">Resources</a>
+        <div class="nav-pop">
+          <a class="np-ic" href="../case-studies.html"><span class="ic ic-case-studies" aria-hidden="true"></span><span class="np-t">Case Studies</span><span class="np-s">What we changed</span></a>
+          <a class="np-ic" href="../insights.html"><span class="ic ic-insights" aria-hidden="true"></span><span class="np-t">Insights</span><span class="np-s">Notes from the forest floor</span></a>
+          <a class="np-ic" href="../faq.html"><span class="ic ic-faq" aria-hidden="true"></span><span class="np-t">FAQ</span><span class="np-s">The questions operators ask</span></a>
+        </div>
+      </div>
+      <a href="../about.html">About</a>
+      <a href="https://app.quarri.ai/login" class="nav-login">Sign in</a>
+      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Try Quarri free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="../book-a-demo.html">Book a call <span class="arw" aria-hidden="true">&rarr;</span></a></span>
+    </nav>
+  </div>
+</header>
+
+<div role="img" aria-label="End of a banded lumber pack, each board stamped" class="art-hero" style="background-image:url('../images/opt/lumber-pack-ends.webp')">
+  <div class="in">
+    <span class="meta">Maps and GIS &middot; 17 Dec 2026</span>
+    <h1>What can AI do with LiDAR data in forestry?</h1>
+    <p class="byline">Theo Leslie &middot; 7 min read</p>
+  </div>
+</div>
+
+<article class="article">
+  <a class="art-back" href="maps-and-gis.html">&larr; Maps and GIS</a>
+
+  <p class="standfirst">AI can do five main jobs with forest LiDAR: separate individual trees, identify species, estimate height, diameter and volume, map roads and ditches, and measure growth between flights. Tree separation works best in managed conifer stands, where a 2026 test found 91 to 100% of trees. In dense broadleaved and tropical stands it found 66 to 83%. Scan density matters too: a 2024 tree model missed more trees at 10 points per square metre, and national LiDAR programmes are often that sparse or sparser. Volume models need measured trees from the forest they are used in.</p>
+  <div class="art-table"><table><thead><tr><th>Job</th><th>Published result</th><th>Forest and reference</th></tr></thead><tbody><tr><td>Separate trees</td><td>91 to 100% found in managed conifer; 66 to 83% in dense broadleaved and tropical</td><td>Trees labelled in the scans, several countries</td></tr><tr><td>Identify species</td><td>87.4% right for conifers, 71.3% for broadleaves</td><td>33 species, mainly European, scanned from a drone or the ground</td></tr><tr><td>Estimate height and volume</td><td>Typical error (RMSE) 12.3% for dominant height, 39% for total volume</td><td>32,052 national inventory plots, France</td></tr><tr><td>Correct road maps</td><td>Average position error 2.07 m</td><td>About 110 km of hand-drawn roads, Ontario</td></tr><tr><td>Measure 20-year growth</td><td>Error 22 to 25% for height, 40 to 45% for stem volume</td><td>14 boreal plots, Finland</td></tr></tbody></table></div>
+  <h2>Separating individual trees</h2>
+  <p>Maciej Wielgosz and colleagues at the Norwegian Institute of Bioeconomy Research published <a href="https://arxiv.org/abs/2606.08206" target="_blank" rel="noopener">SegmentAnyTreeV2</a> as a preprint in June 2026 and revised it this month. They write that in managed conifer stands "tree-level inventory is within reach", and that in dense broadleaved and tropical stands "the method remains a research tool".</p>
+  <figure class="art-fig fits">
+  <svg viewBox="0 0 720 304" role="img" aria-label="LiDAR density in points per square metre: US national programme minimum 2, Finland second scan 5, France at least 10, Finland third scan about 20, against the 50 above which one tree-separation model held its accuracy">
+    <g font-family="Archivo, sans-serif">
+      <text x="10" y="24" font-size="16" font-weight="600" fill="#111111">LiDAR density in national programmes</text>
+      <text x="10" y="44" font-size="13" fill="#555555">Points per square metre</text>
+      <text x="223" y="79" font-size="14" font-weight="500" fill="#111111" text-anchor="end">US national programme</text>
+      <text x="223" y="96" font-size="13" fill="#555555" text-anchor="end">minimum</text>
+      <rect x="235" y="70" width="14.6" height="24" rx="0" fill="#888888"/><text x="257.6" y="87" font-size="14" font-weight="600" fill="#111111">2</text>
+      <text x="223" y="133" font-size="14" font-weight="500" fill="#111111" text-anchor="end">Finland, second scan</text>
+      <rect x="235" y="116" width="36.4" height="24" rx="0" fill="#888888"/><text x="279.4" y="133" font-size="14" font-weight="600" fill="#111111">5</text>
+      <text x="223" y="161" font-size="14" font-weight="500" fill="#111111" text-anchor="end">France</text>
+      <text x="223" y="178" font-size="13" fill="#555555" text-anchor="end">at least</text>
+      <rect x="235" y="152" width="72.8" height="24" rx="0" fill="#888888"/><text x="315.8" y="169" font-size="14" font-weight="600" fill="#111111">10</text>
+      <text x="223" y="207" font-size="14" font-weight="500" fill="#111111" text-anchor="end">Finland, third scan</text>
+      <text x="223" y="224" font-size="13" fill="#555555" text-anchor="end">about</text>
+      <rect x="235" y="198" width="145.6" height="24" rx="0" fill="#888888"/><text x="388.6" y="215" font-size="14" font-weight="600" fill="#111111">20</text>
+      <text x="223" y="253" font-size="14" font-weight="500" fill="#111111" text-anchor="end">Tree separation held above</text>
+      <text x="223" y="270" font-size="13" fill="#555555" text-anchor="end">SegmentAnyTree test</text>
+      <rect x="235" y="244" width="363.9" height="24" rx="0" fill="#da7756"/><text x="606.9" y="261" font-size="14" font-weight="600" fill="#da7756">50</text>
+    </g>
+  </svg>
+  <div class="art-bars" aria-hidden="true"><b>LiDAR density in national programmes</b><small>Points per square metre</small><div class="abr"><span>US national programme <em>minimum</em></span><div class="abv"><u><i style="width:3.7%;background:#888888"></i></u><span>2</span></div></div><div class="abr"><span>Finland, second scan</span><div class="abv"><u><i style="width:9.3%;background:#888888"></i></u><span>5</span></div></div><div class="abr"><span>France <em>at least</em></span><div class="abv"><u><i style="width:18.5%;background:#888888"></i></u><span>10</span></div></div><div class="abr"><span>Finland, third scan <em>about</em></span><div class="abv"><u><i style="width:37.0%;background:#888888"></i></u><span>20</span></div></div><div class="abr"><span>Tree separation held above <em>SegmentAnyTree test</em></span><div class="abv"><u><i style="width:92.6%;background:#da7756"></i></u><span>50</span></div></div></div>
+  <figcaption>Most public LiDAR is sparser than the 50 points at which one 2024 tree-separation model held its accuracy. At 10 points it missed more trees. Diagram: Quarri.</figcaption>
+</figure>
+  <p>Spacing mattered more than tree height in their analysis of missed trees. The model found at least 94% of trees standing a metre or more from their nearest neighbour, and 59% of those with another stem within half a metre. Most misses were trees merged with a neighbour. Low stem counts are therefore most likely in regeneration and unthinned stands.</p>
+  <p>The main test plots came from the same sites as the training plots. On two sites the model had never seen, it scored 89.6% and 94.7% on F1, a measure that counts both missed and false trees.</p>
+  <h2>Identifying species</h2>
+  <p>The broadest test is <a href="https://arxiv.org/abs/2408.06507" target="_blank" rel="noopener">FOR-species20K</a>, led by Stefano Puliti and published in Methods in Ecology and Evolution in 2025. It holds more than 20,000 single-tree scans from 33 species. The best of seven models averaged 87.4% accuracy on conifers and 71.3% on broadleaves. Accuracy was steady for trees above about 8 metres and fell as low as 25% for those under 2 metres.</p>
+  <p>Each tree had already been separated from its neighbours, and the scans came from drones or from the ground. The test doesn't show what happens when the tree separation is wrong first, or when the scan comes from an aircraft at normal survey height.</p>
+  <h2>Estimating height, diameter and volume</h2>
+  <p>LiDAR records height almost directly. AI has to infer volume by learning from field plots. <a href="https://arxiv.org/abs/2606.32023" target="_blank" rel="noopener">FLORA</a>, a June 2026 preprint by Emilie Vautier and colleagues, trained one model on France's national LiDAR and inventory plots. Typical error was 12.3% of the average for dominant height and 39% for total volume. Conifer and broadleaf volume predicted separately had larger percentage errors, and the authors say species-specific volume "remains the main limitation".</p>
+  <p>Those errors are for single plots of up to 15 metres radius, and errors usually shrink when plots are added up to a stand. Our article on <a href="https://quarri.ai/insights/how-accurate-is-lidar-forest-inventory-in-published-trials.html" target="_blank" rel="noopener">LiDAR inventory accuracy in published trials</a> covers stand totals checked against mill scale.</p>
+  <p>Diameter is easier to measure from the ground. A <a href="https://doi.org/10.3390/rs18091382" target="_blank" rel="noopener">2026 study of 17 mixed-species plots</a> in New Hampshire used a mobile scanner and automatic stem-finding software, which fits shapes to stems and isn't a trained AI model. Diameter error was 1.98 cm. The software found 85.2% of the trees, with a false-detection rate of 23.5%, and the authors had left out plots where dense understorey stopped the operator walking.</p>
+  <h2>Mapping roads, ditches and streams</h2>
+  <p>Researchers at Université Laval trained a model on Quebec forest roads and <a href="https://isprs-archives.copernicus.org/articles/XLIX-B1-2026/421/2026/" target="_blank" rel="noopener">used it to correct Ontario's road maps</a>. Average position error fell from 9.36 metres with the earlier automatic method to 2.07 metres. The method moves roads that are already on a map. It doesn't find unmapped ones.</p>
+  <p>The Swedish University of Agricultural Sciences <a href="https://www.slu.se/en/news/2025/12/swedens-ditches-and-streams-mapped-better-than-ever--with-the-help-of-ai/" target="_blank" rel="noopener">mapped ditches and streams across Sweden</a> from national laser data in three weeks. The university reports that the model found 95% of ditches in its training data, and at best 55% of natural streams. Mariana Busarello, who built it, advises users "not to trust our maps completely and blindly" and recommends a field survey for critical areas.</p>
+  <h2>Measuring growth between flights</h2>
+  <p>A <a href="https://doi.org/10.3390/f13122040" target="_blank" rel="noopener">2022 Finnish study</a> compared flights from 2000 and 2021 over the same trees. Height growth came out with an error of 22 to 25%, and stem volume growth with 40 to 45%, checked against field measurements on 14 plots. The authors' main obstacles were finding each tree, matching it between the two scans, and varied data and forest conditions. We didn't find a recent trial that measured how well AI picks up thinning or storm loss from two LiDAR flights, so ask a provider for its own test.</p>
+  <h2>Point density in public LiDAR</h2>
+  <p>The first <a href="https://arxiv.org/abs/2401.15739" target="_blank" rel="noopener">SegmentAnyTree paper</a> in 2024 found steady results above 50 points per square metre. At 10 points, the authors report that the share of trees missed rose by about 20 percentage points, though it varied widely between test sites. The 2026 version was trained on scans from 10 to 50,000 points per square metre, but its paper gives no separate result for sparse ones. The US national programme, 3DEP, sets <a href="https://pubs.usgs.gov/fs/2026/3006/fs20263006.pdf" target="_blank" rel="noopener">a minimum of two points per square metre</a>. Finland's second national scan has five, with about 20 planned for the third, and France's has at least ten.</p>
+  <p>France's national scan was dense enough for the height and plot volume results above, and Sweden's for the ditch maps. For separating individual trees, the published results favour a drone, a low flight or a ground scanner. At five points, Finnish researchers picked trees out of a canopy height map with a simpler method, which tends to miss trees standing under taller ones.</p>
+  <h2>Using a model in a different forest</h2>
+  <p>Valtteri Soininen and colleagues <a href="https://helda.helsinki.fi/server/api/core/bitstreams/b7c795af-d46b-4b14-a61f-aa0058194e88/content" target="_blank" rel="noopener">tested tree models across 16 Finnish sites</a> in 2025. Diameter error grew by 0.27 to 0.28 cm for every 100 km between the training sites and the forest being measured. Adding about 550 locally measured trees to data from within 400 km brought the typical error level with a model trained only on local trees. Consistent over- or under-estimation was harder to remove.</p>
+  <p>In the French study, a model trained on leaf-off scans and used on leaf-on scans had a volume error 24 percentage points higher than a model trained on both.</p>
+  <p>Before buying, ask which forests, scanner and season the model was trained on, and how many trees will be measured on your ground.</p>
+  <h2>Connecting LiDAR volumes to contracts and accounts</h2>
+  <p>A LiDAR inventory gives you standing volume by stand on the date of the flight. To use it for a sale or a valuation, your team has to match it to other records:</p>
+  <ul><li><strong>Stands:</strong> the same stand names and boundaries in the inventory, the harvest plan and the contract.</li><li><strong>Volume:</strong> the same units, log rules and product classes as the scale tickets.</li><li><strong>Dates:</strong> harvest since the flight taken off, and growth added on a stated assumption.</li><li><strong>Contracts:</strong> volume sold, cut and remaining for each sale.</li><li><strong>Accounts:</strong> the inventory version and its error recorded beside any value that uses it.</li></ul>
+  <p>Contract records need checking too. For a timberland manager working with Quarri, 140+ timber sale documents were read with every scanned page recovered, and the owner's own ledger turned out to be under-counting volume on some properties.</p>
+  <p>Once those records match, finance can compare LiDAR volume with scaled volume stand by stand as each one is harvested. That comparison shows how the model performs in your own forest. Our guide to <a href="https://quarri.ai/insights/what-can-lidar-data-tell-a-forest-manager-and-what-cant-it.html" target="_blank" rel="noopener">what LiDAR data can and can't tell a forest manager</a> explains which figures to check.</p>
+  <p><a href="../forest-management.html">Quarri for forest management</a> covers inventory, harvest, contracts and settlement records.</p>
+
+  <aside class="art-related"><h2>Related reading</h2><ul><li><a href="../insights/what-can-lidar-data-tell-a-forest-manager-and-what-cant-it.html">What can LiDAR data tell a forest manager, and what can&#x27;t it?</a></li><li><a href="../insights/how-accurate-is-lidar-forest-inventory-in-published-trials.html">How accurate is LiDAR forest inventory in published trials?</a></li><li><a href="../insights/what-can-ai-add-to-gis-in-forest-management.html">What can AI add to GIS in forest management?</a></li></ul></aside>
+
+  <div class="art-sources">
+    <h2>Sources</h2>
+    <ol><li>Wielgosz, Puliti and Astrup, "SegmentAnyTreeV2: Scaling Transformer-Based Tree Instance Segmentation Across Sensors, Platforms, and Forests", arXiv 2606.08206, version 3, 3 December 2026 (preprint): <a href="https://arxiv.org/abs/2606.08206" target="_blank" rel="noopener">arxiv.org</a></li><li>Wielgosz, Puliti, Xiang, Schindler and Astrup, "SegmentAnyTree: A sensor and platform agnostic deep learning model for tree segmentation using laser scanning data", Remote Sensing of Environment 313, 2024 (read in the arXiv version): <a href="https://arxiv.org/abs/2401.15739" target="_blank" rel="noopener">arxiv.org</a></li><li>Puliti, Lines and others, "Benchmarking tree species classification from proximally sensed laser scanning data: Introducing the FOR-species20K dataset", Methods in Ecology and Evolution 16(4), 2025 (read in the arXiv version): <a href="https://arxiv.org/abs/2408.06507" target="_blank" rel="noopener">arxiv.org</a></li><li>Vautier, Mallet and Vega, "FLORA: A deep learning approach to predict forest attributes from heterogeneous LiDAR data", arXiv 2606.32023, 30 June 2026 (preprint): <a href="https://arxiv.org/abs/2606.32023" target="_blank" rel="noopener">arxiv.org</a></li><li>Moore, Ducey, Fraser and Fraser, "Assessing the Application of Mobile Light Detection and Ranging in Complex Mixed-Species Forest Inventory", Remote Sensing 18, 1382, 30 April 2026: <a href="https://doi.org/10.3390/rs18091382" target="_blank" rel="noopener">doi.org</a></li><li>Ghanbari, Baby-Bouchard, Chagnon, Morin-Bernard and Achim, "Updating Forestry Road networks in Ontario Using Single Photon LiDAR and Deep Learning-enhanced algorithms", ISPRS Archives XLIX-B1-2026, 421: <a href="https://isprs-archives.copernicus.org/articles/XLIX-B1-2026/421/2026/" target="_blank" rel="noopener">isprs-archives.copernicus.org</a></li><li>Swedish University of Agricultural Sciences, "Sweden's ditches and streams mapped better than ever using AI", 4 December 2025: <a href="https://www.slu.se/en/news/2025/12/swedens-ditches-and-streams-mapped-better-than-ever--with-the-help-of-ai/" target="_blank" rel="noopener">slu.se</a></li><li>Soininen, Kukko, Yu and others, "Predicting Growth of Individual Trees Directly and Indirectly Using 20-Year Bitemporal Airborne Laser Scanning Point Cloud Data", Forests 13, 2040, 30 November 2022: <a href="https://doi.org/10.3390/f13122040" target="_blank" rel="noopener">doi.org</a></li><li>Soininen, Yu, Hyyppä and Hyyppä, "Transferability of country-wide airborne laser scanning-based models for individual-tree attributes", Science of Remote Sensing 12, 100310, 2025: <a href="https://helda.helsinki.fi/server/api/core/bitstreams/b7c795af-d46b-4b14-a61f-aa0058194e88/content" target="_blank" rel="noopener">helda.helsinki.fi</a></li><li>US Geological Survey, "The 3D Elevation Program: Supporting North Dakota's Economy", Fact Sheet 2026-3006, 2026: <a href="https://pubs.usgs.gov/fs/2026/3006/fs20263006.pdf" target="_blank" rel="noopener">pubs.usgs.gov</a></li></ol>
+  </div>
+
+  <p class="art-about">Quarri is an AI-native data platform for the timber supply chain. It connects buying, production, sales and inventory for forest management, sawmill, wood products and pulp, paper and packaging operators.</p>
+
+  <aside class="author">
+    <img src="../assets/theo-leslie.webp" alt="Theo Leslie" width="76" height="76">
+    <div>
+      <div class="who">Theo Leslie</div>
+      <div class="role">CEO &amp; Co-founder, Quarri</div>
+      <p>Theo is ex-PwC and leads Quarri&rsquo;s AI implementations in forestry, sawmill and wood products businesses, including a publicly listed timberland company.</p>
+      <p class="disc">Researched and drafted with AI, reviewed and edited by Theo Leslie, CEO &amp; Co-founder of Quarri.</p>
+      <a class="li" href="https://www.linkedin.com/in/theo-leslie-quarri" target="_blank" rel="noopener">Theo on LinkedIn &rarr;</a>
+    </div>
+  </aside>
+
+
+</article>
+
+<section class="on-dark cta cta-forest" style="background-image:url('../images/opt/pexels-nc-farm-bureau-mark-12278574.webp')">
+  <div class="container">
+    <h2 class="display reveal">See it on <span class="coral">your own data.</span></h2>
+    <p class="lead reveal d1">Quarri live on your ERP within 30 days.</p>
+    <div class="hero-cta reveal d2"><a href="../book-a-demo.html" class="btn btn-primary">Book a call <span class="arw">&rarr;</span></a></div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-top">
+      <div>
+        <a href="../index.html" class="footer-logo"><img src="../assets/quarri-logo-white.png" alt="" width="24" height="24" loading="lazy" decoding="async"><span>Quarri</span></a>
+        <p class="footer-tag">The timber data platform.</p>
+      </div>
+      <div>
+        <h4>Platform</h4>
+        <ul>
+          <li><a href="../platform.html">Quarri Platform</a></li>
+          <li><a href="../how-it-works.html">How We Work</a></li>
+          <li><a href="../security.html">Security</a></li>
+          <li><a href="../pricing.html">Pricing</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Who we serve</h4>
+        <ul>
+          <li><a href="../forest-management.html">Forest Management</a></li>
+          <li><a href="../sawmills.html">Sawmills</a></li>
+          <li><a href="../wood-products.html">Wood Products</a></li>
+          <li><a href="../pulp-paper-packaging.html">Pulp, Paper &amp; Packaging</a></li>
+          <li><a href="../finance-and-strategy-teams.html">Finance &amp; Strategy</a></li>
+          <li><a href="../operations-teams.html">Operations</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../case-studies.html">Case studies</a></li>
+          <li><a href="../insights.html">Insights</a></li>
+          <li><a href="../faq.html">FAQ</a></li>
+          <li><a href="../support.html">Support</a></li>
+          <li><a href="../book-a-demo.html">Book a call</a></li>
+          <li><a href="https://app.quarri.ai/signup">Try Quarri free</a></li>
+          <li><a href="../privacy.html">Privacy</a></li>
+          <li><a href="../terms.html">Terms</a></li>
+          <li><a href="../free-tier-terms.html">Free tier terms</a></li>
+          <li><a href="https://www.linkedin.com/company/quarri" rel="me noopener" target="_blank">LinkedIn</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; Quarri AI Inc.</span>
+      <span>Encrypted &middot; US / EU residency &middot; No model training</span>
+      <span class="ck-line"><a href="#" class="ck-prefs" onclick="if(window.quarriConsentReset){window.quarriConsentReset();}return false;">Cookie preferences</a></span>
+      <a class="fb-social" href="https://www.linkedin.com/company/quarri" rel="me noopener" target="_blank" aria-label="Quarri on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var els=document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(en){en.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.1});
+    els.forEach(function(e){io.observe(e)});
+  } else { els.forEach(function(e){e.classList.add('in')}); }
+})();
+</script>
+<script src="../assets/consent.js?v=245" defer></script>
+<script src="../assets/blueprint.js?v=245" defer></script>
+</body>
+</html>

@@ -35,8 +35,9 @@
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap"></noscript>
-<link rel="stylesheet" href="../styles.css?v=153">
-<link rel="stylesheet" href="../components.css?v=153">
+<link rel="stylesheet" href="../styles.css?v=245">
+<link rel="stylesheet" href="../components.css?v=245">
+<meta name="quarri-modified" content="2026-12-17">
 <meta name="quarri-corpus" content="article">
 <meta name="quarri-section" content="Software and systems">
 <meta name="quarri-section-url" content="https://quarri.ai/insights/software-and-systems.html">
@@ -46,6 +47,7 @@
 <meta name="quarri-hero" content="https://quarri.ai/images/opt/corrugated-board-edge.webp">
 <meta name="quarri-hero-alt" content="Edge-on view of stacked corrugated board showing the fluting">
 <link rel="preload" as="image" href="../images/opt/corrugated-board-edge.webp" fetchpriority="high">
+<script src="../assets/slide.js?v=245"></script>
 
 <script type="application/ld+json" id="quarri-schema">
 {
@@ -155,7 +157,8 @@
       "breadcrumb": {
         "@id": "https://quarri.ai/insights/what-doesnt-a-converters-erp-tell-you.html#breadcrumb"
       },
-      "datePublished": "2026-09-28"
+      "datePublished": "2026-09-28",
+      "dateModified": "2026-12-17"
     },
     {
       "@type": "Person",
@@ -211,8 +214,8 @@
       <div class="nav-group">
         <a href="../how-it-works.html" tabindex="0" data-t="open" onclick="if(innerWidth<=1080){event.preventDefault();this.parentNode.classList.toggle(this.dataset.t)}">How it works</a>
         <div class="nav-pop">
-          <a class="np-ic" href="../index.html#platform"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
-          <a class="np-ic" href="../how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">A layer, not a migration</span></a>
+          <a class="np-ic" href="../platform.html"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
+          <a class="np-ic" href="../how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">From first connection to training</span></a>
         </div>
       </div>
       <div class="nav-group">
@@ -239,15 +242,15 @@
         </div>
       </div>
       <a href="../about.html">About</a>
-      <a href="https://app.quarri.ai/signup" class="nav-login">Sign in</a>
-      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Start free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="../book-a-demo.html">Request a demo <span class="arw" aria-hidden="true">&rarr;</span></a></span>
+      <a href="https://app.quarri.ai/login" class="nav-login">Sign in</a>
+      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Try Quarri free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="../book-a-demo.html">Book a call <span class="arw" aria-hidden="true">&rarr;</span></a></span>
     </nav>
   </div>
 </header>
 
 <div role="img" aria-label="Edge-on view of stacked corrugated board showing the fluting" class="art-hero" style="background-image:url('../images/opt/corrugated-board-edge.webp')">
   <div class="in">
-    <span class="meta">Software and systems &middot; 28 Sep 2026</span>
+    <span class="meta">Software and systems &middot; 28 Sep 2026 &middot; Updated Dec 2026</span>
     <h1>What doesn&#x27;t a converter&#x27;s ERP tell you?</h1>
     <p class="byline">Theo Leslie &middot; 4 min read</p>
   </div>
@@ -256,9 +259,9 @@
 <article class="article">
   <a class="art-back" href="software-and-systems.html">&larr; Software and systems</a>
 
-  <p class="standfirst">What was really run, and what it really cost. A packaging converter's ERP records the order, the specified grade, the standard cost, the shipment and the invoice. Where it costs at standard, it may not record the grade actually run when a substitute was used, the trim and set-up waste on that order, or the handling, freight and service that one customer needed and another didn't. Each of those changes margin, and each sits somewhere else: in the corrugator's records, on the floor, in logistics or in someone's head. So for a converter costing at standard, the figure the ERP reports least reliably is margin by order and by customer.</p>
-  <h2>What the usual answer says</h2>
-  <p>The usual answer is that a converter's ERP lacks machine data: real-time speeds, downtime, quality measures and shop-floor detail. It recommends manufacturing execution systems and sensors to fill the gap. Those systems help run the plant. They do not, on their own, put the cost of what happened back onto the order.</p>
+  <p class="standfirst">What was run, and what it cost. A packaging converter's ERP records the order, the specified grade, the standard cost, the shipment and the invoice. Where it costs at standard, it may not record the grade actually run when a substitute was used, the trim and set-up waste on that order, or the handling, freight and service that one customer needed and another didn't. Each of those changes margin, and each sits somewhere else: in the corrugator's records, on the floor, in logistics or in someone's head. So for a converter costing at standard, the figure the ERP reports least reliably is margin by order and by customer.</p>
+  <h2>Machine data and shop-floor systems</h2>
+  <p>The usual answer is that a converter's ERP lacks machine data: real-time speeds, downtime, quality measures and shop-floor detail. It recommends manufacturing execution systems and sensors to fill the gap. Those systems help run the plant, but they do not, on their own, put the cost of what happened back onto the order.</p>
   <figure class="art-fig">
   <svg viewBox="0 0 720 330" role="img" aria-label="Rebuilding an order's margin from the grade actually run, trim and set-up waste, freight, and handling and service, each held outside the ERP, then comparing it with the ERP's margin at standard and sorting orders by the gap">
     <defs><marker id="ah-057" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#888888"/></marker></defs>
@@ -299,15 +302,15 @@
   <p>An illustrative five-order example in the paper shows how sensitive waste is to such choices. Changing one stocked roll width by 75 millimetres moved corrugator waste on the same orders from 3.071% to 2.584%. The authors also observe why plants over-stock widths: "Because side trim is such an easily measured factor, it generally dominates in the stock size selection process." The costs that are harder to measure, inventory and lost corrugator time, get less weight.</p>
   <p>An ERP that costs at standard doesn't see this. It costs the order at the specified grade and a standard waste allowance. The upgrade and the actual trim show up, if at all, as a variance spread across the month.</p>
   <h2>Cost to serve</h2>
-  <p>The second gap is service. Plante Moran, in a <a href="https://www.plantemoran.com/explore-our-thinking/insight/2025/07/cost-to-serve" target="_blank" rel="noopener">July 2025 analysis of cost to serve</a>, lists costs that vary by customer, including ordering by EDI, fax or email, dedicated equipment and overtime. On where that data lives, it is direct: "Although you may be collecting the data, it probably doesn't reside entirely within your ERP or any other single system."</p>
+  <p>The second gap is service. Plante Moran, in a <a href="https://www.plantemoran.com/explore-our-thinking/insight/2025/07/cost-to-serve" target="_blank" rel="noopener">July 2025 analysis of cost to serve</a>, lists costs that vary by customer, including ordering by EDI, fax or email, dedicated equipment and overtime. It adds: "Although you may be collecting the data, it probably doesn't reside entirely within your ERP or any other single system."</p>
   <p>Its example is a consumer-packaged goods company, not a converter. It offered unique displays to its customers. It found that "'Easy' customers were subsidizing those with more service requirements". Repricing on cost to serve led to a 12% increase in EBITDA. That is one case reported by an adviser, in another industry, and it shows the direction more than the size.</p>
   <p>For a converter, the same pattern is familiar: short runs with their own dies and plates, rush orders that break the schedule, customers who want stock held. The ERP invoices them at the quoted price and costs them at standard.</p>
   <h2>What this leaves out</h2>
-  <p>The obvious gap, estimate against actual for makeready and run speed, is left aside here on purpose. Many converters already review it job by job. Substitution and cost to serve get less attention because the data for them sits outside the production system as well as outside the ERP.</p>
+  <p>The obvious gap, estimate against actual for makeready and run speed, is left aside here on purpose. Many converters already review it job by job. Substitution and cost to serve get less attention because the data for them is held outside the production system as well as outside the ERP.</p>
   <h2>How to find the gap</h2>
   <p>Pick twenty recent orders across customers and run lengths. For each, rebuild margin from what happened: the grade run, the actual trim and set-up waste, the freight, any special handling or storage. Compare it with the margin the ERP reported, and sort the orders by the size of the gap.</p>
   <p>AI helps with the rebuild, which is slow by hand. The key is the order or job number. A model can read it from corrugator reports, freight bills and emailed changes and attach each record to its order. It fails where a record carries no job number, such as a freight bill for a combined load. Those need a rule for splitting cost, set by a person.</p>
-  <h2>When it doesn't apply</h2>
+  <h2>Converters that already cost by order</h2>
   <p>Converters that already capture actual material and waste per order, as some industry-specific systems do, and cost from them rather than from standards, will find a smaller gap. Plants running long, repeat orders on a few grades have less substitution and less set-up to allocate. And the 2020 study describes one integrated company's stock policy, so its percentages illustrate sensitivity, not typical waste.</p>
   <p><a href="../pulp-paper-packaging.html">Quarri for pulp, paper and packaging</a> is built around how a fibre operation runs, from furnish to converted order.</p>
 
@@ -337,8 +340,8 @@
 <section class="on-dark cta cta-forest" style="background-image:url('../images/opt/pexels-nc-farm-bureau-mark-12278574.webp')">
   <div class="container">
     <h2 class="display reveal">See it on <span class="coral">your own data.</span></h2>
-    <p class="lead reveal d1">Live in two weeks, on the systems you already run.</p>
-    <div class="hero-cta reveal d2"><a href="../book-a-demo.html" class="btn btn-primary">Request a demo <span class="arw">&rarr;</span></a></div>
+    <p class="lead reveal d1">Quarri live on your ERP within 30 days.</p>
+    <div class="hero-cta reveal d2"><a href="../book-a-demo.html" class="btn btn-primary">Book a call <span class="arw">&rarr;</span></a></div>
   </div>
 </section>
 
@@ -352,9 +355,10 @@
       <div>
         <h4>Platform</h4>
         <ul>
-          <li><a href="../index.html#platform">Modules</a></li>
+          <li><a href="../platform.html">Quarri Platform</a></li>
           <li><a href="../how-it-works.html">How We Work</a></li>
           <li><a href="../security.html">Security</a></li>
+          <li><a href="../pricing.html">Pricing</a></li>
         </ul>
       </div>
       <div>
@@ -363,17 +367,24 @@
           <li><a href="../forest-management.html">Forest Management</a></li>
           <li><a href="../sawmills.html">Sawmills</a></li>
           <li><a href="../wood-products.html">Wood Products</a></li>
+          <li><a href="../pulp-paper-packaging.html">Pulp, Paper &amp; Packaging</a></li>
+          <li><a href="../finance-and-strategy-teams.html">Finance &amp; Strategy</a></li>
+          <li><a href="../operations-teams.html">Operations</a></li>
         </ul>
       </div>
       <div>
         <h4>Company</h4>
         <ul>
           <li><a href="../about.html">About</a></li>
+          <li><a href="../case-studies.html">Case studies</a></li>
           <li><a href="../insights.html">Insights</a></li>
-          <li><a href="../pricing.html">Pricing</a></li>
           <li><a href="../faq.html">FAQ</a></li>
-          <li><a href="../book-a-demo.html">Request a demo</a></li>
-          <li><a href="https://app.quarri.ai/signup">Start free</a></li>
+          <li><a href="../support.html">Support</a></li>
+          <li><a href="../book-a-demo.html">Book a call</a></li>
+          <li><a href="https://app.quarri.ai/signup">Try Quarri free</a></li>
+          <li><a href="../privacy.html">Privacy</a></li>
+          <li><a href="../terms.html">Terms</a></li>
+          <li><a href="../free-tier-terms.html">Free tier terms</a></li>
           <li><a href="https://www.linkedin.com/company/quarri" rel="me noopener" target="_blank">LinkedIn</a></li>
         </ul>
       </div>
@@ -396,7 +407,7 @@
   } else { els.forEach(function(e){e.classList.add('in')}); }
 })();
 </script>
-<script src="../assets/consent.js?v=153" defer></script>
-<script src="../assets/blueprint.js?v=153" defer></script>
+<script src="../assets/consent.js?v=245" defer></script>
+<script src="../assets/blueprint.js?v=245" defer></script>
 </body>
 </html>

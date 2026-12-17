@@ -31,8 +31,10 @@
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap"></noscript>
-<link rel="stylesheet" href="styles.css?v=153">
-<link rel="stylesheet" href="components.css?v=154">
+<link rel="stylesheet" href="styles.css?v=245">
+<link rel="stylesheet" href="components.css?v=245">
+<link rel="stylesheet" href="assets/scenes.css?v=245">
+<script src="assets/slide.js?v=245"></script>
 
 <script type="application/ld+json" id="quarri-schema">
 {
@@ -145,8 +147,8 @@
       <div class="nav-group">
         <a href="how-it-works.html" tabindex="0" data-t="open" onclick="if(innerWidth<=1080){event.preventDefault();this.parentNode.classList.toggle(this.dataset.t)}">How it works</a>
         <div class="nav-pop">
-          <a class="np-ic" href="index.html#platform"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
-          <a class="np-ic" href="how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">A layer, not a migration</span></a>
+          <a class="np-ic" href="platform.html"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
+          <a class="np-ic" href="how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">From first connection to training</span></a>
         </div>
       </div>
       <div class="nav-group">
@@ -173,8 +175,8 @@
         </div>
       </div>
       <a href="about.html">About</a>
-      <a href="https://app.quarri.ai/signup" class="nav-login">Sign in</a>
-      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Start free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="book-a-demo.html">Request a demo <span class="arw" aria-hidden="true">&rarr;</span></a></span>
+      <a href="https://app.quarri.ai/login" class="nav-login">Sign in</a>
+      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Try Quarri free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="book-a-demo.html">Book a call <span class="arw" aria-hidden="true">&rarr;</span></a></span>
     </nav>
   </div>
 </header>
@@ -182,337 +184,101 @@
 <main id="main">
 <!-- HERO -->
 <section class="hero-full">
-  <div class="hf-bg" style="background-image:url('images/opt/pexels-tiger-lily-4483860.webp')" aria-hidden="true"></div>
+  <div class="hf-bg" style="background-image:url('images/opt/manufacturing-vertical-page-2.webp')" aria-hidden="true"></div>
   <div class="container">
     <span class="label reveal">// Wood Products</span>
     <h1 class="display reveal d1">AI built around how a <span class="coral">wood products plant runs.</span></h1>
-    <p class="lead reveal d2">Rough and kiln-dried lumber into finished product: flooring, mouldings, window frames, joinery, pallets, panels and engineered wood. Where the order book meets real capacity.</p>
-    <div class="chain reveal d2" aria-label="Position in the timber chain"><a class="cnode" href="forest-management.html">Land &rarr; log</a><span class="csep">&rarr;</span><a class="cnode" href="sawmills.html">Log &rarr; lumber</a><span class="csep">&rarr;</span><span class="cnode on">Lumber &rarr; finished</span><span class="csep">&rarr;</span><a class="cnode" href="pulp-paper-packaging.html">Fibre &rarr; board</a></div>
-    <div class="op-spine reveal d3" aria-label="The operating process"><span class="sp">Quote</span><span class="ssep">&rarr;</span><span class="sp">Order</span><span class="ssep">&rarr;</span><span class="sp">Machine</span><span class="ssep">&rarr;</span><span class="sp">Mould</span><span class="ssep">&rarr;</span><span class="sp">Finish</span><span class="ssep">&rarr;</span><span class="sp">Dispatch</span></div>
+    <p class="lead reveal d2">For millwork, flooring, joinery, pallet and panel plants. See orders, purchasing, stock and margin together.</p>
+    <p class="nomig"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 14h18v6H3zM6 17h3"/><path class="f" d="M7 8h10v4H7z"/></svg><span><b>No ERP migration.</b> Quarri sits on top of the systems you have.</span></p>
     <div class="hero-cta reveal d3">
-      <a href="book-a-demo.html" class="btn btn-primary">Request a demo <span class="arw">&rarr;</span></a>
+      <a href="book-a-demo.html" class="btn btn-primary">Book a call <span class="arw">&rarr;</span></a>
       <a href="#process" class="btn btn-ghost">Your process <span class="arw">&rarr;</span></a>
     </div>
   </div>
 </section>
 
-<!-- WHO -->
-<div class="trust">
-  <div class="container">
-    <span class="label reveal">// Built for</span>
-    <div class="who-grid reveal d1">
-      <div class="who-cell"><span class="who-n">01</span><span class="who-t">Millwork and flooring manufacturers</span></div>
-      <div class="who-cell"><span class="who-n">02</span><span class="who-t">Window, door and joinery shops</span></div>
-      <div class="who-cell"><span class="who-n">03</span><span class="who-t">Pallet, crating and cut-stock producers</span></div>
-      <div class="who-cell"><span class="who-n">04</span><span class="who-t">Panel and engineered wood plants</span></div>
-    </div>
-  </div>
-</div>
+<section class="bg-white" style="padding:clamp(48px,6vh,72px) 0">
+  <div class="container"><div class="qv-stats four"><div><b>Six figures</b><span>Of purchasing savings proven</span></div><div><b>~3x</b><span>The stock a planning team could see</span></div><div><b>6 in 10</b><span>Purchase orders that arrived late</span></div><div><b>Daily</b><span>Plan of what to buy and what to make</span></div></div></div>
+</section>
 
-<!-- STATS -->
-<section class="on-dark">
+<section id="dashboard" class="bordered bg-white">
   <div class="container">
-    <div class="section-intro">
-      <span class="label reveal">// From live deployments</span>
-      <h2 class="reveal d1">Real numbers from <span class="coral">real operations.</span></h2>
-    </div>
-    <div class="stats reveal d2">
-      <div class="stat"><div class="num">4 in 10</div><div class="lbl">Purchase orders arriving on or before their promised date</div></div>
-      <div class="stat"><div class="num">~1 sec</div><div class="lbl">To re-solve the full order book against real capacity</div></div>
-      <div class="stat"><div class="num">Six figures</div><div class="lbl">Of proven procurement saving, evidenced line by line</div></div>
-      <div class="stat"><div class="num">35%</div><div class="lbl">Of stocked SKUs found dead, unsold for over twelve months</div></div>
-    </div>
-    <p class="lead reveal d3" style="margin-top:38px;font-size:14px;max-width:70ch">Every figure traces to a working paper. Where a number is unproven, we say so.</p>
+    <div class="section-intro" style="margin-bottom:0"><span class="label reveal">// Inventory forecast</span><h2 class="reveal d1">What to <span class="coral">reorder this month.</span></h2></div>
+    <p class="lead reveal d2 t-lead">Demand, stock, open orders and supplier lead times are combined for every product. Quarri shows what to buy, what to make from stock you hold and what to clear.</p>
+    <div class="qs-box"><div class="qs fg is1 is2 is3" data-t="300,900,1700" role="img" aria-label="Weeks of cover for five products, with one to reorder now and its stock forecast"><div class="fg-h"><b>Stock cover by product</b><span>Weeks</span></div><div class="fg-2"><div><div class="ro h"><span>Product</span><span>On hand</span><span>On order</span><span></span><span>Weeks</span><span></span></div><div class="ro qs-fade f1 d0 hot"><span>5/4 red oak, 8 ft</span><span>12,400</span><span>0</span><u><i style="width:28%"></i></u><span>3.4</span><em class="a1">Reorder now</em></div><div class="ro qs-fade f1 d1"><span>Primed trim, 12 ft</span><span>8,150</span><span>6,000</span><u><i style="width:45%"></i></u><span>5.4</span><em class="a0">Enough</em></div><div class="ro qs-fade f1 d2"><span>1x6 T&amp;G</span><span>3,900</span><span>0</span><u><i style="width:25%"></i></u><span>3.0</span><em class="a2">Make from 2x6</em></div><div class="ro qs-fade f2 d0"><span>Maple, select</span><span>15,700</span><span>4,500</span><u><i style="width:65%"></i></u><span>7.8</span><em class="a0">Enough</em></div><div class="ro qs-fade f2 d1"><span>Poplar, common</span><span>28,300</span><span>0</span><u><i style="width:97%"></i></u><span>11.6</span><em class="a0">Clear stock</em></div></div><div class="fg-c qs-fade f3"><small>5/4 red oak, next 12 weeks</small><svg viewBox="0 0 400 190" preserveAspectRatio="none" aria-hidden="true"><path class="g" d="M0 40H400M0 95H400M0 150H400"/><path class="b" d="M0 128H400"/><path class="a" d="M0 112 90 174 90 64 250 174 250 64 400 167"/></svg><div class="gl-k"><span><i></i>Stock</span><span><i class="bu"></i>Reorder point</span></div><p><b>Order 14,000 BF by 18 December</b><br>Supplier B, 19 days on average</p></div></div></div></div>
+    <p class="qs-ill">Illustrative data.</p><a class="qv-more sg" href="deployment-live-inventory.html">Live inventory <span class="arw">&rarr;</span></a>
   </div>
 </section>
 
-<!-- THE PROCESS -->
-<section id="process">
+<section id="process" class="bordered">
   <div class="container">
-    <div class="section-intro">
-      <span class="label reveal">// Your operating cycle</span>
-      <h2 class="reveal d1">Four phases, from the order taken <span class="coral">to the margin earned.</span></h2>
-      <p class="lead reveal d2">This is the most varied link in the chain, from a two-moulder shop to a panel line. The cycle below is the same in all of them, and so is the place the information breaks down.</p>
-    </div>
-  </div>
-  <div class="phase-track"><div class="pt-in"><a href="#phase-1"><span class="n">01</span>Sales &amp; Receipts</a><a href="#phase-2"><span class="n">02</span>Procurement &amp; Margin</a><a href="#phase-3"><span class="n">03</span>Inventory</a><a href="#phase-4"><span class="n">04</span>Scheduling &amp; PO Optimisation</a></div></div>
-  <div class="container">
-    <div class="modrow reveal" id="phase-1" style="border-top:0">
-      <div class="mr-copy">
-        <div class="wf-stage"><span class="num">01</span></div>
-        <div class="mr-name"><h3>Sales &amp; Receipts</h3></div>
-        <p class="stage-line">Quote &middot; order &middot; ship &middot; receipt</p>
-        <p>Every rep runs their own book, and nobody sees all of them together until somebody rebuilds the month in a spreadsheet. A rep's best month on revenue can be their worst on margin, because discount, freight and the product mix they happened to sell all land somewhere else. By the time that shows up the quarter is priced.</p>
-        <div class="ph-opt">
-          <div class="ph-callout">
-            <span class="ph-opt-l">// Margin intelligence</span>
-            <p class="ph-opt-line">Quarri gives every rep a live book with revenue and margin side by side, so the mix that actually earns is visible while the quarter can still be changed.</p>
-          </div>
-          <ul class="mr-list"><li>Every rep's book live, not rebuilt each month</li><li>Revenue and margin ranked side by side</li><li>Receipts tracked against what was shipped</li><li>Customer and product mix visible per rep</li></ul>
-          <div class="ph-caps"><span>Sales rep performance</span><span>Margin by customer</span><span>Order to receipt</span></div>
-        </div>
-      </div>
-      <div class="mr-vis">
-        <figure class="mr-photo"><img src="images/opt/pexels-nc-farm-bureau-mark-12278572.webp" width="1200" height="800" loading="lazy" decoding="async" alt="Wall of banded finished lumber packs stacked to the roof of a warehouse"></figure>
-        <div class="wf-panel">
-          <div class="pt"><span>// Margin by rep &middot; against team</span><em>1 flagged</em></div>
-          <svg viewBox="0 0 360 130" aria-hidden="true"><line x1="8" y1="42" x2="352" y2="42" stroke="rgba(255,255,255,.35)" stroke-dasharray="4 5"/>
-  <text x="10" y="36" class="mono-s">TEAM AVERAGE</text><rect x="42" y="32" width="34" height="72" rx="3" fill="#35a05f" opacity=".75"/>
-  <text x="42" y="118" class="mono-s">REP A</text><rect x="118" y="40" width="34" height="64" rx="3" fill="#35a05f" opacity=".75"/>
-  <text x="118" y="118" class="mono-s">REP B</text><rect x="194" y="54" width="34" height="50" rx="3" fill="#35a05f" opacity=".75"/>
-  <text x="194" y="118" class="mono-s">REP C</text><rect x="270" y="84" width="34" height="20" rx="3" fill="#c0392b" opacity=".9"/>
-  <text x="270" y="118" class="mono-s">REP D</text><text x="266" y="77" class="mono-r">FLAG</text></svg>
-          <p class="cap">The biggest book is not always the best one. Volume and margin rarely rank the reps in the same order.</p>
-        </div>
-      </div>
-    </div>
-    <div class="modrow flip reveal" id="phase-2" style="border-top:1px solid var(--rule)">
-      <div class="mr-copy">
-        <div class="wf-stage"><span class="num">02</span></div>
-        <div class="mr-name"><h3>Procurement &amp; Margin</h3></div>
-        <p class="stage-line">Source &middot; buy &middot; receive &middot; benchmark</p>
-        <p>Buying runs across a long tail of suppliers, priced in different units on different terms, so almost nothing is like for like. Without a comparison nobody can say whether a price was good, only whether it was normal. Price is only half of it: a supplier who is cheap and late costs more than one who is dearer and dependable, and almost nobody scores that. At one operation six in ten purchase orders were arriving late and nobody had ever measured it.</p>
-        <div class="ph-opt">
-          <div class="ph-callout">
-            <span class="ph-opt-l">// Cost benchmarking</span>
-            <p class="ph-opt-line">Quarri compares every purchase line against your own buying, scores each supplier on promised against actual, and matches the order to the receipt and the invoice in the same pass.</p>
-          </div>
-          <ul class="mr-list"><li>Every purchase line compared with your own buying</li><li>Suppliers scored on promised against actual dates</li><li>Purchase, receipt and invoice matched per line</li><li>Unit and conversion errors caught, not carried</li><li>Input costs tracked against published price indices</li></ul>
-          <div class="ph-caps"><span>Cost benchmarking</span><span>Supplier reliability</span><span>Purchase to invoice match</span><span>Price index overlay</span></div>
-        </div>
-      </div>
-      <div class="mr-vis">
-        <figure class="mr-photo"><img src="images/opt/forestry-vertical-page-2.webp" width="1200" height="800" loading="lazy" decoding="async" alt="Stickered lumber stacked in a shed, the rough stock a plant buys in"></figure>
-        <div class="wf-panel">
-          <div class="pt"><span>// Purchase against invoice</span><em>unit error caught</em></div>
-          <svg viewBox="0 0 360 130" aria-hidden="true">
-  <rect x="6" y="34" width="100" height="56" rx="6" fill="rgba(255,255,255,.06)" stroke="rgba(255,255,255,.16)"/>
-  <text x="18" y="55" class="mono-s">BOOKED</text>
-  <text x="18" y="76" class="mono-w" style="font-size:11px">AS KEYED</text><rect x="130" y="34" width="100" height="56" rx="6" fill="rgba(255,255,255,.06)" stroke="rgba(255,255,255,.16)"/>
-  <text x="142" y="55" class="mono-s">ACTUAL</text>
-  <text x="142" y="76" class="mono-w" style="font-size:11px">1000x LESS</text><rect x="254" y="34" width="100" height="56" rx="6" fill="rgba(192,57,43,.12)" stroke="rgba(192,57,43,.45)"/>
-  <text x="266" y="55" class="mono-s">ERROR</text>
-  <text x="266" y="76" class="mono-r" style="font-size:11px">CAUGHT</text><path d="M108 62h20" stroke="rgba(255,255,255,.32)" stroke-width="1.2"/><path d="m124 58 6 4-6 4" fill="none" stroke="rgba(255,255,255,.32)" stroke-width="1.2"/><path d="M232 62h20" stroke="rgba(255,255,255,.32)" stroke-width="1.2"/><path d="m248 58 6 4-6 4" fill="none" stroke="rgba(255,255,255,.32)" stroke-width="1.2"/>
-  <line x1="6" y1="108" x2="354" y2="108" stroke="rgba(255,255,255,.1)" stroke-dasharray="2 5"/>
-  <text x="6" y="124" class="mono-s">MATCHED AT THE LEVEL THAT ACTUALLY JOINS</text>
-</svg>
-          <p class="cap">A single unit-of-measure error had inflated purchase spend for years and turned a healthy margin into a reported loss.</p>
-        </div>
-      </div>
-    </div>
-    <div class="modrow reveal" id="phase-3" style="border-top:1px solid var(--rule)">
-      <div class="mr-copy">
-        <div class="wf-stage"><span class="num">03</span></div>
-        <div class="mr-name"><h3>Inventory</h3></div>
-        <p class="stage-line">Stock &middot; reman &middot; lead time &middot; cover</p>
-        <p>Inventory usually gets managed backwards: you look at what you hold and react to it. What actually decides whether you meet next month's orders is what that stock can become and how long each path takes. Which items can be remanufactured into what, how a reman run compares with a fresh production run, and what your suppliers' lead times really are rather than what their terms say. Without that, stock is either short or dead, and both cost you.</p>
-        <div class="ph-opt">
-          <div class="ph-callout">
-            <span class="ph-opt-l">// Proactive cover</span>
-            <p class="ph-opt-line">Quarri holds one live position across stock on hand, reman routes, production and reman times and real supplier lead times, so cover is calculated against the orders you actually have to meet.</p>
-          </div>
-          <ul class="mr-list"><li>On-hand stock joined to what it can become</li><li>Reman routes and run times held per product</li><li>Supplier lead times measured, not taken from terms</li><li>Cover calculated against every open purchase order</li><li>Ageing stock flagged well before it goes dead</li></ul>
-          <div class="ph-caps"><span>Proactive cover</span><span>Reman routes</span><span>Supplier lead times</span></div>
-        </div>
-      </div>
-      <div class="mr-vis">
-        <figure class="mr-photo"><img src="images/opt/pexels-tiger-lily-4483608.webp" width="1200" height="800" loading="lazy" decoding="async" alt="Aisles of pallet racking in a distribution warehouse"></figure>
-        <div class="wf-panel">
-          <div class="pt"><span>// Cover against open POs</span><em>8% short</em></div>
-          <svg viewBox="0 0 360 152" aria-hidden="true"><text x="6" y="21" class="mono-s">ON HAND</text>
-  <rect x="6" y="26" width="250" height="9" rx="3" fill="rgba(255,255,255,.1)"/>
-  <rect x="6" y="26" width="115" height="9" rx="3" fill="#35a05f" opacity=".85"/>
-  <text x="266" y="34" class="mono-g">46%</text><text x="6" y="51" class="mono-s">VIA REMAN</text>
-  <rect x="6" y="56" width="250" height="9" rx="3" fill="rgba(255,255,255,.1)"/>
-  <rect x="6" y="56" width="75" height="9" rx="3" fill="#35a05f" opacity=".85"/>
-  <text x="266" y="64" class="mono-g">30%</text><text x="6" y="81" class="mono-s">ON ORDER</text>
-  <rect x="6" y="86" width="250" height="9" rx="3" fill="rgba(255,255,255,.1)"/>
-  <rect x="6" y="86" width="40" height="9" rx="3" fill="#35a05f" opacity=".85"/>
-  <text x="266" y="94" class="mono-g">16%</text><text x="6" y="111" class="mono-s">SHORT</text>
-  <rect x="6" y="116" width="250" height="9" rx="3" fill="rgba(255,255,255,.1)"/>
-  <rect x="6" y="116" width="20" height="9" rx="3" fill="#c0392b" opacity=".85"/>
-  <text x="266" y="124" class="mono-r">8%</text><text x="6" y="144" class="mono-s">COVER ASSEMBLED FROM STOCK, REMAN ROUTES AND INBOUND</text></svg>
-          <p class="cap">Cover for the open order book, built from what you hold, what it can be remanufactured into and what is inbound. The gap shows while there is still time to close it.</p>
-        </div>
-      </div>
-    </div>
-    <div class="modrow flip reveal" id="phase-4" style="border-top:1px solid var(--rule)">
-      <div class="mr-copy">
-        <div class="wf-stage"><span class="num">04</span></div>
-        <div class="mr-name"><h3>Scheduling &amp; PO Optimisation</h3></div>
-        <p class="stage-line">Schedule &middot; route &middot; promise &middot; deliver</p>
-        <p>A purchase order is a promise with a date on it, and the plant has several ways to meet each one. The difficulty is that they compete. The rough stock that would fill one order fastest is the stock another order needs, and the moulder that could run both is only free on Thursday. Scheduled one at a time you hit most of your orders. Scheduled together you can hit all of them.</p>
-        <div class="ph-opt">
-          <div class="ph-callout">
-            <span class="ph-opt-l">// Smart Scheduler</span>
-            <p class="ph-opt-line">Quarri takes the live inventory position and routes every open order through the plant together, so the schedule you run is the one that hits every purchase order rather than the one that hits the loudest.</p>
-          </div>
-          <ul class="mr-list"><li>Every open PO scheduled together, not one at a time</li><li>The live inventory position drives what can be promised</li><li>Routes chosen so orders stop competing for stock</li><li>Same-product runs sequenced into one setup</li></ul>
-          <div class="ph-caps"><span>PO on-time delivery</span><span>Order routing</span><span>Capacity sequencing</span></div>
-        </div>
-      </div>
-      <div class="mr-vis">
-        <figure class="mr-photo"><img src="images/opt/pexels-mandiri-abadi-396768996-14805033.webp" width="1200" height="800" loading="lazy" decoding="async" alt="Operator running a milling machine cutting panel product, sawdust in the air"></figure>
-        <div class="wf-panel">
-          <div class="pt"><span>// Open POs, all routed</span><em>4 of 4 on time</em></div>
-          <svg viewBox="0 0 360 130" aria-hidden="true"><text x="6" y="12" class="mono-w">4 OPEN ORDERS &middot; ROUTED TOGETHER</text><line x1="6" y1="18" x2="354" y2="18" stroke="rgba(255,255,255,.14)"/><g class="dr-up" style="animation-delay:0.10s"><text x="6" y="38" class="mono-s">PO-2291</text><text x="132" y="38" class="mono-g">FROM STOCK</text><rect x="196" y="31" width="18" height="9" rx="2" fill="#2d8a4e" class="dr-bar" style="animation-delay:0.16s"/><text x="308" y="38" class="mono-g">2d</text></g><g class="dr-up" style="animation-delay:0.20s"><text x="6" y="57" class="mono-s">PO-2294</text><text x="132" y="57" class="mono-g">MACHINE FROM ROUGH</text><rect x="196" y="50" width="37" height="9" rx="2" fill="#2d8a4e" class="dr-bar" style="animation-delay:0.26s"/><text x="308" y="57" class="mono-g">4d</text></g><g class="dr-up" style="animation-delay:0.30s"><text x="6" y="76" class="mono-s">PO-2297</text><text x="132" y="76" class="mono-g">VIA REMAN</text><rect x="196" y="69" width="56" height="9" rx="2" fill="#2d8a4e" class="dr-bar" style="animation-delay:0.36s"/><text x="308" y="76" class="mono-g">6d</text></g><g class="dr-up" style="animation-delay:0.40s"><text x="6" y="95" class="mono-s">PO-2301</text><text x="132" y="95" class="mono-g">BUY IN, THEN MACHINE</text><rect x="196" y="88" width="104" height="9" rx="2" fill="#35a05f" class="dr-bar" style="animation-delay:0.46s"/><text x="308" y="95" class="mono-g">11d</text></g><text x="6" y="124" class="mono-s">ILLUSTRATIVE &middot; ROUTED TOGETHER, NOT ORDER BY ORDER</text></svg>
-          <p class="cap">Four open orders sent down four different paths so none of them competes for the same stock. All four land inside their promise date.</p>
-        </div>
-      </div>
-    </div>
+    <div class="section-intro" style="margin-bottom:0"><span class="label reveal">// Your process</span><h2 class="reveal d1">Sales, purchasing, stock <span class="coral">and production.</span></h2></div>
+    <ol class="tl tl2"><li><div class="tl-m"><i></i>Sales</div><div class="tl-b"><div class="tl-r"><div class="tl-c"><h3>See margin beside revenue</h3><p>Every rep&rsquo;s sales and margin, up to date and side by side.</p><a class="qv-more" href="deployment-margin-and-purchasing.html">Margin and purchasing <span class="arw">&rarr;</span></a></div><div class="tl-s"><div class="qs-box"><div class="qs is1 is2 is3" data-t="300,1200,2400" role="img" aria-label="Revenue and margin for four sales reps"><div class="qs-win qs-soft" style="inset:12% 8% 17%;padding:1.8em 1.3em"><div class="qs-tb"><div class="hd2" style="grid-template-columns:1.3fr 1fr 1fr 3.4em"><span></span><span>Revenue</span><span>Margin</span><span></span></div><div class="qs-fade f1" style="grid-template-columns:1.3fr 1fr 1fr 3.4em"><span>Rep 1</span><span>$4.1M</span><span>26%</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4.500 12.500 5 5 10-11"/></svg></span></div><div class="qs-fade f1" style="grid-template-columns:1.3fr 1fr 1fr 3.4em"><span>Rep 2</span><span>$3.2M</span><span>24%</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4.500 12.500 5 5 10-11"/></svg></span></div><div class="qs-fade f2 bad" style="grid-template-columns:1.3fr 1fr 1fr 3.4em"><span>Rep 3</span><span>$5.6M</span><span class="qs-cor">14%</span><span><b class="qs-cor" style="font-weight:500">Low</b></span></div><div class="qs-fade f2" style="grid-template-columns:1.3fr 1fr 1fr 3.4em"><span>Rep 4</span><span>$2.4M</span><span>29%</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4.500 12.500 5 5 10-11"/></svg></span></div></div></div><div class="qs-tag qs-fade f3" style="right:5%;bottom:9%">High sales, low margin</div></div></div></div></div><div class="tl-a"><em>Applications</em><div><b>Sales dashboards</b><span>Open orders, recent orders and accounts that are slowing down.</span></div><div><b>Receivables</b><span>Who to chase, and who&rsquo;s over their credit limit.</span></div></div></div></li><li><div class="tl-m"><i></i>Purchasing</div><div class="tl-b"><div class="tl-r flip"><div class="tl-c"><h3>Compare prices like for like</h3><p>Every purchase is compared on product, length and quarter, and each supplier is scored on promised against actual delivery dates.</p><a class="qv-more" href="deployment-margin-and-purchasing.html">Margin and purchasing <span class="arw">&rarr;</span></a></div><div class="tl-s"><div class="qs-box"><div class="qs is1 is2 is3" data-t="300,1200,2100" role="img" aria-label="The price of one product compared across four suppliers"><img class="qs-bg" src="images/opt/osb-panel-close-sm.webp" alt="Close-up of rough-sawn lumber ends in a stack" loading="lazy"><div class="qs-win" style="inset:14% 9% 20%;padding:1.5em 1.7em"><div class="qs-ttl">Price of one board by supplier</div><div class="qs-ln qs-fade f1"><span style="width:6.2em">Supplier A</span><div style="flex:1"><em style="display:block;--v:52%"></em></div></div><div class="qs-ln qs-fade f1 d1"><span style="width:6.2em">Supplier B</span><div style="flex:1"><em style="display:block;--v:58%"></em></div></div><div class="qs-ln qs-fade f2 hot"><span style="width:6.2em">Supplier C</span><div style="flex:1"><em style="display:block;--v:84%"></em></div></div><div class="qs-ln qs-fade f1 d3"><span style="width:6.2em">Supplier D</span><div style="flex:1"><em style="display:block;--v:49%"></em></div></div></div><div class="qs-tag qs-fade f3" style="right:5%;bottom:13%">Paying more than the others</div></div></div></div></div><div class="tl-a"><em>Applications</em><div><b>Supplier prices</b><span>What each supplier charges for the same product.</span></div><div><b>Delivery record</b><span>Promised against actual dates, by supplier.</span></div></div></div></li><li><div class="tl-m"><i></i>Stock</div><div class="tl-b"><div class="tl-r"><div class="tl-c"><h3>Count what you can make from stock</h3><p>Stock cover includes what&rsquo;s on hand, what can be remanufactured and what&rsquo;s on its way.</p><a class="qv-more" href="deployment-live-inventory.html">Live inventory <span class="arw">&rarr;</span></a></div><div class="tl-s"><div class="qs-box"><div class="qs is1 is2" data-t="400,1300" role="img" aria-label="One product&rsquo;s demand met from stock, remanufacturing and purchasing"><div class="qs-win qs-soft" style="inset:11% 9% 13%;padding:1.5em 1.7em"><div class="qs-ttl">1x6 T&amp;G, 600 needed</div><div class="tl-split" style="display:flex;height:2.4em;margin:.6em 0 .4em"><u style="display:block;width:46%;background:#dcdad3"></u><u style="display:block;width:34%;background:#b9b4a6"></u><u style="display:block;width:20%;background:#da7756"></u></div><div class="qs-fade f2 d0" style="display:flex;align-items:center;gap:.8em;padding:.72em 0;border-bottom:1px solid var(--rule)"><u style="width:.8em;height:.8em;background:#dcdad3"></u><span style="flex:1">On hand</span><span>276</span></div><div class="qs-fade f2 d1" style="display:flex;align-items:center;gap:.8em;padding:.72em 0;border-bottom:1px solid var(--rule)"><u style="width:.8em;height:.8em;background:#b9b4a6"></u><span style="flex:1">Can be made</span><span>204</span></div><div class="qs-fade f2 d2" style="display:flex;align-items:center;gap:.8em;padding:.72em 0;border-bottom:1px solid var(--rule)"><u style="width:.8em;height:.8em;background:#da7756"></u><span style="flex:1">To buy</span><span>120</span></div></div></div></div></div></div><div class="tl-a"><em>Applications</em><div><b>Stock on hand</b><span>Every branch and yard on one page, with its age.</span></div><div><b>Dead and excess stock</b><span>What hasn&rsquo;t sold for a year, and where it is.</span></div></div></div></li><li><div class="tl-m"><i></i>Production</div><div class="tl-b"><div class="tl-r flip"><div class="tl-c"><h3>Meet promised delivery dates</h3><p>Open orders are planned together, so two jobs aren&rsquo;t booked on the same stock or machine. Late and tight jobs are marked early.</p><a class="qv-more" href="deployment-smart-scheduling.html">Smart scheduling <span class="arw">&rarr;</span></a></div><div class="tl-s"><div class="qs-box"><div class="qs is1 is2 is3" data-t="300,1300,2100" role="img" aria-label="Four production jobs with the days to spare on each, one of them late"><img class="qs-bg" src="images/opt/timber-roof-framing-sm.webp" alt="End of a banded lumber pack, each board stamped" loading="lazy"><div class="qs-win" style="inset:14% 9% 20%;padding:1.5em 1.7em"><div class="qs-ttl">Days to spare</div><div class="qs-ln qs-fade f1 d0"><span>Job 204</span><div style="flex:1"><em style="display:block;--v:62%"></em></div><b style="font-weight:400">6 days</b></div><div class="qs-ln qs-fade f1 d1"><span>Job 207</span><div style="flex:1"><em style="display:block;--v:38%"></em></div><b style="font-weight:400">3 days</b></div><div class="qs-ln qs-fade f2 hot"><span>Job 211</span><div style="flex:1"><em style="display:block;--v:12%"></em></div><b style="font-weight:400">Late</b></div><div class="qs-ln qs-fade f1 d3"><span>Job 215</span><div style="flex:1"><em style="display:block;--v:74%"></em></div><b style="font-weight:400">8 days</b></div></div><div class="qs-tag qs-fade f3" style="right:5%;bottom:13%">Needs a decision today</div></div></div></div></div><div class="tl-a"><em>Applications</em><div><b>Make or buy</b><span>Whether a shortage can be made in-house.</span></div><div><b>Production schedule</b><span>Open jobs on a timeline, by operation.</span></div></div></div></li></ol>
+    <p class="qs-ill">Illustrative data.</p>
   </div>
 </section>
 
-
-
-
-
-<!-- AI NATIVE, THE ARGUMENT -->
-<section class="bg-white bordered" id="ai-native">
+<section id="quoting" class="bordered bg-white">
   <div class="container">
-    <div class="section-intro">
-      <span class="label reveal">// Why it can do this at all</span>
-      <h2 class="reveal d1">AI at the foundation. <span class="coral">Not retrofitted.</span></h2>
-      <p class="lead reveal d2">Most software for this chain was built as a form. Quarri was built as a model of your operation.</p>
-    </div>
-    <div class="ai-compare reveal d2">
-      <div class="aic rigid">
-        <span class="aic-t">A fixed platform</span>
-        <ul>
-          <li>Their fields, your words mapped in</li>
-          <li>Exceptions become change requests</li>
-          <li>Paper is a keying job</li>
-          <li>Every run costs a model call</li>
-          <li>New questions join the queue</li>
-          <li>Reports you wait to receive</li>
-          <li>Scale by hiring around the gaps</li>
-        </ul>
-      </div>
-      <div class="aic native">
-        <span class="aic-t">Quarri</span>
-        <ul>
-          <li>Your words, from day one</li>
-          <li>Exceptions become rules you edit</li>
-          <li>Paper read at volume, deterministically</li>
-          <li>100x cheaper per execution</li>
-          <li>Questions asked in plain English</li>
-          <li>Dashboards and scripts you build yourself</li>
-          <li>Scale by pointing it wider</li>
-        </ul>
-      </div>
-    </div>
+    <div class="section-intro" style="margin-bottom:0"><span class="label reveal">// Buying and selling</span><h2 class="reveal d1">Quote and buy <span class="coral">on today&rsquo;s costs.</span></h2></div>
+    <div class="ds2"><div><h3>Quoting</h3><p>Each line is priced from what the product costs you today, with the margin, the customer&rsquo;s credit and their last price beside it.</p><div class="qs-box"><div class="qs fg is1 is2 is3 is4" data-t="300,900,1500,2200" role="img" aria-label="A quote with cost, price and margin for each item, and the customer&rsquo;s credit"><div class="fg-h"><b>New quote</b><span>Today&rsquo;s cost</span></div><div class="qts"><div class="qt h"><span>Item</span><span>Cost</span><span>Price</span><span>Margin</span></div><div class="qt qs-fade f1"><div><b>5/4 maple, select</b><small>4,000 BF</small></div><span>$2,180</span><span>$2,790</span><span>22%</span></div><div class="qt qs-fade f2"><div><b>Primed trim, 12&nbsp;ft</b><small>1,200 pcs</small></div><span>$6.10</span><span>$7.40</span><span>18%</span></div><div class="qt qs-fade f3 hot"><div><b>1x6 T&amp;G</b><small>900 pcs</small></div><span>$11.20</span><span>$12.10</span><span>7%</span></div><div class="qk qs-fade f3"><div><small>Credit left</small><span>$48,000</span></div><div><small>Last order</small><span>9 days ago</span></div><div><small>Target</small><span>18%</span></div></div></div><div class="qn qs-fade f4"><em>Check</em>T&amp;G is below target. At $13.70 it makes 18%.</div></div></div></div><div><h3>Buying</h3><p>Ask several suppliers for a price, compare their quotes with what you paid before, and see what to ask for next.</p><div class="qs-box"><div class="qs fg is1 is2 is3 is4" data-t="300,900,1500,2200" role="img" aria-label="Suppliers compared on price, lead time and record, with a suggested next step"><div class="fg-h"><b>4/4 hard maple, 10 MBF</b><span>Quotes in</span></div><div class="qts"><div class="by h"><span>Supplier</span><span>Price</span><span>Lead time</span><span>On time</span></div><div class="by qs-fade f1"><b>Supplier A</b><span>$1,940</span><span>12 days</span><span>94%</span></div><div class="by qs-fade f2"><b>Supplier B</b><span>$1,865</span><span>19 days</span><span>71%</span></div><div class="by qs-fade f3 hot"><b>Supplier C</b><span>$2,110</span><span>8 days</span><span>88%</span></div></div><div class="qn qs-fade f4"><em>Next</em>Ask Supplier A for $1,900 on a three-month volume.</div></div></div></div></div>
+    <p class="qs-ill">Illustrative data.</p>
   </div>
 </section>
 
-<!-- ANALYTICS, ACROSS THE WHOLE CYCLE -->
-<section class="on-dark" id="analytics">
+<section id="alerts" class="on-dark al-s">
   <div class="container">
-    <div class="an-grid">
-      <div class="an-copy reveal">
-        <span class="label">// Across the whole cycle</span>
-        <h2>Ask it in plain English. <span class="coral">Across all four phases.</span></h2>
-        <p class="lead">Because the sales book, the purchase ledger, the stock position and the schedule all land in one governed layer, a question can cross the whole plant instead of stopping at a system boundary. That is a margin lever, not just a tidier way to operate.</p>
-        <ul class="an-list"><li>Any question across the cycle, in plain English</li><li>Numbers computed, so the answer matches the ledger</li><li>Dashboards and scripts your team builds and shares</li><li>Alerts when a SKU stalls or a margin slips</li></ul>
-        <div class="ph-caps an-caps"><span>Natural language queries</span><span>Shared dashboards</span><span>Alerts on exception</span></div>
-      </div>
-      <div class="an-vis reveal d1">
-        <div class="wf-panel">
-          <div class="pt"><span>// Margin per SKU</span><em>one question</em></div>
-          <svg viewBox="0 0 360 130" aria-hidden="true"><rect x="4" y="8" width="352" height="26" rx="5" fill="rgba(255,255,255,.06)" stroke="rgba(255,255,255,.20)"/><text x="14" y="25" class="mono-w">&ldquo;Which SKUs are we making at a loss?&rdquo;</text><line x1="6" y1="46" x2="354" y2="46" stroke="rgba(255,255,255,.14)"/><g class="dr-up" style="animation-delay:0.15s"><text x="6" y="68" class="mono-s">MLD-114</text><rect x="150" y="60" width="28" height="10" rx="2" fill="#c0392b" class="dr-bar" style="animation-delay:0.20s"/><text x="186" y="69" class="mono-r">&minus;$1.80/lf</text></g><g class="dr-up" style="animation-delay:0.27s"><text x="6" y="88" class="mono-s">FLR-208</text><rect x="150" y="80" width="92" height="10" rx="2" fill="#2d8a4e" class="dr-bar" style="animation-delay:0.32s"/><text x="250" y="89" class="mono-g">+$0.90/lf</text></g><g class="dr-up" style="animation-delay:0.39s"><text x="6" y="108" class="mono-s">JOI-330</text><rect x="150" y="100" width="150" height="10" rx="2" fill="#2d8a4e" class="dr-bar" style="animation-delay:0.44s"/><text x="308" y="109" class="mono-g">+$3.40/lf</text></g><text x="6" y="126" class="mono-s">ONE QUESTION, SPANNING PURCHASE THROUGH DISPATCH</text></svg>
-          <p class="cap">Margin per linear foot after landed cost and setup. The question crosses four systems; the answer does not care.</p>
-        </div>
-      </div>
-    </div>
+    <div><span class="label">// Alerts</span><h2>An email when <span class="coral">something changes.</span></h2><p>You choose what to watch and who gets told. Each alert links to the page behind it.</p></div>
+    <ol class="al-f"><li class="reveal"><span>06:00</span><div><b>Red oak is below its reorder point</b><small>Two weeks of cover left</small></div></li><li class="reveal"><span>08:15</span><div><b>Supplier A is 8% above last quarter</b><small>Same product, same length</small></div></li><li class="reveal"><span>10:40</span><div><b>Job 211 will miss its date</b><small>Short of 400 BF of maple</small></div></li><li class="reveal"><span>16:20</span><div><b>Account C has gone quiet</b><small>Usually orders every two weeks</small></div></li></ol>
   </div>
 </section>
 
-<!-- SUB-SEGMENTS -->
 <section class="bordered bg-white">
   <div class="container">
-    <div class="section-intro">
-      <span class="label reveal">// Built for your shop</span>
-      <h2 class="reveal d1">Wood products is not one business. <span class="coral">We know which one is yours.</span></h2>
-      <p class="lead reveal d2">The largest and most varied link in the chain, from a two-moulder millwork shop to a panel line. The platform is the same; the vocabulary, units and workflows are yours.</p>
-    </div>
-    <div class="vsegs reveal d2">
-      <div class="vseg"><span class="vn">// Millwork &amp; flooring</span><h3>Mouldings, flooring and trim</h3><p>S2S and S4S programmes, T&amp;G and groove stock, random-length runs priced properly, and grade recovery from FAS to Economy tracked per moulder.</p></div>
-      <div class="vseg"><span class="vn">// Pallets &amp; containers</span><h3>Pallets, skids and crating</h3><p>Heat-treated stock certified and tracked, cut-stock yields per work order, and repair-versus-new economics visible by account.</p></div>
-      <div class="vseg"><span class="vn">// Windows, doors &amp; joinery</span><h3>Stile &amp; rail, frames and stairs</h3><p>Judgement-heavy works orders modelled, component yields tracked input SKU to output SKU, and the one critical workbook automated.</p></div>
-      <div class="vseg"><span class="vn">// Panels &amp; engineered wood</span><h3>OSB, MDF, glulam, CLT, LVL, I-joists</h3><p>Furnish and resin cost against panel margin, press utilisation named honestly, and dispatch sequenced against real curing time.</p></div>
-    </div>
+    <article class="qs-row alt" style="margin-top:0">
+      <div class="qs-copy"><span class="label">// Ask it anything</span><h3 style="margin-top:14px">Questions it answers</h3><ul class="tl-q"><li>Which products lost money last quarter?</li><li>Which supplier is slowest on oak?</li><li>What can we make from what&rsquo;s in the yard?</li><li>Which orders will miss their date?</li></ul></div>
+      <div class="qs-box"><div class="qs is1 is2 is3" data-t="300,2100,2700" role="img" aria-label="Margin by product for last quarter"><div class="qs-win qs-soft" style="left:8%;top:10%;padding:.95em 1.2em;font-size:1.06em"><span class="qs-type t1">Which products lost money last quarter?</span></div><div class="qs-win qs-soft" style="left:8%;right:8%;top:30%;bottom:12%;padding:1.5em 1.7em"><div class="qs-ttl">Margin by product</div><div class="qs-ln qs-fade f2 d0"><span style="width:7.500em">Primed trim</span><div style="flex:1"><em style="display:block;--v:78%"></em></div><b style="font-weight:400">31%</b></div><div class="qs-ln qs-fade f2 d1"><span style="width:7.500em">Oak flooring</span><div style="flex:1"><em style="display:block;--v:60%"></em></div><b style="font-weight:400">24%</b></div><div class="qs-ln qs-fade f3 hot"><span style="width:7.500em">Cut stock</span><div style="flex:1"><em style="display:block;--v:4%"></em></div><b style="font-weight:400">&minus;3%</b></div></div></div></div>
+    </article>
   </div>
 </section>
 
-<!-- PROOF -->
+<section class="on-dark" style="background:var(--forest)">
+  <div class="container">
+    <div class="section-intro" style="margin-bottom:0"><span class="label reveal">// Built for your shop</span><h2 class="reveal d1">Set up for your <span class="coral">kind of plant.</span></h2></div>
+    <div class="qs-four"><div><h3>Millwork and flooring</h3><p>Random lengths priced properly, and grade recovery by machine.</p></div><div><h3>Windows, doors and joinery</h3><p>Component yield at each step, up to the finished unit.</p></div><div><h3>Pallets and crating</h3><p>Cut-stock yield by job, and repaired against new pallets by account.</p></div><div><h3>Panels and engineered wood</h3><p>Furnish and resin costs counted in each panel&rsquo;s margin.</p></div></div>
+  </div>
+</section>
+
+<section class="bordered">
+  <div class="container">
+    <article class="qs-row" style="margin-top:0">
+      <div class="qs-copy"><span class="label">// In practice</span><h3 style="margin-top:14px">Margin by account and product</h3><p>We built margin reporting by account and product for a lumber and millwork business. The sales team can see which accounts earn their margin and which need repricing.</p>
+        <div class="qs-btns" style="margin-top:28px"><a href="case-studies/account-margin.html" class="btn btn-primary">Read the case study <span class="arw">&rarr;</span></a></div></div>
+      <div class="tl-ph" role="img" aria-label="A finished timber frame" style="background-image:url('images/opt/timber-frame-gable.webp')"></div>
+    </article>
+  </div>
+</section>
+
 <section class="bordered bg-white">
   <div class="container">
-    <div class="section-intro">
-      <span class="label reveal">// In practice</span>
-      <h2 class="reveal d1">A lumber and millwork manufacturer</h2>
-    </div>
-    <div class="ex-grid reveal d2">
-      <div class="ex"><span class="who">// Before</span><p style="font-size:15.5px">Purchasing ran across a long tail of suppliers with no like-for-like comparison, stock was reported as a total rather than a position, and every sales rep's book was rebuilt by hand at month end.</p></div>
-      <div class="ex"><span class="who">// With Quarri</span><p style="font-size:15.5px">Quarri matched purchase, receipt and invoice line by line, surfacing a <b>six-figure procurement saving</b> and tracing a <b>unit-of-measure error</b> that had inflated purchase spend for years. Reading the full remanufacturing ledger showed <b>set-up, series and knife changes were 46% of mill cost</b> against <b>28% for the ripping that actually adds value</b>, which is a sequencing problem rather than a machining one.</p></div>
-    </div>
+    <div class="section-intro" style="margin-bottom:0"><span class="label reveal">// The rest of the chain</span><h2 class="reveal d1">Who else <span class="coral">we work with.</span></h2></div>
+    <div class="vcs three"><a href="forest-management.html" class="vc"><div class="vp" role="img" aria-label="Dense stand of tall conifers" style="background-image:url('images/opt/forestry-vertical-page-1.webp')"><h3>Forest Management</h3></div></a><a href="sawmills.html" class="vc"><div class="vp" role="img" aria-label="Packs of sawn lumber in a mill yard" style="background-image:url('images/opt/oak-packs-grade-tag.webp')"><h3>Sawmills</h3></div></a><a href="pulp-paper-packaging.html" class="vc"><div class="vp" role="img" aria-label="Rolls of kraft paper" style="background-image:url('images/opt/kraft-paper-rolls.webp')"><h3>Pulp, Paper &amp; Packaging</h3></div></a></div>
   </div>
 </section>
 
-<!-- ON THE ROADMAP -->
-<section>
+<section class="bordered bg-white">
   <div class="container">
-    <div class="soon-block reveal">
-      <div>
-        <span class="sb-tag">Coming soon</span>
-        <h3>Agents that order, re-promise and chase.</h3>
-        <p>Everything above works out the answer and hands it to you. The next step is letting it act, on the thing that cuts across all four phases: cash. An agent that raises the purchase order when cover runs short against the open book, re-promises the customer when a run overruns, and chases the invoice that has quietly gone past terms. You approve a decision instead of assembling one.</p>
-        <ul><li>Purchase orders raised when cover runs short</li><li>Customers re-promised when a run overruns</li><li>Receivables chased the day they pass terms</li><li>Every action proposed for approval, never taken quietly</li></ul>
-      </div>
-      <div class="sb-vis">
-        <div class="wf-panel">
-          <div class="pt"><span>// In design</span><em>not yet deployed</em></div>
-          <svg viewBox="0 0 360 130" aria-hidden="true"><text x="6" y="12" class="mono-s">THIS WEEK</text><text x="96" y="12" class="mono-s">MON</text><text x="274" y="12" class="mono-s">FRI</text><line x1="6" y1="18" x2="354" y2="18" stroke="rgba(255,255,255,.14)"/><g class="dr-up" style="animation-delay:0.10s"><text x="6" y="39" class="mono-s">WO-2297</text><rect x="96" y="30" width="200" height="12" rx="2" fill="rgba(255,255,255,.05)"/><rect x="172" y="30" width="56" height="12" rx="2" fill="none" stroke="rgba(255,255,255,.30)" stroke-dasharray="2 3"/><rect x="172" y="30" width="92" height="12" rx="2" fill="#c0392b" class="dr-bar" style="animation-delay:0.16s"/></g><g class="dr-up" style="animation-delay:0.20s"><text x="6" y="60" class="mono-s">WO-2301</text><rect x="96" y="51" width="200" height="12" rx="2" fill="rgba(255,255,255,.05)"/><rect x="240" y="51" width="40" height="12" rx="2" fill="none" stroke="rgba(255,255,255,.30)" stroke-dasharray="2 3"/><rect x="128" y="51" width="40" height="12" rx="2" fill="#2d8a4e" class="dr-bar" style="animation-delay:0.26s"/></g><g class="dr-up" style="animation-delay:0.30s"><text x="6" y="81" class="mono-s">PO-2288</text><rect x="96" y="72" width="200" height="12" rx="2" fill="rgba(255,255,255,.05)"/><rect x="120" y="72" width="32" height="12" rx="2" fill="none" stroke="rgba(255,255,255,.30)" stroke-dasharray="2 3"/><rect x="232" y="72" width="32" height="12" rx="2" fill="#2d8a4e" class="dr-bar" style="animation-delay:0.36s"/></g><g class="dr-up" style="animation-delay:0.40s"><text x="6" y="102" class="mono-s">WO-2291</text><rect x="96" y="93" width="200" height="12" rx="2" fill="rgba(255,255,255,.05)"/><rect x="100" y="93" width="20" height="12" rx="2" fill="#2d8a4e" class="dr-bar" style="animation-delay:0.46s"/></g><text x="6" y="124" class="mono-s">DASHED IS WHERE IT SAT &middot; SOLID IS WHAT THE AGENT PROPOSES</text></svg>
-          <p class="cap">A run overruns and the promises around it are re-cut. A design sketch rather than a screenshot: not deployed today, and every action would come to you for approval.</p>
-        </div>
-      </div>
-    </div>
+    <div class="section-intro" style="margin-bottom:0"><span class="label reveal">// Reading</span><h2 class="reveal d1">For wood <span class="coral">products.</span></h2></div>
+    <div class="qv-list rd" style="margin-top:34px"><a href="insights/where-is-ai-working-in-the-lumber-industry-and-where-isnt-it.html"><span>Where is AI working in the lumber industry, and where isn&#x27;t it?</span><span class="arw">&rarr;</span></a><a href="insights/how-is-ai-being-used-in-the-wood-products-industry.html"><span>How is AI being used in the wood products industry?</span><span class="arw">&rarr;</span></a><a href="insights/what-is-an-ai-agent-and-what-could-one-do-in-a-lumber-business.html"><span>What is an AI agent, and what could one do in a lumber business?</span><span class="arw">&rarr;</span></a><a href="insights/can-ai-estimate-lumber-quantities-from-building-plans.html"><span>Can AI estimate lumber quantities from building plans?</span><span class="arw">&rarr;</span></a><a href="insights/what-should-you-look-for-in-lumber-erp-software-in-2026.html"><span>What should you look for in lumber ERP software in 2026?</span><span class="arw">&rarr;</span></a><a href="insights/what-can-lumber-inventory-management-software-tell-you-and-what-cant-it.html"><span>What can lumber inventory management software tell you, and what can&#x27;t it?</span><span class="arw">&rarr;</span></a></div>
   </div>
 </section>
 
-<!-- ADJACENT LINKS -->
-<section>
-  <div class="container">
-    <div class="section-intro" style="margin-bottom:clamp(24px,3vw,40px)">
-      <span class="label reveal">// The rest of the chain</span>
-      <h2 class="reveal d1">Most operators sit on <span class="coral">more than one link.</span></h2>
-    </div>
-    <div class="xlinks reveal d1">
-      <a href="sawmills.html" class="xlink" style="background-image:url(images/opt/stacked-logs-sm.webp)">
-        <div class="xin"><span class="xd">// Upstream</span><h3>Sawmills</h3><span class="xgo">Explore &rarr;</span></div>
-      </a>
-      <a href="pulp-paper-packaging.html" class="xlink" style="background-image:url(images/opt/pexels-tiger-lily-4483608-sm.webp)">
-        <div class="xin"><span class="xd">// The fibre leg</span><h3>Pulp, Paper &amp; Packaging</h3><span class="xgo">Explore &rarr;</span></div>
-      </a>
-    </div>
-  </div>
-</section>
-
-<!-- CTA -->
-<!-- READING:START, generated by _sync_corpus.py, do not hand-edit -->
-<section class="bordered reading-for">
-  <div class="container">
-    <span class="label">// Reading for wood products</span>
-    <div class="hub-grid" style="margin-top:22px"><a class="hub-card" href="insights/where-is-ai-working-in-the-lumber-industry-and-where-isnt-it.html" data-aud="Wood products"><span class="hc-t">Where is AI working in the lumber industry, and where isn&#x27;t it?</span><span class="hc-d">It works on the cut: grading, defects, sawing decisions. It lags on setup-aware scheduling, deep in research but rare in mills.</span></a><a class="hub-card" href="insights/how-is-ai-being-used-in-the-wood-products-industry.html" data-aud="Wood products"><span class="hc-t">How is AI being used in the wood products industry?</span><span class="hc-d">Mostly at the scanner and the saw. Its gains are quoted as less waste, more yield or more value, and the baseline decides how large they look.</span></a><a class="hub-card" href="insights/what-is-an-ai-agent-and-what-could-one-do-in-a-lumber-business.html" data-aud="Wood products"><span class="hc-t">What is an AI agent, and what could one do in a lumber business?</span><span class="hc-d">A model that takes steps with tools towards a goal. In lumber, the first good jobs read many records and draft actions for a person to approve.</span></a><a class="hub-card" href="insights/can-ai-estimate-lumber-quantities-from-building-plans.html" data-aud="Wood products"><span class="hc-t">Can AI estimate lumber quantities from building plans?</span><span class="hc-d">Partly. On a vendor benchmark, AI beat estimators on framing and found more items, but a quantity counted as right within 25%.</span></a><a class="hub-card" href="insights/what-should-you-look-for-in-lumber-erp-software-in-2026.html" data-aud="Wood products"><span class="hc-t">What should you look for in lumber ERP software in 2026?</span><span class="hc-d">Beyond features: how it records your awkward transactions, and whether your data comes out cleanly. Test both in the demo with your own examples.</span></a><a class="hub-card" href="insights/what-can-lumber-inventory-management-software-tell-you-and-what-cant-it.html" data-aud="Wood products"><span class="hc-t">What can lumber inventory management software tell you, and what can&#x27;t it?</span><span class="hc-d">It tells you what the records say, by item and location. It can&#x27;t tell you what is in the yard, or which way the records are wrong. A count shows both.</span></a></div>
-    <a class="hub-more" href="insights.html">All insights &rarr;</a>
-  </div>
-</section>
-<!-- READING:END -->
-
-<section class="on-dark cta cta-forest" style="background-image:url('images/opt/manufacturing-vertical-page-2.webp')">
+<section class="on-dark cta cta-forest" style="background-image:url('images/opt/pexels-cmrcn-29224626.webp')">
   <div class="container">
     <h2 class="display reveal">See it on <span class="coral">your own data.</span></h2>
-    <p class="lead reveal d1">Live in two weeks, on the systems you already run.</p>
+    <p class="lead reveal d1">Quarri live on your ERP within 30 days.</p>
     <div class="hero-cta reveal d2">
-      <a href="book-a-demo.html" class="btn btn-primary">Request a demo <span class="arw">&rarr;</span></a>
+      <a href="book-a-demo.html" class="btn btn-primary">Book a call <span class="arw">&rarr;</span></a>
       <a href="how-it-works.html" class="btn btn-ghost">How it works <span class="arw">&rarr;</span></a>
     </div>
   </div>
@@ -529,7 +295,7 @@
       <div>
         <h4>Platform</h4>
         <ul>
-          <li><a href="index.html#platform">Quarri Platform</a></li>
+          <li><a href="platform.html">Quarri Platform</a></li>
           <li><a href="how-it-works.html">How We Work</a></li>
           <li><a href="security.html">Security</a></li>
           <li><a href="pricing.html">Pricing</a></li>
@@ -553,10 +319,12 @@
           <li><a href="case-studies.html">Case studies</a></li>
           <li><a href="insights.html">Insights</a></li>
           <li><a href="faq.html">FAQ</a></li>
-          <li><a href="book-a-demo.html">Request a demo</a></li>
-          <li><a href="https://app.quarri.ai/signup">Start free</a></li>
+          <li><a href="support.html">Support</a></li>
+          <li><a href="book-a-demo.html">Book a call</a></li>
+          <li><a href="https://app.quarri.ai/signup">Try Quarri free</a></li>
           <li><a href="privacy.html">Privacy</a></li>
           <li><a href="terms.html">Terms</a></li>
+          <li><a href="free-tier-terms.html">Free tier terms</a></li>
           <li><a href="https://www.linkedin.com/company/quarri" rel="me noopener" target="_blank">LinkedIn</a></li>
         </ul>
       </div>
@@ -614,7 +382,8 @@
   }
 })();
 </script>
-<script src="assets/consent.js?v=153" defer></script>
-<script src="assets/blueprint.js?v=153" defer></script>
+<script src="assets/scenes.js?v=245" defer></script>
+<script src="assets/consent.js?v=245" defer></script>
+<script src="assets/blueprint.js?v=245" defer></script>
 </body>
 </html>

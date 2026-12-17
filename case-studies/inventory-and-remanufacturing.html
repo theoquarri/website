@@ -2,7 +2,7 @@
 <html lang="en" data-bp-page="article">
 <head>
 <meta charset="UTF-8">
-<meta name="card-hook" content="A planning board running off a manual snapshot, and a buy list carrying units that had no supplier behind them to buy from.">
+<meta name="card-hook" content="A reorder plan built from connected stock data, showing what to buy and what to make.">
 <meta name="card-operation" content="lumber-millwork">
 <meta name="card-order" content="4">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
@@ -10,18 +10,20 @@
 <meta name="theme-color" content="#f7f6f3">
 
 <!-- ▼▼ EDIT 1: headline + one-sentence description; keep the slug in sync below ▼▼ -->
-<title>Moving reordering from a spreadsheet to an AI optimiser | Quarri</title>
-<meta name="description" content="A planner keeping reorder points in a spreadsheet, and right to. Most of the catalogue exists only because something else was cut down to make it.">
+<title>Replacing a reorder spreadsheet with an AI optimiser | Quarri</title>
+<meta name="card-image" content="../images/opt/lumber-warehouse-packs.webp">
+<meta name="card-eyebrow" content="PLANNING &middot; LUMBER AND MILLWORK OPERATION">
+<meta name="description" content="A daily reorder plan for a lumber and millwork business, built from connected stock data, showing what to buy and what to make.">
 <link rel="canonical" href="https://quarri.ai/case-studies/inventory-and-remanufacturing.html">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Quarri">
-<meta property="og:title" content="Moving reordering from a spreadsheet to an AI optimiser | Quarri">
-<meta property="og:description" content="A planner keeping reorder points in a spreadsheet, and right to. Most of the catalogue exists only because something else was cut down to make it.">
+<meta property="og:title" content="Replacing a reorder spreadsheet with an AI optimiser | Quarri">
+<meta property="og:description" content="A daily reorder plan for a lumber and millwork business, built from connected stock data, showing what to buy and what to make.">
 <meta property="og:url" content="https://quarri.ai/case-studies/inventory-and-remanufacturing.html">
 <meta property="og:image" content="https://quarri.ai/assets/og-image.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Moving reordering from a spreadsheet to an AI optimiser | Quarri">
-<meta name="twitter:description" content="A planner keeping reorder points in a spreadsheet, and right to. Most of the catalogue exists only because something else was cut down to make it.">
+<meta name="twitter:title" content="Replacing a reorder spreadsheet with an AI optimiser | Quarri">
+<meta name="twitter:description" content="A daily reorder plan for a lumber and millwork business, built from connected stock data, showing what to buy and what to make.">
 <meta name="twitter:image" content="https://quarri.ai/assets/og-image.jpg">
 <!-- ▲▲ EDIT 1 ends ▲▲ -->
 
@@ -36,8 +38,10 @@
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap"></noscript>
-<link rel="stylesheet" href="../styles.css?v=153">
-<link rel="stylesheet" href="../components.css?v=155">
+<link rel="stylesheet" href="../styles.css?v=245">
+<link rel="stylesheet" href="../components.css?v=245">
+<link rel="stylesheet" href="../assets/scenes.css?v=245">
+<script src="../assets/slide.js?v=245"></script>
 
 <script type="application/ld+json" id="quarri-schema">
 {
@@ -99,8 +103,8 @@
       "@type": "Article",
       "@id": "https://quarri.ai/case-studies/inventory-and-remanufacturing.html#webpage",
       "url": "https://quarri.ai/case-studies/inventory-and-remanufacturing.html",
-      "headline": "Moving reordering from a spreadsheet to an AI optimiser",
-      "description": "A planner keeping reorder points in a spreadsheet, and right to. Most of the catalogue exists only because something else was cut down to make it.",
+      "headline": "Replacing a reorder spreadsheet with an AI optimiser.",
+      "description": "A daily reorder plan for a lumber and millwork business, built from connected stock data, showing what to buy and what to make.",
       "isPartOf": {
         "@id": "https://quarri.ai/#website"
       },
@@ -148,7 +152,7 @@
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "Moving reordering from a spreadsheet to an AI optimiser"
+          "name": "Replacing a reorder spreadsheet with an AI optimiser."
         }
       ]
     }
@@ -169,8 +173,8 @@
       <div class="nav-group">
         <a href="../how-it-works.html" tabindex="0" data-t="open" onclick="if(innerWidth<=1080){event.preventDefault();this.parentNode.classList.toggle(this.dataset.t)}">How it works</a>
         <div class="nav-pop">
-          <a class="np-ic" href="../index.html#platform"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
-          <a class="np-ic" href="../how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">A layer, not a migration</span></a>
+          <a class="np-ic" href="../platform.html"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
+          <a class="np-ic" href="../how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">From first connection to training</span></a>
         </div>
       </div>
       <div class="nav-group">
@@ -197,250 +201,63 @@
         </div>
       </div>
       <a href="../about.html">About</a>
-      <a href="https://app.quarri.ai/signup" class="nav-login">Sign in</a>
-      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Start free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="../book-a-demo.html">Request a demo <span class="arw" aria-hidden="true">&rarr;</span></a></span>
+      <a href="https://app.quarri.ai/login" class="nav-login">Sign in</a>
+      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Try Quarri free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="../book-a-demo.html">Book a call <span class="arw" aria-hidden="true">&rarr;</span></a></span>
     </nav>
   </div>
 </header>
 
 <main id="main">
-<!-- ▼▼ EDIT 2: hero image (use ../images/opt/*.webp), eyebrow, headline ▼▼ -->
-<div role="img" aria-label="A CNC router cutting a wood panel on a shop floor, sawdust in the air" class="art-hero" style="background-image:url('../images/opt/pexels-mandiri-abadi-396768996-14805033.webp')">
-  <div class="in">
-    <span class="meta">PLANNING &middot; THE SAME OPERATION</span>
-    <h1>Moving reordering from a spreadsheet to an AI optimiser</h1>
-    <p class="byline">Case study &middot; 4 min read</p>
+<article>
+<section class="hero-full cs-hero">
+  <div class="hf-bg" style="background-image:url('../images/opt/lumber-warehouse-packs.webp')" role="img" aria-label="Warehouse stacked wall to wall with banded lumber packs"></div>
+  <div class="container">
+    <p class="cs-bk"><a href="../case-studies.html">&larr; All case studies</a></p>
+    <span class="label reveal">// Planning</span>
+    <h1 class="display reveal d1">Replacing a reorder spreadsheet <span class="coral">with an AI optimiser.</span></h1>
+    <p class="lead standfirst reveal d2">Most of what this business sells is cut from something else it stocks. It kept its reorder points in a spreadsheet.</p>
+    <p class="cs-by reveal d3">Lumber and millwork operation &middot; 3 min read</p>
   </div>
-</div>
-<!-- ▲▲ EDIT 2 ends ▲▲ -->
+</section>
 
-<article class="article">
-  <a class="art-back" href="../case-studies.html">&larr; All case studies</a>
-
-  <p class="standfirst">We met a planner keeping reorder points in a spreadsheet, and he was right to.
-  Most of what this operation sells cannot be ordered from anybody. It exists only because something
-  else was cut down to make it, so a shortfall is a question about routing rather than purchasing, and
-  reorder points are not built for that.</p>
-
-  <div class="pull">
-    <div class="n">Around 3x</div>
-    <div class="t">The stock the planning board could see, once a live per-site feed replaced a
-    snapshot somebody had loaded by hand. Nothing was bought or sold to achieve it. It was already in
-    the yard.</div>
+<section class="bg-white" style="padding:clamp(40px,5vw,68px) 0 0">
+  <div class="container">
+    <div class="qv-stats" style="margin-top:0"><div><b>~3x</b><span>The stock the planning board could see, once a live feed was connected</span></div><div><b>8 in 10</b><span>Finished items made in-house</span></div><div><b>Daily</b><span>Plan of what to make and buy</span></div></div>
+    <div class="rn"><h2>How we worked together</h2><ol><li><b>First call on their data</b><span>The partner was testing safety stock before it ended.</span></li><li><b>On site</b><span>We went through the spreadsheet with the planners.</span></li><li><b>About two weeks later</b><span>A first version, with all its workings showing.</span></li><li><b>Since then</b><span>Changed call by call, as they use it.</span></li></ol></div>
   </div>
+</section>
 
-  <h2>Who we met</h2>
-  <p>The partner responsible for buying and the people planning production across two sites. Their
-  working position came from a manual snapshot, and the spreadsheet existed because no reorder-point
-  system they had looked at could answer the question in front of them.</p>
+<section class="st-w bg-white">
+  <div class="container"><div class="st"><section class="st-c"><h2>Where they started</h2><div><p>Reorder systems assume that when you run short of something, you order more of it. Here, that only works for some items. Eight in ten finished products are made by cutting down another board, so a shortage usually means deciding what to cut.</p><p>The team had looked at reorder systems, and none of them could handle that. They used a spreadsheet instead.</p></div></section><section class="st-c"><h2>The first call</h2><div><p>We connected Quarri to the AI assistant they already use, live on a call. By the end of it, the partner was asking about their own stock:</p><figure class="cq"><blockquote>I&rsquo;m asking it to go through my last six months of one item code, come up with safety stock, based on my purchases. Then I went through and started excluding certain things. See what it would do, and it just keeps kicking out more and more stuff.</blockquote><figcaption>Customer, lumber and millwork operation</figcaption></figure><p>Two weeks later we were at their office, planning what to build.</p></div></section><section class="st-c"><h2>Reading the spreadsheet</h2><div><p>We went through the spreadsheet line by line with the planners. It held years of judgement about what gets made and what gets bought, and we wanted to keep all of that.</p><p>We also traced every number back to the system it came from. The stock figures were loaded by hand. The ERP&rsquo;s daily feed had fields for quantity on hand, but it was sending zeros, so one site and some of the fast-moving stock at the other were missing. We connected a live feed for each site and checked it against the hand count. The board then showed about three times as much stock.</p><figure class="st-p"><img src="../images/opt/lumber-pack-yard.webp" width="1920" height="1080" loading="lazy" decoding="async" alt="A yard of banded lumber packs under overcast light"><figcaption>Lumber in a yard can be raw stock, work in progress or finished product.</figcaption></figure></div></section><section class="st-c"><h2>Mapping boards to products</h2><div><p>No packaged system held a map of which boards can be turned into which products. We built one from years of work orders, which record what was cut into what.</p><p>It runs to thousands of routes, and it took a fortnight of questions to get right. The planners set the rules on top: which orders count as demand on stock, and which codes aren&rsquo;t items at all.</p></div></section></div></div>
+</section>
 
-  <p>The daily feed had been carrying the on-hand quantity fields all along and returning zeros in
-  them. That is a common enough behaviour in an inventory endpoint and it is not visible from the
-  outside, so one site and a set of fast-moving stock at another were simply absent from the picture.
-  Nobody was planning badly. They were planning against the only number available.</p>
-
-  <div class="cs-quote">
-    <p>I'm asking it to go through my last six months of one item code, come up with safety stock,
-    based on my purchases. Then I went through and started excluding certain things. See what it
-    would do, and it just keeps kicking out more and more stuff.</p>
-    <cite>Partner, lumber and millwork operation</cite>
+<section class="gp">
+  <div class="container">
+    <div class="gp-h"><h2>What to do about a shortage</h2><p>Illustrative data</p></div>
+    <div class="gp-g"><figure class="gp-c wide"><h3>Three possible answers</h3><div class="gp-b"><div class="gr"><div class="gr-s"><b>1x6 T&amp;G is short</b><span>Needed for an order due on the 14th</span></div><ol><li><b>Make it</b><span>Cut down 2x6 you already hold. Ready in time.</span></li><li><b>Buy it</b><span>If a supplier can deliver sooner than you can make it.</span></li><li class="hot"><b>Ask someone</b><span>No supplier, and no way to make it in time.</span></li></ol></div></div><figcaption>Every shortage gets one of these, worked out against the date on the order.</figcaption></figure><figure class="gp-c"><h3>Excess stock</h3><div class="gp-b"><div class="gb hot"><span>Needed for a job</span><u><i style="width:38%"></i></u></div><div class="gb "><span>Free to sell</span><u><i style="width:62%"></i></u></div></div><figcaption>The part a scheduled job needs is held back, so clearing the rest doesn&rsquo;t stop production.</figcaption></figure><figure class="gp-c"><h3>Demand on the warehouse</h3><div class="gp-b"><div class="gb "><span>All open orders</span><u><i style="width:100%"></i></u></div><div class="gb hot"><span>Orders that use stock</span><u><i style="width:24%"></i></u></div></div><figcaption>Orders that ship straight from the supplier to the customer are left out of the plan.</figcaption></figure></div>
   </div>
+</section>
 
-  <h2>What we did</h2>
-  <p>Interviews with the buyers and the planners first, then a line-by-line read of the spreadsheet,
-  because it held years of judgement about what gets made and what gets bought.</p>
-
-  <div class="cs-band">
-    <div class="cb-in">
-      <figure>
-        <img src="../images/opt/stacked-logs-wide.webp" width="1500" height="1000" loading="lazy" decoding="async" alt="A roadside deck of cut logs stacked end on, hundreds of sawn faces of varying diameter">
-        <figcaption>Stock in an operation like this is rarely a shelf. It is one thing on its way to becoming another, and it is counted more than once on the journey.</figcaption>
-      </figure>
-      <div class="cb-body">
-        <h3>Tracing the spreadsheet back to source</h3>
-        <p>Tracing that spreadsheet's inputs back to source is how we found the zeros. Nobody had
-        reason to check a field that was present, populated and wrong.</p>
-        <p>Then we connected the live per-site feed, verified it against the hand-load on the items
-        that overlapped rather than assuming it was better, and modelled the position so board feet,
-        lineal feet and each could sit in one view.</p>
-      </div>
-    </div>
-  </div>
-
-  <p>The bigger piece was the routing. We built the map of what can be made from what out of their
-  own work-order history, which runs to thousands of routes, with a large share of items appearing as
-  both an input and an output depending on the day. Several loop back to themselves through drying or
-  heat treatment. That map is the thing no packaged system holds, and it took a fortnight of asking to
-  get right.</p>
-
-  <p>Their rules went into the layer, not into our code. Which order types count as demand on stock
-  and which never touch the warehouse. Which internal accounts and transfers come out. Which codes
-  look like items and are not. Every one of those was their decision, and each one changes the buy
-  list.</p>
-
-  <p>The first version we showed them was wrong in a way worth recording. Run rates were a flat
-  six-month average, which one large order inflates for half a year before it falls away. They said
-  so. It is now built from how often an item actually moves and how much moves each time, net of what
-  the shop floor produces itself.</p>
-
-  <h2>What we left them with</h2>
-  <p>A board rebuilt daily that answers the question the spreadsheet was there for, and separates the
-  three possible answers to a shortfall rather than treating all of them as a purchase.</p>
-
-  <div class="cs-flow reveal">
-    <div class="cf-in">
-      <div class="cf-head">
-        <h3>Make it, buy it, or neither.</h3>
-        <span class="cf-sub">// Illustrative &middot; not the customer's data</span>
-      </div>
-      <div class="cf-grid">
-
-        <div class="wf-panel cf-wide">
-          <div class="pt"><span>// A shortfall on a finished item</span><em>three possible answers</em></div>
-          <svg class="cf-desk" viewBox="0 0 760 132" aria-hidden="true">
-            <text x="6" y="14" class="mono-s">SHORTFALL</text>
-            <text x="286" y="14" class="mono-s">WHAT THE ORDER DATE ALLOWS</text>
-            <text x="586" y="14" class="mono-s">WHAT HAPPENS</text>
-            <line x1="6" y1="20" x2="754" y2="20" stroke="rgba(255,255,255,.14)"/>
-            <g class="dr-up" style="animation-delay:.1s">
-              <rect x="6" y="46" width="200" height="40" rx="3" fill="rgba(255,255,255,.05)" stroke="rgba(255,255,255,.20)"/>
-              <text x="18" y="63" class="mono-w">FINISHED ITEM SHORT</text>
-              <text x="18" y="79" class="mono-s">AGAINST A DATED ORDER</text>
-            </g>
-            <path d="M 220 66 L 274 66" stroke="rgba(255,255,255,.30)" fill="none" class="dr-flow"/>
-            <path d="M 268 62 L 274 66 L 268 70" stroke="rgba(255,255,255,.45)" fill="none"/>
-            <g class="dr-up" style="animation-delay:.3s">
-              <text x="286" y="42" class="mono-s">MAKING IT STILL HITS THE DATE</text>
-              <text x="286" y="70" class="mono-s">BUYING IT IS QUICKER</text>
-              <text x="286" y="98" class="mono-s">NEITHER ROUTE EXISTS</text>
-            </g>
-            <path d="M 540 38 L 572 38" stroke="rgba(255,255,255,.30)" fill="none" class="dr-flow"/>
-            <path d="M 566 34 L 572 38 L 566 42" stroke="rgba(255,255,255,.45)" fill="none"/>
-            <path d="M 540 66 L 572 66" stroke="rgba(255,255,255,.30)" fill="none" class="dr-flow"/>
-            <path d="M 566 62 L 572 66 L 566 70" stroke="rgba(255,255,255,.45)" fill="none"/>
-            <path d="M 540 94 L 572 94" stroke="rgba(255,255,255,.30)" fill="none" class="dr-flow"/>
-            <path d="M 566 90 L 572 94 L 566 98" stroke="rgba(255,255,255,.45)" fill="none"/>
-            <g class="dr-up" style="animation-delay:.5s">
-              <text x="586" y="42" class="mono-g">MAKE &middot; AND RESERVE THE INPUT</text>
-              <text x="586" y="70" class="mono-g">BUY &middot; ON THE SHORTER LEAD</text>
-              <text x="586" y="98" class="mono-r">RAISE IT WITH A PERSON</text>
-              <text x="586" y="122" class="mono-s">NEVER SILENTLY DROPPED</text>
-            </g>
-          </svg>
-          <svg class="cf-ph" viewBox="0 0 320 250" aria-hidden="true">
-            <text x="6" y="14" class="mono-s">SHORTFALL</text>
-            <line x1="6" y1="20" x2="314" y2="20" stroke="rgba(255,255,255,.14)"/>
-            <g class="dr-up" style="animation-delay:.1s">
-              <rect x="6" y="28" width="200" height="40" rx="3" fill="rgba(255,255,255,.05)" stroke="rgba(255,255,255,.20)"/>
-              <text x="18" y="45" class="mono-w">FINISHED ITEM SHORT</text>
-              <text x="18" y="60" class="mono-s">AGAINST A DATED ORDER</text>
-            </g>
-            <path d="M 106 74 L 106 90" stroke="rgba(255,255,255,.30)" fill="none" class="dr-flow"/><path d="M 102 84 L 106 90 L 110 84" stroke="rgba(255,255,255,.45)" fill="none"/>
-            <text x="6" y="106" class="mono-s">WHAT THE ORDER DATE ALLOWS</text>
-            <text x="314" y="106" class="mono-s" text-anchor="end">WHAT HAPPENS</text>
-            <line x1="6" y1="112" x2="314" y2="112" stroke="rgba(255,255,255,.14)"/>
-            <g class="dr-up" style="animation-delay:.3s">
-              <text x="6" y="130" class="mono-s">MAKING IT STILL HITS THE DATE</text>
-              <text x="6" y="168" class="mono-s">BUYING IT IS QUICKER</text>
-              <text x="6" y="206" class="mono-s">NEITHER ROUTE EXISTS</text>
-            </g>
-            <path d="M 8 141 L 22 141" stroke="rgba(255,255,255,.30)" fill="none"/><path d="M 17 137.5 L 22 141 L 17 144.5" stroke="rgba(255,255,255,.45)" fill="none"/><path d="M 8 179 L 22 179" stroke="rgba(255,255,255,.30)" fill="none"/><path d="M 17 175.5 L 22 179 L 17 182.5" stroke="rgba(255,255,255,.45)" fill="none"/><path d="M 8 217 L 22 217" stroke="rgba(255,255,255,.30)" fill="none"/><path d="M 17 213.5 L 22 217 L 17 220.5" stroke="rgba(255,255,255,.45)" fill="none"/>
-            <g class="dr-up" style="animation-delay:.5s">
-              <text x="30" y="144" class="mono-g">MAKE &middot; AND RESERVE THE INPUT</text>
-              <text x="30" y="182" class="mono-g">BUY &middot; ON THE SHORTER LEAD</text>
-              <text x="30" y="220" class="mono-r">RAISE IT WITH A PERSON</text>
-              <text x="6" y="244" class="mono-s">NEVER SILENTLY DROPPED</text>
-            </g>
-          </svg>
-          <p class="cap">The third row is the one that matters. An item with no supplier and no way to make it in time is a decision for a person, and it now says so on its face instead of sitting on a buy list.</p>
-        </div>
-
-        <div class="wf-panel">
-          <div class="pt"><span>// Excess stock</span><em>not all of it is free</em></div>
-          <svg viewBox="0 0 360 130" aria-hidden="true">
-            <text x="6" y="16" class="mono-s">STOCK SITTING ON AN EXCESS LINE</text>
-            <rect x="6" y="26" width="330" height="18" rx="2" fill="rgba(255,255,255,.10)"/>
-            <rect x="6" y="26" width="126" height="18" rx="2" fill="#c0392b" class="dr-bar"/>
-            <g class="dr-up" style="animation-delay:.4s">
-              <text x="6" y="66" class="mono-r">CLAIMED &middot; A SCHEDULED RUN NEEDS IT</text>
-              <text x="6" y="84" class="mono-g">FREE &middot; THIS IS THE PART YOU CAN SELL</text>
-              <line x1="6" y1="96" x2="336" y2="96" stroke="rgba(255,255,255,.14)"/>
-              <text x="6" y="118" class="mono-w">CLEAR THE SURPLUS, NOT THE LINE</text>
-            </g>
-          </svg>
-          <p class="cap">Clear an excess line without checking what is spoken for and you sell the input a scheduled run depends on. The claimed portion is held back and shown separately.</p>
-        </div>
-
-        <div class="wf-panel">
-          <div class="pt"><span>// Demand on the warehouse</span><em>most of it isn't</em></div>
-          <svg viewBox="0 0 360 130" aria-hidden="true">
-            <text x="6" y="16" class="mono-s">COMMITTED DEMAND, AS THE SYSTEM PRESENTS IT</text>
-            <rect x="6" y="26" width="330" height="16" rx="2" fill="rgba(255,255,255,.34)" class="dr-bar"/>
-            <g class="dr-up" style="animation-delay:.35s">
-              <text x="6" y="66" class="mono-s">DEMAND THAT ACTUALLY TOUCHES STOCK</text>
-              <rect x="6" y="74" width="66" height="16" rx="2" fill="#2d8a4e"/>
-              <rect x="72" y="74" width="264" height="16" rx="2" fill="rgba(255,255,255,.06)" stroke="rgba(255,255,255,.16)"/>
-              <text x="6" y="118" class="mono-s">COUNT THE REST AND EVERY REORDER INFLATES</text>
-            </g>
-          </svg>
-          <p class="cap">Orders shipping straight from a supplier to a customer never touch the warehouse. They can dominate an order book without being demand on stock at all.</p>
-        </div>
-
-      </div>
-    </div>
-  </div>
-
-  <p>One purchase order on that board has been open for years. It stays there, flagged, rather than
-  being filtered out, because the board's job is to show what the system holds and let a person decide
-  it is wrong. Tidying it belongs to them. Being able to see it is what was missing.</p>
-
-  <h2>The result</h2>
-
-  <div class="cs-metrics">
-    <div class="m"><span class="m-n">~3x</span><span class="m-d">The stock the planning board could see, once the live per-site feed replaced the manual snapshot</span></div>
-    <div class="m"><span class="m-n">8 in 10</span><span class="m-d">Finished items replenished only by remanufacturing an input, now routed rather than reordered</span></div>
-    <div class="m"><span class="m-n">2 in 5</span><span class="m-d">Units taken off the first buy list because no supplier and no pathway existed behind them</span></div>
-    <div class="m"><span class="m-n">Daily</span><span class="m-d">Rebuild of the position, against a snapshot that had been weeks old</span></div>
-  </div>
-
-  <p class="cs-note">Rebuilt daily from the operation's own inventory, order and work-order data.
-  Valued at recent selling price so board feet, lineal feet and each are comparable, which makes the
-  total a resale figure rather than a book one. A share of volume carries no price or cost source and
-  is shown without a value rather than dropped. Figures given as proportions throughout.</p>
-
-  <div class="cs-value">
-    <div class="v">
-      <div class="v-h"><span class="v-k">Cash</span><span class="v-n">Surplus only</span></div>
-      <p class="v-t">Excess separated into what is genuinely free and what a scheduled run already
-      depends on, so clearing it releases cash without stopping production. Dead stock separated again
-      as material with no movement at all.</p>
-    </div>
-    <div class="v">
-      <div class="v-h"><span class="v-k">Accuracy</span><span class="v-n">~3x the stock</span></div>
-      <p class="v-t">The board went from showing roughly a third of the position to all of it, across
-      both sites, with the units reconciled so they can be added together.</p>
-    </div>
-    <div class="v">
-      <div class="v-k v-n">Time</div>
-      <p class="v-t">A buy list rebuilt daily with the un-buyable taken off it, and every open sales
-      line split into what comes from stock, what comes from inbound and what has to be ordered.</p>
-    </div>
-  </div>
-
-  <p>The spreadsheet is gone, which was never the point. The point is that a planner opens the board
-  and the number on it is the number in the yard. There's more on how this works across a
-  finished-products operation on the <a href="../wood-products.html">wood products</a> page.</p>
-
+<section class="st-w bg-white">
+  <div class="container"><div class="st"><section class="st-c"><h2>Getting the demand right</h2><div><p>Our first plan worked out demand from a six-month average. The planners pointed out that one large order pushes the average up for half a year. We rebuilt it around how often an item moves and how much moves each time, less whatever the shop floor makes for itself.</p><p>The version after that showed every step of the sum, so they could check it against what they knew. Going through it together, we also found a product missing from the production figures.</p><p>We still change the board as they use it.</p></div></section><section class="st-c"><h2>What changed</h2><div><p>Each shortage now gets one of three answers: make it, buy it, or ask someone. Two in five units came off the first buy list, because there was no supplier or production route behind them.</p><p>The team no longer uses the spreadsheet.</p></div></section><p class="qs-ill st-n">Rebuilt daily from the operation&rsquo;s own inventory, order and work-order data. Stock is valued at recent selling price so board feet, lineal feet and pieces can be compared.</p><div class="qs-btns st-b"><a href="../deployment-live-inventory.html" class="btn btn-primary">See live inventory <span class="arw">&rarr;</span></a><a href="../wood-products.html" class="btn btn-ghost">Wood Products <span class="arw">&rarr;</span></a></div></div></div>
+</section>
 </article>
-</main>
+
+<section class="bordered">
+  <div class="container">
+    <div class="section-intro" style="margin-bottom:clamp(20px,2.4vw,32px)"><span class="label">// More case studies</span></div>
+    <div class="qv-list"><a href="account-margin.html"><span>Measuring margin by account and SKU</span><span class="arw">&rarr;</span></a><a href="input-costs-and-receivables.html"><span>Comparing suppliers on the same product</span><span class="arw">&rarr;</span></a><a href="stumpage-reconciliation.html"><span>Reconciling timber levies kept on paper</span><span class="arw">&rarr;</span></a></div>
+  </div>
+</section>
 
 <section class="on-dark cta cta-forest" style="background-image:url('../images/opt/pexels-nc-farm-bureau-mark-12278574.webp')">
   <div class="container">
     <h2 class="display reveal">See it on <span class="coral">your own data.</span></h2>
-    <p class="lead reveal d1">Live in two weeks, on the systems you already run.</p>
-    <div class="hero-cta reveal d2"><a href="../book-a-demo.html" class="btn btn-primary">Request a demo <span class="arw">&rarr;</span></a></div>
+    <p class="lead reveal d1">Quarri live on your ERP within 30 days.</p>
+    <div class="hero-cta reveal d2"><a href="../book-a-demo.html" class="btn btn-primary">Book a call <span class="arw">&rarr;</span></a></div>
   </div>
 </section>
+</main>
 
 <footer>
   <div class="container">
@@ -452,7 +269,7 @@
       <div>
         <h4>Platform</h4>
         <ul>
-          <li><a href="../index.html#platform">Quarri Platform</a></li>
+          <li><a href="../platform.html">Quarri Platform</a></li>
           <li><a href="../how-it-works.html">How We Work</a></li>
           <li><a href="../security.html">Security</a></li>
           <li><a href="../pricing.html">Pricing</a></li>
@@ -465,6 +282,8 @@
           <li><a href="../sawmills.html">Sawmills</a></li>
           <li><a href="../wood-products.html">Wood Products</a></li>
           <li><a href="../pulp-paper-packaging.html">Pulp, Paper &amp; Packaging</a></li>
+          <li><a href="../finance-and-strategy-teams.html">Finance &amp; Strategy</a></li>
+          <li><a href="../operations-teams.html">Operations</a></li>
         </ul>
       </div>
       <div>
@@ -474,10 +293,12 @@
           <li><a href="../case-studies.html">Case studies</a></li>
           <li><a href="../insights.html">Insights</a></li>
           <li><a href="../faq.html">FAQ</a></li>
-          <li><a href="../book-a-demo.html">Request a demo</a></li>
-          <li><a href="https://app.quarri.ai/signup">Start free</a></li>
+          <li><a href="../support.html">Support</a></li>
+          <li><a href="../book-a-demo.html">Book a call</a></li>
+          <li><a href="https://app.quarri.ai/signup">Try Quarri free</a></li>
           <li><a href="../privacy.html">Privacy</a></li>
           <li><a href="../terms.html">Terms</a></li>
+          <li><a href="../free-tier-terms.html">Free tier terms</a></li>
           <li><a href="https://www.linkedin.com/company/quarri" rel="me noopener" target="_blank">LinkedIn</a></li>
         </ul>
       </div>
@@ -500,7 +321,8 @@
   } else { els.forEach(function(e){e.classList.add('in')}); }
 })();
 </script>
-<script src="../assets/consent.js?v=153" defer></script>
-<script src="../assets/blueprint.js?v=153" defer></script>
+<script src="../assets/consent.js?v=245" defer></script>
+<script src="../assets/blueprint.js?v=245" defer></script>
+<script src="../assets/scenes.js?v=245" defer></script>
 </body>
 </html>

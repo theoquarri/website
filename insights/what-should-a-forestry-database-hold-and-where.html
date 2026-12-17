@@ -35,8 +35,9 @@
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap"></noscript>
-<link rel="stylesheet" href="../styles.css?v=153">
-<link rel="stylesheet" href="../components.css?v=153">
+<link rel="stylesheet" href="../styles.css?v=245">
+<link rel="stylesheet" href="../components.css?v=245">
+<meta name="quarri-modified" content="2026-12-17">
 <meta name="quarri-corpus" content="article">
 <meta name="quarri-section" content="The case for a timber data platform">
 <meta name="quarri-section-url" content="https://quarri.ai/insights/the-case-for-a-timber-data-platform.html">
@@ -46,6 +47,7 @@
 <meta name="quarri-hero" content="https://quarri.ai/images/opt/chalk-tally-cant-ends.webp">
 <meta name="quarri-hero-alt" content="Hand-written chalk tally numbers on the ends of sawn cants">
 <link rel="preload" as="image" href="../images/opt/chalk-tally-cant-ends.webp" fetchpriority="high">
+<script src="../assets/slide.js?v=245"></script>
 
 <script type="application/ld+json" id="quarri-schema">
 {
@@ -155,7 +157,8 @@
       "breadcrumb": {
         "@id": "https://quarri.ai/insights/what-should-a-forestry-database-hold-and-where.html#breadcrumb"
       },
-      "datePublished": "2026-09-28"
+      "datePublished": "2026-09-28",
+      "dateModified": "2026-12-17"
     },
     {
       "@type": "Person",
@@ -211,8 +214,8 @@
       <div class="nav-group">
         <a href="../how-it-works.html" tabindex="0" data-t="open" onclick="if(innerWidth<=1080){event.preventDefault();this.parentNode.classList.toggle(this.dataset.t)}">How it works</a>
         <div class="nav-pop">
-          <a class="np-ic" href="../index.html#platform"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
-          <a class="np-ic" href="../how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">A layer, not a migration</span></a>
+          <a class="np-ic" href="../platform.html"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
+          <a class="np-ic" href="../how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">From first connection to training</span></a>
         </div>
       </div>
       <div class="nav-group">
@@ -239,15 +242,15 @@
         </div>
       </div>
       <a href="../about.html">About</a>
-      <a href="https://app.quarri.ai/signup" class="nav-login">Sign in</a>
-      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Start free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="../book-a-demo.html">Request a demo <span class="arw" aria-hidden="true">&rarr;</span></a></span>
+      <a href="https://app.quarri.ai/login" class="nav-login">Sign in</a>
+      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Try Quarri free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="../book-a-demo.html">Book a call <span class="arw" aria-hidden="true">&rarr;</span></a></span>
     </nav>
   </div>
 </header>
 
 <div role="img" aria-label="Hand-written chalk tally numbers on the ends of sawn cants" class="art-hero" style="background-image:url('../images/opt/chalk-tally-cant-ends.webp')">
   <div class="in">
-    <span class="meta">The case for a timber data platform &middot; 28 Sep 2026</span>
+    <span class="meta">The case for a timber data platform &middot; 28 Sep 2026 &middot; Updated Dec 2026</span>
     <h1>What should a forestry database hold, and where?</h1>
     <p class="byline">Theo Leslie &middot; 4 min read</p>
   </div>
@@ -257,8 +260,8 @@
   <a class="art-back" href="the-case-for-a-timber-data-platform.html">&larr; The case for a timber data platform</a>
 
   <p class="standfirst">A forestry database should hold dated measurements and dated events as well as the current total for each stand. Every cruise, harvest, load, contract and payment gets recorded with its date, its source document, and the same stand and contract identifiers the map and the ERP use. The stand shapes belong in the GIS, the invoices in the ERP, and the forestry database holds what links them over time. Of the two requirements, we find the shared identifiers are the harder one. Dated records usually exist somewhere, in cruise reports, scale tickets and settlements. Joining them is where it breaks.</p>
-  <h2>What the usual answer says</h2>
-  <p>The top results for this question are public databases describing their contents: growing stock, biomass, carbon, species, growth and mortality. A public subcompartment dataset calls itself an authoritative source for recording and reporting. Those descriptions are right for what they are. They say little about what a forest owner, manager or harvesting business should keep about its own land and operations, or how. A <a href="https://greentimberforestry.com/technology/database-management" target="_blank" rel="noopener">forestry consultancy's description</a> of its own client geodatabase is closer, and typical: "Examples of attributes we track include forest type, recommended harvest, date a management plan was written, and more." Those are attributes of each property as it stands now.</p>
+  <h2>What public forest databases contain</h2>
+  <p>Public forestry databases describe their contents: growing stock, biomass, carbon, species, growth and mortality. A public subcompartment dataset calls itself an authoritative source for recording and reporting. Those descriptions are right for what they are. They say little about what a forest owner, manager or harvesting business should keep about its own land and operations, or how. A <a href="https://greentimberforestry.com/technology/database-management" target="_blank" rel="noopener">forestry consultancy's description</a> of its own client geodatabase is closer, and typical: "Examples of attributes we track include forest type, recommended harvest, date a management plan was written, and more." Those are attributes of each property as it stands now.</p>
   <figure class="art-fig">
   <svg viewBox="0 0 720 420" role="img" aria-label="Table of forestry record types with the key each carries, whether it is current state or a dated record, and which system holds it">
     <defs><marker id="ah-011" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#888888"/></marker><marker id="ahc-011" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#da7756"/></marker></defs>
@@ -324,7 +327,7 @@
   <h2>Where each part belongs</h2>
   <p>Shapes and spatial analysis belong in the GIS, which is built for them. Invoices, payables and the general ledger belong in the ERP. Scanned contracts and tickets belong in a document store the database can link to. The forestry database, or a data platform acting as one, holds the dated measurements and events and the keys that connect all three. It should point to the stand shapes and the ledger rather than copy them, so that a change in one place does not leave a stale copy in another.</p>
   <p>Whether that sits on a server in the office or in the cloud matters less than two things. It should be backed up, and it should keep its history, and its identifier table, when systems are replaced.</p>
-  <h2>When it doesn't apply</h2>
+  <h2>Small woodlands and log buyers</h2>
   <p>A small woodland with one inventory and an occasional timber sale can keep its records in a well-organised folder and a spreadsheet. The discipline of dated records and linked documents still helps there. A business that only buys delivered wood and owns no land has little use for stand measurements. Its contracts and loads still benefit from the same event structure.</p>
   <p><a href="../forest-management.html">Quarri for forest management</a> is built around how a forest operation runs, from the cruise to the settled account.</p>
 
@@ -354,8 +357,8 @@
 <section class="on-dark cta cta-forest" style="background-image:url('../images/opt/pexels-nc-farm-bureau-mark-12278574.webp')">
   <div class="container">
     <h2 class="display reveal">See it on <span class="coral">your own data.</span></h2>
-    <p class="lead reveal d1">Live in two weeks, on the systems you already run.</p>
-    <div class="hero-cta reveal d2"><a href="../book-a-demo.html" class="btn btn-primary">Request a demo <span class="arw">&rarr;</span></a></div>
+    <p class="lead reveal d1">Quarri live on your ERP within 30 days.</p>
+    <div class="hero-cta reveal d2"><a href="../book-a-demo.html" class="btn btn-primary">Book a call <span class="arw">&rarr;</span></a></div>
   </div>
 </section>
 
@@ -369,9 +372,10 @@
       <div>
         <h4>Platform</h4>
         <ul>
-          <li><a href="../index.html#platform">Modules</a></li>
+          <li><a href="../platform.html">Quarri Platform</a></li>
           <li><a href="../how-it-works.html">How We Work</a></li>
           <li><a href="../security.html">Security</a></li>
+          <li><a href="../pricing.html">Pricing</a></li>
         </ul>
       </div>
       <div>
@@ -380,17 +384,24 @@
           <li><a href="../forest-management.html">Forest Management</a></li>
           <li><a href="../sawmills.html">Sawmills</a></li>
           <li><a href="../wood-products.html">Wood Products</a></li>
+          <li><a href="../pulp-paper-packaging.html">Pulp, Paper &amp; Packaging</a></li>
+          <li><a href="../finance-and-strategy-teams.html">Finance &amp; Strategy</a></li>
+          <li><a href="../operations-teams.html">Operations</a></li>
         </ul>
       </div>
       <div>
         <h4>Company</h4>
         <ul>
           <li><a href="../about.html">About</a></li>
+          <li><a href="../case-studies.html">Case studies</a></li>
           <li><a href="../insights.html">Insights</a></li>
-          <li><a href="../pricing.html">Pricing</a></li>
           <li><a href="../faq.html">FAQ</a></li>
-          <li><a href="../book-a-demo.html">Request a demo</a></li>
-          <li><a href="https://app.quarri.ai/signup">Start free</a></li>
+          <li><a href="../support.html">Support</a></li>
+          <li><a href="../book-a-demo.html">Book a call</a></li>
+          <li><a href="https://app.quarri.ai/signup">Try Quarri free</a></li>
+          <li><a href="../privacy.html">Privacy</a></li>
+          <li><a href="../terms.html">Terms</a></li>
+          <li><a href="../free-tier-terms.html">Free tier terms</a></li>
           <li><a href="https://www.linkedin.com/company/quarri" rel="me noopener" target="_blank">LinkedIn</a></li>
         </ul>
       </div>
@@ -413,7 +424,7 @@
   } else { els.forEach(function(e){e.classList.add('in')}); }
 })();
 </script>
-<script src="../assets/consent.js?v=153" defer></script>
-<script src="../assets/blueprint.js?v=153" defer></script>
+<script src="../assets/consent.js?v=245" defer></script>
+<script src="../assets/blueprint.js?v=245" defer></script>
 </body>
 </html>

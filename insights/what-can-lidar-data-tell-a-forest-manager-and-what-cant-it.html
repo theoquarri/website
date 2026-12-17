@@ -35,8 +35,9 @@
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap"></noscript>
-<link rel="stylesheet" href="../styles.css?v=153">
-<link rel="stylesheet" href="../components.css?v=153">
+<link rel="stylesheet" href="../styles.css?v=245">
+<link rel="stylesheet" href="../components.css?v=245">
+<meta name="quarri-modified" content="2026-12-17">
 <meta name="quarri-corpus" content="article">
 <meta name="quarri-section" content="Maps and GIS">
 <meta name="quarri-section-url" content="https://quarri.ai/insights/maps-and-gis.html">
@@ -46,6 +47,7 @@
 <meta name="quarri-hero" content="https://quarri.ai/images/opt/larch-patch-aerial.webp">
 <meta name="quarri-hero-alt" content="Aerial view of a patch of golden larch inside dark evergreen forest">
 <link rel="preload" as="image" href="../images/opt/larch-patch-aerial.webp" fetchpriority="high">
+<script src="../assets/slide.js?v=245"></script>
 
 <script type="application/ld+json" id="quarri-schema">
 {
@@ -155,7 +157,8 @@
       "breadcrumb": {
         "@id": "https://quarri.ai/insights/what-can-lidar-data-tell-a-forest-manager-and-what-cant-it.html#breadcrumb"
       },
-      "datePublished": "2026-09-28"
+      "datePublished": "2026-09-28",
+      "dateModified": "2026-12-17"
     },
     {
       "@type": "Person",
@@ -211,8 +214,8 @@
       <div class="nav-group">
         <a href="../how-it-works.html" tabindex="0" data-t="open" onclick="if(innerWidth<=1080){event.preventDefault();this.parentNode.classList.toggle(this.dataset.t)}">How it works</a>
         <div class="nav-pop">
-          <a class="np-ic" href="../index.html#platform"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
-          <a class="np-ic" href="../how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">A layer, not a migration</span></a>
+          <a class="np-ic" href="../platform.html"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
+          <a class="np-ic" href="../how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">From first connection to training</span></a>
         </div>
       </div>
       <div class="nav-group">
@@ -239,15 +242,15 @@
         </div>
       </div>
       <a href="../about.html">About</a>
-      <a href="https://app.quarri.ai/signup" class="nav-login">Sign in</a>
-      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Start free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="../book-a-demo.html">Request a demo <span class="arw" aria-hidden="true">&rarr;</span></a></span>
+      <a href="https://app.quarri.ai/login" class="nav-login">Sign in</a>
+      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Try Quarri free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="../book-a-demo.html">Book a call <span class="arw" aria-hidden="true">&rarr;</span></a></span>
     </nav>
   </div>
 </header>
 
 <div role="img" aria-label="Aerial view of a patch of golden larch inside dark evergreen forest" class="art-hero" style="background-image:url('../images/opt/larch-patch-aerial.webp')">
   <div class="in">
-    <span class="meta">Maps and GIS &middot; 28 Sep 2026</span>
+    <span class="meta">Maps and GIS &middot; 28 Sep 2026 &middot; Updated Dec 2026</span>
     <h1>What can LiDAR data tell a forest manager, and what can&#x27;t it?</h1>
     <p class="byline">Theo Leslie &middot; 4 min read</p>
   </div>
@@ -257,8 +260,8 @@
   <a class="art-back" href="maps-and-gis.html">&larr; Maps and GIS</a>
 
   <p class="standfirst">LiDAR measures the shape of the forest: tree and canopy height, canopy cover and gaps, and the ground surface under the trees, across every hectare. It does not measure diameter, volume, species or grade. Those come from models fitted to field plots, and they are only as good as the plots and the model. LiDAR can also miss trees, and published work finds the small ones under the canopy hardest to detect. The useful question for any LiDAR figure is whether it was measured, modelled or not seen at all.</p>
-  <h2>What the usual answer says</h2>
-  <p>Descriptions of LiDAR in forestry list what it provides: accurate, wall-to-wall height, canopy cover, terrain, stem counts and timber volume, often presented as a replacement for much of the cruise. Each item on that list is available. <a href="https://www.americanforestmanagement.com/news/what-lidar-can-and-cannot-tell-us-about-your-forest" target="_blank" rel="noopener">One forestry consultancy's explanation</a> goes further. It calls LiDAR outputs "estimations", which it says are "very accurate when calibrated with field measurements and data". What the pages don't show is how those estimates compare with the trees that were cut and the logs that were scaled.</p>
+  <h2>What LiDAR is said to provide</h2>
+  <p>Descriptions of LiDAR in forestry list what it provides: accurate, wall-to-wall height, canopy cover, terrain, stem counts and timber volume, often presented as a replacement for much of the cruise. <a href="https://www.americanforestmanagement.com/news/what-lidar-can-and-cannot-tell-us-about-your-forest" target="_blank" rel="noopener">One forestry consultancy's explanation</a> goes further. It calls LiDAR outputs "estimations", which it says are "very accurate when calibrated with field measurements and data". These pages don't compare the estimates with the trees that were cut and the logs that were scaled.</p>
   <figure class="art-fig">
   <svg viewBox="0 0 720 340" role="img" aria-label="Three columns of LiDAR outputs: measured (height, canopy and terrain), modelled (diameter, volume, stem count) and not seen (branch size in routine data, grade and defect), with the published error or coverage beside each">
     <g font-family="Archivo, sans-serif">
@@ -300,11 +303,11 @@
   </svg>
   <figcaption>LiDAR measures the shape of the forest. Diameter, volume and stem count are modelled, and are the layers to check against the scale record. Figures from the published studies cited in the text. Diagram: Quarri.</figcaption>
 </figure>
-  <h2>Measured, modelled, not seen</h2>
+  <h2>What LiDAR measures and what it models</h2>
   <p>A 2024 study did the rare thing of following LiDAR inventories through to the felled trees and the mill. Aaron Sparks and colleagues, publishing <a href="https://academic.oup.com/forestscience/article/70/3/228/7637489" target="_blank" rel="noopener">in Forest Science</a>, compared field cruising and three LiDAR methods in a 1.1 hectare stand against measurements of every felled tree and the log scale. LiDAR heights were as good as field heights, with lower error: "ALS measured heights had lower root mean square error (RMSE) and bias". Diameter, modelled from height, had an error of about 8.3 to 8.5 centimetres. The LiDAR methods "underdetected trees", and accounted for 78% to 91% of the field reference harvested merchantable volume and 71% to 99% of the merchantable volume scaled at the mill.</p>
   <p>The authors add a caution: "the results also illustrate challenges of using mill-scaled volume estimates as validation data". The scale is the best record of what came off the stand, and it is still a record with its own rules.</p>
   <p>Missed trees are not random. A <a href="https://arxiv.org/html/2511.00653v1" target="_blank" rel="noopener">2025 benchmark of tree segmentation</a> notes that early methods were designed for airborne data "where understory trees are often not visible", and that "accurately detecting small understory trees remains a persistent challenge". A LiDAR stem count describes the upper canopy better than the stand, and any figure built on it, such as average tree size, carries that tilt.</p>
-  <h2>A total can be right by accident</h2>
+  <h2>Errors that cancel in the total</h2>
   <p>The second finding matters more for anyone reporting LiDAR volume to owners. Janne Räty and colleagues <a href="https://doi.org/10.1139/cjfr-2022-0053" target="_blank" rel="noopener">built large-area forest maps</a> from LiDAR and models trained on harvester measurements over an 8.7 million hectare study area, published in a forestry journal in 2023. Because "harvesters operate in mature forests", the training data were not a random sample of the forest. The bias in stem count was 39%. The bias in volume was 1%, and the authors explain why: "The latter was due to an overestimation of deciduous and an underestimation of spruce forests that by chance balanced".</p>
   <p>A volume total within 1% would pass most checks. By forest type it was wrong in both directions, and a business that sells by species or product would have felt it. The authors' remedy is standard practice in LiDAR inventory: "a probability sample of reference observations may be required to ensure the unbiasedness of estimators". LiDAR volume calibrated on properly sampled plots is a different product from volume fitted to whatever data was to hand.</p>
   <h2>What LiDAR can see with more effort</h2>
@@ -312,15 +315,15 @@
   <h2>How to use LiDAR figures</h2>
   <p>Label each LiDAR layer as measured (height, canopy, terrain), modelled (diameter, basal area, volume, stem count) or not seen (species where not modelled, grade, defect, rot). Use measured layers freely. For modelled layers, check them against the scale record of stands already harvested, split by forest type and product. Never check them against a single total, for the reason Räty found. Keep the model's date and the plots it was fitted to beside the layer, because both age.</p>
   <p>Quarri's own map features are in design, not delivered. This piece describes LiDAR data in general.</p>
-  <h2>When it doesn't apply</h2>
+  <h2>Uses that need only height or canopy</h2>
   <p>Uses that need only height or canopy, such as finding gaps, planning roads or mapping regrowth, can rely on LiDAR directly. Estates that have calibrated LiDAR models on a proper sample of their own plots may do better than the figures above, though the Sparks diameter model was already local and still missed by about 8 centimetres. And the Sparks study covered a single small stand, so its figures show the kind of gap to look for, not its size on any other ground.</p>
   <p><a href="../forest-management.html">Quarri for forest management</a> is built around how a forest operation runs, from the cruise to the settled account.</p>
 
-  <aside class="art-related"><h2>Related reading</h2><ul><li><a href="../insights/what-can-ai-add-to-gis-in-forest-management.html">What can AI add to GIS in forest management?</a></li><li><a href="../insights/what-works-in-ai-for-forest-management-and-what-is-hype.html">What works in AI for forest management, and what is hype?</a></li><li><a href="../insights/how-accurate-is-lidar-forest-inventory-in-published-trials.html">How accurate is LiDAR forest inventory in published trials?</a></li></ul></aside>
+  <aside class="art-related"><h2>Related reading</h2><ul><li><a href="../insights/what-can-ai-do-with-lidar-data-in-forestry.html">What can AI do with LiDAR data in forestry?</a></li><li><a href="../insights/what-can-ai-add-to-gis-in-forest-management.html">What can AI add to GIS in forest management?</a></li><li><a href="../insights/what-works-in-ai-for-forest-management-and-what-is-hype.html">What works in AI for forest management, and what is hype?</a></li><li><a href="../insights/how-accurate-is-lidar-forest-inventory-in-published-trials.html">How accurate is LiDAR forest inventory in published trials?</a></li></ul></aside>
 
   <div class="art-sources">
     <h2>Sources</h2>
-    <ol><li>Sparks, Corrao, Keefe, Armstrong and Smith, "An Accuracy Assessment of Field and Airborne Laser Scanning-Derived Individual Tree Inventories using Felled Tree Measurements and Log Scaling Data in a Mixed Conifer Forest", Forest Science 70(3), 29 March 2024: <a href="https://academic.oup.com/forestscience/article/70/3/228/7637489" target="_blank" rel="noopener">academic.oup.com</a></li><li>American Forest Management, "What Lidar Can and Cannot Tell Us About Your Forest": <a href="https://www.americanforestmanagement.com/news/what-lidar-can-and-cannot-tell-us-about-your-forest" target="_blank" rel="noopener">americanforestmanagement.com</a></li><li>Räty, Hauglin, Astrup and Breidenbach, "Assessing and mitigating systematic errors in forest attribute maps utilizing harvester and airborne laser scanning data", journal version 53(4): 284-301, 1 April 2023 (abstract read from the arXiv version, <a href="https://arxiv.org/abs/2203.04679):" target="_blank" rel="noopener">arxiv.org</a> <a href="https://doi.org/10.1139/cjfr-2022-0053" target="_blank" rel="noopener">doi.org</a></li><li>Ruoppa, Hietala, Seppänen and others, "Benchmarking individual tree segmentation using multispectral airborne laser scanning data: the FGI-EMIT dataset", arXiv 2511.00653, 1 November 2025: <a href="https://arxiv.org/html/2511.00653v1" target="_blank" rel="noopener">arxiv.org</a></li><li>Cattaneo, Puliti, Fischer and Astrup, "Estimating wood quality attributes from dense airborne LiDAR point clouds", Forest Ecosystems 11(2), 100184, 16 March 2024: <a href="https://www.sciopen.com/article/10.1016/j.fecs.2024.100184?issn=2095-6355" target="_blank" rel="noopener">sciopen.com</a></li></ol>
+    <ol><li>Sparks, Corrao, Keefe, Armstrong and Smith, "An Accuracy Assessment of Field and Airborne Laser Scanning-Derived Individual Tree Inventories using Felled Tree Measurements and Log Scaling Data in a Mixed Conifer Forest", Forest Science 70(3), 29 March 2024: <a href="https://academic.oup.com/forestscience/article/70/3/228/7637489" target="_blank" rel="noopener">academic.oup.com</a></li><li>American Forest Management, "What Lidar Can and Cannot Tell Us About Your Forest": <a href="https://www.americanforestmanagement.com/news/what-lidar-can-and-cannot-tell-us-about-your-forest" target="_blank" rel="noopener">americanforestmanagement.com</a></li><li>Räty, Hauglin, Astrup and Breidenbach, "Assessing and mitigating systematic errors in forest attribute maps utilizing harvester and airborne laser scanning data", journal version 53(4): 284-301, 1 April 2023 (abstract read from the arXiv version, <a href="https://arxiv.org/abs/2203.04679" target="_blank" rel="noopener">arxiv.org</a> <a href="https://doi.org/10.1139/cjfr-2022-0053" target="_blank" rel="noopener">doi.org</a></li><li>Ruoppa, Hietala, Seppänen and others, "Benchmarking individual tree segmentation using multispectral airborne laser scanning data: the FGI-EMIT dataset", arXiv 2511.00653, 1 November 2025: <a href="https://arxiv.org/html/2511.00653v1" target="_blank" rel="noopener">arxiv.org</a></li><li>Cattaneo, Puliti, Fischer and Astrup, "Estimating wood quality attributes from dense airborne LiDAR point clouds", Forest Ecosystems 11(2), 100184, 16 March 2024: <a href="https://www.sciopen.com/article/10.1016/j.fecs.2024.100184?issn=2095-6355" target="_blank" rel="noopener">sciopen.com</a></li></ol>
   </div>
 
   <p class="art-about">Quarri is an AI-native data platform for the timber supply chain. It connects buying, production, sales and inventory for forest management, sawmill, wood products and pulp, paper and packaging operators.</p>
@@ -342,8 +345,8 @@
 <section class="on-dark cta cta-forest" style="background-image:url('../images/opt/pexels-nc-farm-bureau-mark-12278574.webp')">
   <div class="container">
     <h2 class="display reveal">See it on <span class="coral">your own data.</span></h2>
-    <p class="lead reveal d1">Live in two weeks, on the systems you already run.</p>
-    <div class="hero-cta reveal d2"><a href="../book-a-demo.html" class="btn btn-primary">Request a demo <span class="arw">&rarr;</span></a></div>
+    <p class="lead reveal d1">Quarri live on your ERP within 30 days.</p>
+    <div class="hero-cta reveal d2"><a href="../book-a-demo.html" class="btn btn-primary">Book a call <span class="arw">&rarr;</span></a></div>
   </div>
 </section>
 
@@ -357,9 +360,10 @@
       <div>
         <h4>Platform</h4>
         <ul>
-          <li><a href="../index.html#platform">Modules</a></li>
+          <li><a href="../platform.html">Quarri Platform</a></li>
           <li><a href="../how-it-works.html">How We Work</a></li>
           <li><a href="../security.html">Security</a></li>
+          <li><a href="../pricing.html">Pricing</a></li>
         </ul>
       </div>
       <div>
@@ -368,17 +372,24 @@
           <li><a href="../forest-management.html">Forest Management</a></li>
           <li><a href="../sawmills.html">Sawmills</a></li>
           <li><a href="../wood-products.html">Wood Products</a></li>
+          <li><a href="../pulp-paper-packaging.html">Pulp, Paper &amp; Packaging</a></li>
+          <li><a href="../finance-and-strategy-teams.html">Finance &amp; Strategy</a></li>
+          <li><a href="../operations-teams.html">Operations</a></li>
         </ul>
       </div>
       <div>
         <h4>Company</h4>
         <ul>
           <li><a href="../about.html">About</a></li>
+          <li><a href="../case-studies.html">Case studies</a></li>
           <li><a href="../insights.html">Insights</a></li>
-          <li><a href="../pricing.html">Pricing</a></li>
           <li><a href="../faq.html">FAQ</a></li>
-          <li><a href="../book-a-demo.html">Request a demo</a></li>
-          <li><a href="https://app.quarri.ai/signup">Start free</a></li>
+          <li><a href="../support.html">Support</a></li>
+          <li><a href="../book-a-demo.html">Book a call</a></li>
+          <li><a href="https://app.quarri.ai/signup">Try Quarri free</a></li>
+          <li><a href="../privacy.html">Privacy</a></li>
+          <li><a href="../terms.html">Terms</a></li>
+          <li><a href="../free-tier-terms.html">Free tier terms</a></li>
           <li><a href="https://www.linkedin.com/company/quarri" rel="me noopener" target="_blank">LinkedIn</a></li>
         </ul>
       </div>
@@ -401,7 +412,7 @@
   } else { els.forEach(function(e){e.classList.add('in')}); }
 })();
 </script>
-<script src="../assets/consent.js?v=153" defer></script>
-<script src="../assets/blueprint.js?v=153" defer></script>
+<script src="../assets/consent.js?v=245" defer></script>
+<script src="../assets/blueprint.js?v=245" defer></script>
 </body>
 </html>

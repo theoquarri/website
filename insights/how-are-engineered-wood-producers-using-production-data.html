@@ -35,8 +35,9 @@
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap"></noscript>
-<link rel="stylesheet" href="../styles.css?v=153">
-<link rel="stylesheet" href="../components.css?v=153">
+<link rel="stylesheet" href="../styles.css?v=245">
+<link rel="stylesheet" href="../components.css?v=245">
+<meta name="quarri-modified" content="2026-12-17">
 <meta name="quarri-corpus" content="article">
 <meta name="quarri-section" content="AI and data by vertical and segment">
 <meta name="quarri-section-url" content="https://quarri.ai/insights/ai-and-data-by-vertical-and-segment.html">
@@ -46,6 +47,7 @@
 <meta name="quarri-hero" content="https://quarri.ai/images/opt/osb-panel-texture.webp">
 <meta name="quarri-hero-alt" content="Surface of an oriented strand board panel">
 <link rel="preload" as="image" href="../images/opt/osb-panel-texture.webp" fetchpriority="high">
+<script src="../assets/slide.js?v=245"></script>
 
 <script type="application/ld+json" id="quarri-schema">
 {
@@ -155,7 +157,8 @@
       "breadcrumb": {
         "@id": "https://quarri.ai/insights/how-are-engineered-wood-producers-using-production-data.html#breadcrumb"
       },
-      "datePublished": "2026-09-28"
+      "datePublished": "2026-09-28",
+      "dateModified": "2026-12-17"
     },
     {
       "@type": "Person",
@@ -211,8 +214,8 @@
       <div class="nav-group">
         <a href="../how-it-works.html" tabindex="0" data-t="open" onclick="if(innerWidth<=1080){event.preventDefault();this.parentNode.classList.toggle(this.dataset.t)}">How it works</a>
         <div class="nav-pop">
-          <a class="np-ic" href="../index.html#platform"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
-          <a class="np-ic" href="../how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">A layer, not a migration</span></a>
+          <a class="np-ic" href="../platform.html"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
+          <a class="np-ic" href="../how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">From first connection to training</span></a>
         </div>
       </div>
       <div class="nav-group">
@@ -239,15 +242,15 @@
         </div>
       </div>
       <a href="../about.html">About</a>
-      <a href="https://app.quarri.ai/signup" class="nav-login">Sign in</a>
-      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Start free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="../book-a-demo.html">Request a demo <span class="arw" aria-hidden="true">&rarr;</span></a></span>
+      <a href="https://app.quarri.ai/login" class="nav-login">Sign in</a>
+      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Try Quarri free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="../book-a-demo.html">Book a call <span class="arw" aria-hidden="true">&rarr;</span></a></span>
     </nav>
   </div>
 </header>
 
 <div role="img" aria-label="Surface of an oriented strand board panel" class="art-hero" style="background-image:url('../images/opt/osb-panel-texture.webp')">
   <div class="in">
-    <span class="meta">AI and data by vertical and segment &middot; 28 Sep 2026</span>
+    <span class="meta">AI and data by vertical and segment &middot; 28 Sep 2026 &middot; Updated Dec 2026</span>
     <h1>How are engineered wood producers using production data?</h1>
     <p class="byline">Theo Leslie &middot; 4 min read</p>
   </div>
@@ -257,8 +260,8 @@
   <a class="art-back" href="ai-and-data-by-vertical-and-segment.html">&larr; AI and data by vertical and segment</a>
 
   <p class="standfirst">Inside the plant, one of the most useful jobs for production data is predicting panel properties from process data before the lab test comes back. This is about a mill's own process records, not the industry output statistics that trade bodies publish. Panel plants record resin dosing, wood moisture, press temperature, pressure and time, and line speed continuously. Their key quality tests, such as internal bond, are destructive and run on samples hours later. Models trained on the two together can predict the property as the board is made. The published evidence is on particleboard; we expect the approach to carry over to OSB and other panels with their own models.</p>
-  <h2>What the usual answer says</h2>
-  <p>Search results read the question as industry production statistics or product carbon footprints. Guides to AI in wood products list process control, quality monitoring, predictive maintenance, resin optimisation and defect detection. None says which data drives them, or what makes a prediction safe to act on.</p>
+  <h2>AI uses listed for wood panels</h2>
+  <p>Guides to AI in wood products list process control, quality monitoring, predictive maintenance, resin optimisation and defect detection. None says which data drives them, or what makes a prediction safe to act on.</p>
   <figure class="art-fig">
   <svg viewBox="0 0 720 330" role="img" aria-label="Illustrative chart of predicted internal bond with a confidence band across a shift, above a specification minimum, with lab results arriving hours later so the latest part of the shift has predictions but no lab results yet">
     <defs><marker id="ah-094" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#888888"/></marker><marker id="ac-094" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#da7756"/></marker></defs>
@@ -296,18 +299,18 @@
   <figcaption>The prediction and its range are available as each board is made; the lab result follows hours later. The range, not the single value, is what can be compared with the specification. Illustrative, not study data. Diagram: Quarri.</figcaption>
 </figure>
   <h2>What the research shows</h2>
-  <p>Two studies used data from particleboard production lines, and we read both as abstracts. Beilong Zhang and colleagues, publishing <a href="https://doi.org/10.1186/s10086-022-02029-2" target="_blank" rel="noopener">in the Journal of Wood Science in 2022</a>, trained a model on 724 sets of gluing parameters and internal bond results from a particleboard line and tested it on 181 more. They concluded it "can be used to real-time predict the IB in the PB production line". They describe the problem plainly: "The particleboard (PB) production is an extremely complex process, many operating parameters affecting panel quality".</p>
+  <p>Two studies used data from particleboard production lines, and we read both as abstracts. Beilong Zhang and colleagues, publishing <a href="https://doi.org/10.1186/s10086-022-02029-2" target="_blank" rel="noopener">in the Journal of Wood Science in 2022</a>, trained a model on 724 sets of gluing parameters and internal bond results from a particleboard line and tested it on 181 more. They concluded it "can be used to real-time predict the IB in the PB production line". They describe the problem: "The particleboard (PB) production is an extremely complex process, many operating parameters affecting panel quality".</p>
   <p>Francisco García Fernández and colleagues, in <a href="https://doi.org/10.3390/app15084554" target="_blank" rel="noopener">Applied Sciences in April 2025</a>, trained neural networks on "experimental data taken from real production processes" and used bootstrapping to give each prediction a confidence interval. The models reached a determination coefficient of 0.96, and the intervals covered the true value 93% of the time. Their conclusion is the one that matters for a plant manager: the method "allows decision making based on confidence intervals rather than individual values".</p>
   <h2>Why the range matters</h2>
   <p>A single predicted value invites trouble. If a model predicts internal bond comfortably above specification, a plant might cut resin. If the prediction was wrong, the board fails, and the lab finds out hours and many panels later. A prediction with a range says how far above specification the board is, with what confidence.</p>
   <p>That is the argument for margins, and it is ours: neither study reports a resin saving. If a plant sets resin with a margin for not knowing, a range that holds up against the lab is what would let it narrow that margin, only while the lower end stays above specification. The 93% coverage also means about 7 predictions in 100 fall outside their range. At a structural plant, a lower-bound miss is a failed lot, and emission limits and certification testing set their own floor. So any narrowing is small, gradual and checked.</p>
   <h2>What data it takes</h2>
-  <p>Process records with accurate timestamps: resin and wax dosing, furnish moisture, mat weight, press temperatures, pressures and times, and line speed. Lab results with the time the tested board was pressed, not the time it was tested. And a way to join the two, board by board or at least minute by minute. What we typically find is process data in the control system and lab results in a separate database or spreadsheet, with no shared key but time.</p>
+  <p>Process records with accurate timestamps: resin and wax dosing, furnish moisture, mat weight, press temperatures, pressures and times, and line speed. Lab results with the time the tested board was pressed, not the time it was tested. And a way to join the two, board by board or at least minute by minute. We typically find process data in the control system and lab results in a separate database or spreadsheet, with no shared key but time.</p>
   <h2>How to start</h2>
   <p>Pick one property and one line. Gather several months of process records and lab results, and join them by the time each tested board was pressed. Train a model that gives a range, and run it alongside the lab for a few months without acting on it. When the lab result falls inside the predicted range as often as the model claims, the model has earned trust. Then narrow one setting a little, and keep the lab testing as before.</p>
-  <h2>Where else the joined data pays</h2>
+  <h2>Other uses for the matched data</h2>
   <p>Once process and quality data are joined, other comparisons become routine: resin use by furnish source or species mix, and press cycle length against quality outcome.</p>
-  <h2>When it doesn't apply</h2>
+  <h2>Plants without timestamped process data</h2>
   <p>Plants that don't store process data with timestamps, or keep lab results only on paper, need to fix that first. Very small plants with few quality tests may not have enough history to train a model. And OSB, plywood and structural products such as LVL and CLT have their own tests and processes, where the approach carries over but the particleboard models do not.</p>
   <p><a href="../wood-products.html">Quarri for wood products</a> is built around how a wood products plant runs, where the order book meets real capacity.</p>
 
@@ -337,8 +340,8 @@
 <section class="on-dark cta cta-forest" style="background-image:url('../images/opt/pexels-nc-farm-bureau-mark-12278574.webp')">
   <div class="container">
     <h2 class="display reveal">See it on <span class="coral">your own data.</span></h2>
-    <p class="lead reveal d1">Live in two weeks, on the systems you already run.</p>
-    <div class="hero-cta reveal d2"><a href="../book-a-demo.html" class="btn btn-primary">Request a demo <span class="arw">&rarr;</span></a></div>
+    <p class="lead reveal d1">Quarri live on your ERP within 30 days.</p>
+    <div class="hero-cta reveal d2"><a href="../book-a-demo.html" class="btn btn-primary">Book a call <span class="arw">&rarr;</span></a></div>
   </div>
 </section>
 
@@ -352,9 +355,10 @@
       <div>
         <h4>Platform</h4>
         <ul>
-          <li><a href="../index.html#platform">Modules</a></li>
+          <li><a href="../platform.html">Quarri Platform</a></li>
           <li><a href="../how-it-works.html">How We Work</a></li>
           <li><a href="../security.html">Security</a></li>
+          <li><a href="../pricing.html">Pricing</a></li>
         </ul>
       </div>
       <div>
@@ -363,17 +367,24 @@
           <li><a href="../forest-management.html">Forest Management</a></li>
           <li><a href="../sawmills.html">Sawmills</a></li>
           <li><a href="../wood-products.html">Wood Products</a></li>
+          <li><a href="../pulp-paper-packaging.html">Pulp, Paper &amp; Packaging</a></li>
+          <li><a href="../finance-and-strategy-teams.html">Finance &amp; Strategy</a></li>
+          <li><a href="../operations-teams.html">Operations</a></li>
         </ul>
       </div>
       <div>
         <h4>Company</h4>
         <ul>
           <li><a href="../about.html">About</a></li>
+          <li><a href="../case-studies.html">Case studies</a></li>
           <li><a href="../insights.html">Insights</a></li>
-          <li><a href="../pricing.html">Pricing</a></li>
           <li><a href="../faq.html">FAQ</a></li>
-          <li><a href="../book-a-demo.html">Request a demo</a></li>
-          <li><a href="https://app.quarri.ai/signup">Start free</a></li>
+          <li><a href="../support.html">Support</a></li>
+          <li><a href="../book-a-demo.html">Book a call</a></li>
+          <li><a href="https://app.quarri.ai/signup">Try Quarri free</a></li>
+          <li><a href="../privacy.html">Privacy</a></li>
+          <li><a href="../terms.html">Terms</a></li>
+          <li><a href="../free-tier-terms.html">Free tier terms</a></li>
           <li><a href="https://www.linkedin.com/company/quarri" rel="me noopener" target="_blank">LinkedIn</a></li>
         </ul>
       </div>
@@ -396,7 +407,7 @@
   } else { els.forEach(function(e){e.classList.add('in')}); }
 })();
 </script>
-<script src="../assets/consent.js?v=153" defer></script>
-<script src="../assets/blueprint.js?v=153" defer></script>
+<script src="../assets/consent.js?v=245" defer></script>
+<script src="../assets/blueprint.js?v=245" defer></script>
 </body>
 </html>

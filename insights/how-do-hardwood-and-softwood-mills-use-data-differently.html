@@ -35,8 +35,9 @@
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap"></noscript>
-<link rel="stylesheet" href="../styles.css?v=153">
-<link rel="stylesheet" href="../components.css?v=153">
+<link rel="stylesheet" href="../styles.css?v=245">
+<link rel="stylesheet" href="../components.css?v=245">
+<meta name="quarri-modified" content="2026-12-17">
 <meta name="quarri-corpus" content="article">
 <meta name="quarri-section" content="AI and data by vertical and segment">
 <meta name="quarri-section-url" content="https://quarri.ai/insights/ai-and-data-by-vertical-and-segment.html">
@@ -46,6 +47,7 @@
 <meta name="quarri-hero" content="https://quarri.ai/images/opt/lumber-pack-ends.webp">
 <meta name="quarri-hero-alt" content="End of a banded lumber pack, each board stamped">
 <link rel="preload" as="image" href="../images/opt/lumber-pack-ends.webp" fetchpriority="high">
+<script src="../assets/slide.js?v=245"></script>
 
 <script type="application/ld+json" id="quarri-schema">
 {
@@ -155,7 +157,8 @@
       "breadcrumb": {
         "@id": "https://quarri.ai/insights/how-do-hardwood-and-softwood-mills-use-data-differently.html#breadcrumb"
       },
-      "datePublished": "2026-09-28"
+      "datePublished": "2026-09-28",
+      "dateModified": "2026-12-17"
     },
     {
       "@type": "Person",
@@ -211,8 +214,8 @@
       <div class="nav-group">
         <a href="../how-it-works.html" tabindex="0" data-t="open" onclick="if(innerWidth<=1080){event.preventDefault();this.parentNode.classList.toggle(this.dataset.t)}">How it works</a>
         <div class="nav-pop">
-          <a class="np-ic" href="../index.html#platform"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
-          <a class="np-ic" href="../how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">A layer, not a migration</span></a>
+          <a class="np-ic" href="../platform.html"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
+          <a class="np-ic" href="../how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">From first connection to training</span></a>
         </div>
       </div>
       <div class="nav-group">
@@ -239,15 +242,15 @@
         </div>
       </div>
       <a href="../about.html">About</a>
-      <a href="https://app.quarri.ai/signup" class="nav-login">Sign in</a>
-      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Start free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="../book-a-demo.html">Request a demo <span class="arw" aria-hidden="true">&rarr;</span></a></span>
+      <a href="https://app.quarri.ai/login" class="nav-login">Sign in</a>
+      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Try Quarri free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="../book-a-demo.html">Book a call <span class="arw" aria-hidden="true">&rarr;</span></a></span>
     </nav>
   </div>
 </header>
 
 <div role="img" aria-label="End of a banded lumber pack, each board stamped" class="art-hero" style="background-image:url('../images/opt/lumber-pack-ends.webp')">
   <div class="in">
-    <span class="meta">AI and data by vertical and segment &middot; 28 Sep 2026</span>
+    <span class="meta">AI and data by vertical and segment &middot; 28 Sep 2026 &middot; Updated Dec 2026</span>
     <h1>How do hardwood and softwood mills use data differently?</h1>
     <p class="byline">Theo Leslie &middot; 4 min read</p>
   </div>
@@ -257,8 +260,8 @@
   <a class="art-back" href="ai-and-data-by-vertical-and-segment.html">&larr; AI and data by vertical and segment</a>
 
   <p class="standfirst">They chase different money, so different data pays. A softwood dimension mill earns on volume: logs through the headrig per shift, tons of logs per thousand board feet, uptime, and a product mix matched to price. Small changes in conversion, across large volumes, are worth a lot. Its data work is about conversion by log source, stops, and whether the optimiser's settings still match the market. A hardwood mill earns on grade: each board's value depends on its clear cuttings, and species and log quality vary widely. Its most valuable data is grade outturn by log source and species, how accurately it saws to thickness, and which grade each board is worth most in. Hardwood mills are usually less automated, and they often have more to gain from each piece of data.</p>
-  <h2>What the usual answer says</h2>
-  <p>Descriptions of the two sectors say softwood mills are highly automated, with scanning and optimisation driving volume and speed. Hardwood mills, they say, focus on grading, species sorting and quality, and have adopted technology more slowly. That describes the equipment. It stops short of saying what each kind of mill should do with the data it has.</p>
+  <h2>How the two sectors are usually compared</h2>
+  <p>Descriptions of the two sectors say softwood mills are highly automated, with scanning and optimisation driving volume and speed. Hardwood mills, they say, focus on grading, species sorting and quality, and have adopted technology more slowly. That describes the equipment. It doesn't say what each kind of mill should do with the data it has.</p>
   <figure class="art-fig">
   <svg viewBox="0 0 720 500" role="img" aria-label="Two columns: the data a softwood mill should use (conversion, uptime and stops, optimiser settings against price) and a hardwood mill (log grade, grade outturn by source and species, sawing variation, grading-rule choice), each with the decision it informs">
     <defs><marker id="ah-089" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#888888"/></marker><marker id="ahc-089" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#da7756"/></marker></defs>
@@ -313,7 +316,7 @@
   <p>In <a href="https://www.fs.usda.gov/nrs/pubs/jrnl/2023/nrs_2023_thomas_001.pdf" target="_blank" rel="noopener">the second paper</a> they point to a data gap: "sawmill personnel generally do not know at which point efforts to reduce (SV) become more costly than oversizing the boards". Answering that needs thickness measurements by machine and by shift. A mill that doesn't keep them can't find its own break-even point.</p>
   <h2>What grade decisions are worth</h2>
   <p>Sailesh Adhikari, Brian Bond and Henry Quesada, in a study <a href="https://bioresources.cnr.ncsu.edu/resources/producing-structural-grade-hardwood-lumber-as-a-raw-material-for-cross-laminated-timber-yield-and-economic-analysis/" target="_blank" rel="noopener">published in November 2023</a>, sawed 126 yellow poplar logs. They graded the lumber three ways: standard hardwood appearance grades, a structural grade for cross-laminated timber, and a mix. "Producing mix-grade lumber added approximately 27% more revenue than producing NHLA-grade lumber on average" with a cant sawing method. Structural hardwood lumber has no established market price, so the authors priced it at production cost plus a 15% margin. The 27% shows what a grade choice could be worth if that market develops, not revenue a mill can bank today. The yields, by contrast, were measured.</p>
-  <p>For data, the point is grade outturn recorded by log, species and sawing pattern. Set against prices for each grade, it shows a hardwood mill which logs and boards are worth more under another rule.</p>
+  <p>The data to keep is grade outturn by log, species and sawing pattern. Set against prices for each grade, it shows a hardwood mill which logs and boards are worth more under another rule.</p>
   <h2>Checking the log buy</h2>
   <p>A hardwood mill that records grade outturn by log source can check its log buying. Do logs bought as a given grade from a given supplier yield the lumber grades that price assumed? The tally answers that. Over a season, that record can inform what to pay each supplier for each log class. It needs grade tallies joined to log tickets, which is often the missing step.</p>
   <h2>What softwood mills get from their data</h2>
@@ -321,8 +324,8 @@
   <p>That points softwood data at conversion by log source and diameter class, and at stops and the constraint station. It also points at whether the optimiser's price file and grade settings still match what sells. At softwood volumes, a small gain in conversion is worth more in total than most per-board gains in hardwood. Our reading is that the softwood mill's data problem is keeping a well-instrumented system honest: scanner calibration, stale price files, and supplier recovery that drifts.</p>
   <h2>Where both meet</h2>
   <p>Both need logs tied to their source, boards tied to their logs or at least their shifts, and production tied to what it sold for. Where grade tallies are on paper, AI can read them into board-level records by log source and shift. Outturn can then be joined to log tickets without keying.</p>
-  <h2>When it doesn't apply</h2>
-  <p>Mills cutting both hardwood and softwood need both agendas. Hardwood mills producing mainly industrial products, such as pallet cants and ties, sit closer to the softwood pattern, because volume matters more than grade. And the hardwood studies are a simulation and a one-species trial. They show what the levers are worth in principle, not at a given mill.</p>
+  <h2>Mills that cut both, or sell on volume</h2>
+  <p>Mills cutting both hardwood and softwood need both agendas. Hardwood mills producing mainly industrial products, such as pallet cants and ties, are closer to the softwood pattern, because volume matters more than grade. And the hardwood studies are a simulation and a one-species trial. They show what the levers are worth in principle, not at a given mill.</p>
   <p><a href="../sawmills.html">Quarri for sawmills</a> is built around how a sawmill runs, from log intake to shipped order.</p>
 
   <aside class="art-related"><h2>Related reading</h2><ul><li><a href="../insights/can-you-find-a-mills-bottleneck-from-the-data-alone.html">Can you find a mill&#x27;s bottleneck from the data alone?</a></li><li><a href="../insights/why-does-sawmill-accounting-software-rarely-match-the-mill.html">Why does sawmill accounting software rarely match the mill?</a></li></ul></aside>
@@ -351,8 +354,8 @@
 <section class="on-dark cta cta-forest" style="background-image:url('../images/opt/pexels-nc-farm-bureau-mark-12278574.webp')">
   <div class="container">
     <h2 class="display reveal">See it on <span class="coral">your own data.</span></h2>
-    <p class="lead reveal d1">Live in two weeks, on the systems you already run.</p>
-    <div class="hero-cta reveal d2"><a href="../book-a-demo.html" class="btn btn-primary">Request a demo <span class="arw">&rarr;</span></a></div>
+    <p class="lead reveal d1">Quarri live on your ERP within 30 days.</p>
+    <div class="hero-cta reveal d2"><a href="../book-a-demo.html" class="btn btn-primary">Book a call <span class="arw">&rarr;</span></a></div>
   </div>
 </section>
 
@@ -366,9 +369,10 @@
       <div>
         <h4>Platform</h4>
         <ul>
-          <li><a href="../index.html#platform">Modules</a></li>
+          <li><a href="../platform.html">Quarri Platform</a></li>
           <li><a href="../how-it-works.html">How We Work</a></li>
           <li><a href="../security.html">Security</a></li>
+          <li><a href="../pricing.html">Pricing</a></li>
         </ul>
       </div>
       <div>
@@ -377,17 +381,24 @@
           <li><a href="../forest-management.html">Forest Management</a></li>
           <li><a href="../sawmills.html">Sawmills</a></li>
           <li><a href="../wood-products.html">Wood Products</a></li>
+          <li><a href="../pulp-paper-packaging.html">Pulp, Paper &amp; Packaging</a></li>
+          <li><a href="../finance-and-strategy-teams.html">Finance &amp; Strategy</a></li>
+          <li><a href="../operations-teams.html">Operations</a></li>
         </ul>
       </div>
       <div>
         <h4>Company</h4>
         <ul>
           <li><a href="../about.html">About</a></li>
+          <li><a href="../case-studies.html">Case studies</a></li>
           <li><a href="../insights.html">Insights</a></li>
-          <li><a href="../pricing.html">Pricing</a></li>
           <li><a href="../faq.html">FAQ</a></li>
-          <li><a href="../book-a-demo.html">Request a demo</a></li>
-          <li><a href="https://app.quarri.ai/signup">Start free</a></li>
+          <li><a href="../support.html">Support</a></li>
+          <li><a href="../book-a-demo.html">Book a call</a></li>
+          <li><a href="https://app.quarri.ai/signup">Try Quarri free</a></li>
+          <li><a href="../privacy.html">Privacy</a></li>
+          <li><a href="../terms.html">Terms</a></li>
+          <li><a href="../free-tier-terms.html">Free tier terms</a></li>
           <li><a href="https://www.linkedin.com/company/quarri" rel="me noopener" target="_blank">LinkedIn</a></li>
         </ul>
       </div>
@@ -410,7 +421,7 @@
   } else { els.forEach(function(e){e.classList.add('in')}); }
 })();
 </script>
-<script src="../assets/consent.js?v=153" defer></script>
-<script src="../assets/blueprint.js?v=153" defer></script>
+<script src="../assets/consent.js?v=245" defer></script>
+<script src="../assets/blueprint.js?v=245" defer></script>
 </body>
 </html>

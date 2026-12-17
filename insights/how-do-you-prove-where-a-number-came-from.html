@@ -35,8 +35,9 @@
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap"></noscript>
-<link rel="stylesheet" href="../styles.css?v=153">
-<link rel="stylesheet" href="../components.css?v=153">
+<link rel="stylesheet" href="../styles.css?v=245">
+<link rel="stylesheet" href="../components.css?v=245">
+<meta name="quarri-modified" content="2026-12-17">
 <meta name="quarri-corpus" content="article">
 <meta name="quarri-section" content="Data practice">
 <meta name="quarri-section-url" content="https://quarri.ai/insights/data-practice.html">
@@ -46,6 +47,7 @@
 <meta name="quarri-hero" content="https://quarri.ai/images/opt/cracked-tree-rings.webp">
 <meta name="quarri-hero-alt" content="Cross-section of a log showing its growth rings and radial cracks">
 <link rel="preload" as="image" href="../images/opt/cracked-tree-rings.webp" fetchpriority="high">
+<script src="../assets/slide.js?v=245"></script>
 
 <script type="application/ld+json" id="quarri-schema">
 {
@@ -155,7 +157,8 @@
       "breadcrumb": {
         "@id": "https://quarri.ai/insights/how-do-you-prove-where-a-number-came-from.html#breadcrumb"
       },
-      "datePublished": "2026-09-28"
+      "datePublished": "2026-09-28",
+      "dateModified": "2026-12-17"
     },
     {
       "@type": "Person",
@@ -211,8 +214,8 @@
       <div class="nav-group">
         <a href="../how-it-works.html" tabindex="0" data-t="open" onclick="if(innerWidth<=1080){event.preventDefault();this.parentNode.classList.toggle(this.dataset.t)}">How it works</a>
         <div class="nav-pop">
-          <a class="np-ic" href="../index.html#platform"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
-          <a class="np-ic" href="../how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">A layer, not a migration</span></a>
+          <a class="np-ic" href="../platform.html"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
+          <a class="np-ic" href="../how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">From first connection to training</span></a>
         </div>
       </div>
       <div class="nav-group">
@@ -239,15 +242,15 @@
         </div>
       </div>
       <a href="../about.html">About</a>
-      <a href="https://app.quarri.ai/signup" class="nav-login">Sign in</a>
-      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Start free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="../book-a-demo.html">Request a demo <span class="arw" aria-hidden="true">&rarr;</span></a></span>
+      <a href="https://app.quarri.ai/login" class="nav-login">Sign in</a>
+      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Try Quarri free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="../book-a-demo.html">Book a call <span class="arw" aria-hidden="true">&rarr;</span></a></span>
     </nav>
   </div>
 </header>
 
 <div role="img" aria-label="Cross-section of a log showing its growth rings and radial cracks" class="art-hero" style="background-image:url('../images/opt/cracked-tree-rings.webp')">
   <div class="in">
-    <span class="meta">Data practice &middot; 28 Sep 2026</span>
+    <span class="meta">Data practice &middot; 28 Sep 2026 &middot; Updated Dec 2026</span>
     <h1>How do you prove where a number came from?</h1>
     <p class="byline">Theo Leslie &middot; 4 min read</p>
   </div>
@@ -257,8 +260,8 @@
   <a class="art-back" href="data-practice.html">&larr; Data practice</a>
 
   <p class="standfirst">For a business figure produced from data, by keeping four links for it, made when the number is produced. First, the rule that computed it, and which version of the rule. Second, the records it used. Third, for each record, the source document it was read from, such as the settlement PDF, scale ticket or invoice. Fourth, when it was run. With those four, anyone can follow a figure in a board pack or an AI answer back to paper. For figures that rest on judgement, such as accruals and estimates, the proof is different: the assumption, who approved it, and when.</p>
-  <h2>What the usual answer says</h2>
-  <p>Guides on data proof point to lineage tools, audit trails, documentation of sources and transformations, version control and governance. All help. Most describe how data moves between systems, and say less about what a complete proof of one number needs to contain.</p>
+  <h2>Lineage tools, audit trails and documentation</h2>
+  <p>Guides on data proof point to lineage tools, audit trails, documentation of sources and transformations, version control and governance. Most describe how data moves between systems, and say less about what a complete proof of one number needs to contain.</p>
   <figure class="art-fig">
   <svg viewBox="0 0 720 320" role="img" aria-label="Illustrative: one board-pack figure, stumpage paid for a tract this quarter, with four links beneath it: the rule and its version, the settlement lines it summed, the settlement PDFs those lines came from, and when it was computed">
     <defs><marker id="ah-098" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#888888"/></marker><marker id="ahc-098" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#da7756"/></marker></defs>
@@ -300,7 +303,7 @@
   <p>Plain-language AI answers raise the stakes. A manager who asks <em>what did we pay for stumpage on this tract last quarter?</em> gets a figure with no visible working. A 2024 federal <a href="https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf" target="_blank" rel="noopener">generative AI risk profile</a> asks organisations to record, for the AI systems they run, "data provenance information (e.g., source, signatures, versioning, watermarks)", and to "Maintain records of changes to content made by third parties to promote content provenance, including sources, timestamps, metadata". That guidance is about systems and content. Our extension to single answers is that a figure an AI gives about stumpage, volume or margin should come with the records it summed and the documents behind them.</p>
   <h2>Trust and governance</h2>
   <p>In a survey of 505 data and analytics leaders by Drexel University's LeBow College and Precisely, which sells data integrity software, <a href="https://www.lebow.drexel.edu/sites/default/files/2026-01/lebow-precisely-state-data-integrity-ai-readiness-2026.pdf" target="_blank" rel="noopener">published in January 2026</a>, 71% of organisations with governance programmes reported high trust in their data, against 50% without. That is trust as reported, not proof, and the report itself warns that its year-on-year comparisons are affected by a change in who answered. Links are what let anyone check whether the trust is earned.</p>
-  <h2>The four links, in practice</h2>
+  <h2>The four parts of a complete proof</h2>
   <p>The rule and version is the definition used: which settlements count as stumpage, which dates, which unit. When it changes, old figures keep the version they were built with. The records are the rows used: settlement lines, ticket numbers, ledger entries. They can be stored as identifiers. Or the figure can be made reproducible instead, by keeping an unchanged snapshot of the source data and rerunning the rule against it, which proves the same thing without storing row lists. The documents are links from each record read from paper or PDF to the page it came from. This link fails when paperwork is keyed by hand and the image isn't kept. The run time explains why a later figure differs.</p>
   <h2>A simple test</h2>
   <p>Pick any figure from last month's management pack and ask for its rule, its records and the documents behind them. If the answer comes back as links, the business can prove its numbers. If it comes back as a spreadsheet someone rebuilt, it can't yet. Run the same test on an AI answer whose value you already know, and check whether it names the records it used.</p>
@@ -334,8 +337,8 @@
 <section class="on-dark cta cta-forest" style="background-image:url('../images/opt/pexels-nc-farm-bureau-mark-12278574.webp')">
   <div class="container">
     <h2 class="display reveal">See it on <span class="coral">your own data.</span></h2>
-    <p class="lead reveal d1">Live in two weeks, on the systems you already run.</p>
-    <div class="hero-cta reveal d2"><a href="../book-a-demo.html" class="btn btn-primary">Request a demo <span class="arw">&rarr;</span></a></div>
+    <p class="lead reveal d1">Quarri live on your ERP within 30 days.</p>
+    <div class="hero-cta reveal d2"><a href="../book-a-demo.html" class="btn btn-primary">Book a call <span class="arw">&rarr;</span></a></div>
   </div>
 </section>
 
@@ -349,9 +352,10 @@
       <div>
         <h4>Platform</h4>
         <ul>
-          <li><a href="../index.html#platform">Modules</a></li>
+          <li><a href="../platform.html">Quarri Platform</a></li>
           <li><a href="../how-it-works.html">How We Work</a></li>
           <li><a href="../security.html">Security</a></li>
+          <li><a href="../pricing.html">Pricing</a></li>
         </ul>
       </div>
       <div>
@@ -360,17 +364,24 @@
           <li><a href="../forest-management.html">Forest Management</a></li>
           <li><a href="../sawmills.html">Sawmills</a></li>
           <li><a href="../wood-products.html">Wood Products</a></li>
+          <li><a href="../pulp-paper-packaging.html">Pulp, Paper &amp; Packaging</a></li>
+          <li><a href="../finance-and-strategy-teams.html">Finance &amp; Strategy</a></li>
+          <li><a href="../operations-teams.html">Operations</a></li>
         </ul>
       </div>
       <div>
         <h4>Company</h4>
         <ul>
           <li><a href="../about.html">About</a></li>
+          <li><a href="../case-studies.html">Case studies</a></li>
           <li><a href="../insights.html">Insights</a></li>
-          <li><a href="../pricing.html">Pricing</a></li>
           <li><a href="../faq.html">FAQ</a></li>
-          <li><a href="../book-a-demo.html">Request a demo</a></li>
-          <li><a href="https://app.quarri.ai/signup">Start free</a></li>
+          <li><a href="../support.html">Support</a></li>
+          <li><a href="../book-a-demo.html">Book a call</a></li>
+          <li><a href="https://app.quarri.ai/signup">Try Quarri free</a></li>
+          <li><a href="../privacy.html">Privacy</a></li>
+          <li><a href="../terms.html">Terms</a></li>
+          <li><a href="../free-tier-terms.html">Free tier terms</a></li>
           <li><a href="https://www.linkedin.com/company/quarri" rel="me noopener" target="_blank">LinkedIn</a></li>
         </ul>
       </div>
@@ -393,7 +404,7 @@
   } else { els.forEach(function(e){e.classList.add('in')}); }
 })();
 </script>
-<script src="../assets/consent.js?v=153" defer></script>
-<script src="../assets/blueprint.js?v=153" defer></script>
+<script src="../assets/consent.js?v=245" defer></script>
+<script src="../assets/blueprint.js?v=245" defer></script>
 </body>
 </html>

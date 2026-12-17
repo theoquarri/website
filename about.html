@@ -31,8 +31,9 @@
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap"></noscript>
-<link rel="stylesheet" href="styles.css?v=153">
-<link rel="stylesheet" href="components.css?v=153">
+<link rel="stylesheet" href="styles.css?v=245">
+<link rel="stylesheet" href="components.css?v=245">
+<link rel="stylesheet" href="assets/scenes.css?v=245">
 
 <style>
 .chain-label{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3,#888);margin:clamp(24px,3vw,36px) 0 10px}
@@ -115,6 +116,7 @@
 .vid>div{width:100%}
 .source{font-size:14px;color:var(--ink-3,#888);margin-top:18px;max-width:110ch}
 </style>
+<script src="assets/slide.js?v=245"></script>
 
 <script type="application/ld+json" id="quarri-schema">
 {
@@ -207,8 +209,8 @@
       <div class="nav-group">
         <a href="how-it-works.html" tabindex="0" data-t="open" onclick="if(innerWidth<=1080){event.preventDefault();this.parentNode.classList.toggle(this.dataset.t)}">How it works</a>
         <div class="nav-pop">
-          <a class="np-ic" href="index.html#platform"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
-          <a class="np-ic" href="how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">A layer, not a migration</span></a>
+          <a class="np-ic" href="platform.html"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
+          <a class="np-ic" href="how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">From first connection to training</span></a>
         </div>
       </div>
       <div class="nav-group">
@@ -235,8 +237,8 @@
         </div>
       </div>
       <a href="about.html" class="is-active">About</a>
-      <a href="https://app.quarri.ai/signup" class="nav-login">Sign in</a>
-      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Start free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="book-a-demo.html">Request a demo <span class="arw" aria-hidden="true">&rarr;</span></a></span>
+      <a href="https://app.quarri.ai/login" class="nav-login">Sign in</a>
+      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Try Quarri free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="book-a-demo.html">Book a call <span class="arw" aria-hidden="true">&rarr;</span></a></span>
     </nav>
   </div>
 </header>
@@ -292,7 +294,7 @@
       <div class="founder">
         <h3>David Jayatillake</h3>
         <p>Designed the architecture Quarri runs on. Each customer has its own database, its connectors run the same way on every schedule, and every answer is drawn from one model of the business.</p>
-        <p>That model is a semantic layer, the subject of two companies founded and of regular writing and speaking. The second, Delphi Labs, joined Cube, with the role of VP of AI. The conclusion from twenty years of data work: most mid-sized operators will never hire a data team.</p>
+        <p>That model is a semantic layer, the subject of two companies founded and of regular writing and speaking. The second, Delphi Labs, joined Cube, with the role of VP of AI. After twenty years in data, his view is that most mid-sized operators will never hire a data team.</p>
         <ul class="career">
           <li><b>Co-founder &amp; CTO</b><span>Quarri</span></li>
           <li><b>VP of AI</b><span>Cube</span></li>
@@ -312,7 +314,7 @@
     <div class="section-intro">
       <span class="label reveal">// 02 &middot; Live implementations</span>
       <h2 class="reveal d1">The scale of the work <span class="coral">so far.</span></h2>
-      <p class="lead reveal d2">Figures from our delivered work in forestry, sawmills and wood products, rounded down. Two are estimates and are marked. We don&#39;t name our customers.</p>
+      <p class="lead reveal d2">Figures from our delivered work in forestry, sawmills and wood products, rounded down.</p>
     </div>
     <div class="results reveal d2">
       <div class="res"><b>2,000+</b><p>hours of manual work a year taken out across our implementations, more than one full-time person.</p><span>Across live implementations &middot; Estimated</span></div>
@@ -332,15 +334,13 @@
   <div class="container">
     <div class="section-intro">
       <span class="label reveal">// 03 &middot; Why the timber supply chain</span>
-      <h2 class="reveal d1">The data has grown faster <span class="coral">than the tools to use it.</span></h2>
-      <p class="lead reveal d2">Every step of the timber supply chain runs on information: what to harvest and haul, what each mill can make from the wood it receives, what to stock, and what to sell at what price. The capture side has moved quickly. What happens to the data after it is captured has not.</p>
+      <h2 class="reveal d1">Timber businesses collect more data <span class="coral">than their tools can use.</span></h2>
+      <p class="lead reveal d2">Every step of the timber supply chain runs on information: what to harvest and haul, what each mill can make from the wood it receives, what to stock, and what to sell at what price. Mills and forest managers now collect data faster than they can use it.</p>
     </div>
-    <figure class="vid reveal d2">
-      <img src="assets/about/fragmented-supply-chain.webp" alt="The timber supply chain as it runs today: forest management, sawmills, wood products and pulp, paper and packaging, each with its own systems, data and paperwork, and spreadsheets in between" width="4800" height="2100" loading="lazy" decoding="async">
-    </figure>
+    <!-- FC --><figure class="fc reveal d2"><figcaption>Systems and records at each stage</figcaption><div class="fc-r"><a class="fc-c" href="forest-management.html" style="--k:0"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.500 6.500 10h3L5 16.500h14L14.500 10h3zM12 16.500V22"/></svg><h3>Forest Management</h3><div class="fc-s"><span>GIS and planning</span></div><ul><li>Harvest plans</li><li>Satellite imagery</li><li>LiDAR surveys</li></ul></a><div class="fc-x" aria-hidden="true"><i></i><svg viewBox="0 0 56 44"><path d="M1 1h54v42H1zM1 12h54M1 22.500h54M1 33h54M14.500 1v42M28 1v42M41.500 1v42"/><rect x="28" y="22.500" width="13.500" height="10.500"/></svg><span>Spreadsheet</span><i></i></div><a class="fc-c" href="sawmills.html" style="--k:1"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="6.5"/><circle cx="12" cy="12" r="1.6"/><path d="M12 5.5V2M12 22v-3.5M5.5 12H2M22 12h-3.5M7.4 7.4 5 5M19 19l-2.4-2.4M16.600 7.400 19 5M5 19l2.400-2.400"/></svg><h3>Sawmills</h3><div class="fc-s"><span>Scale house</span><span>Mill system</span></div><ul><li>Scale tickets</li><li>Log yard counts</li><li>Production tallies</li></ul></a><div class="fc-x" aria-hidden="true"><i></i><svg viewBox="0 0 56 44"><path d="M1 1h54v42H1zM1 12h54M1 22.500h54M1 33h54M14.500 1v42M28 1v42M41.500 1v42"/><rect x="28" y="22.500" width="13.500" height="10.500"/></svg><span>Spreadsheet</span><i></i></div><a class="fc-c" href="wood-products.html" style="--k:2"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v4H3zM3 10h18v4H3zM3 14h18v4H3zM15 6v4M8 10v4M17 14v4"/></svg><h3>Wood Products</h3><div class="fc-s"><span>ERP</span></div><ul><li>Purchase orders</li><li>Remanufacturing runs</li><li>SKU inventory</li></ul></a><div class="fc-x" aria-hidden="true"><i></i><svg viewBox="0 0 56 44"><path d="M1 1h54v42H1zM1 12h54M1 22.500h54M1 33h54M14.500 1v42M28 1v42M41.500 1v42"/><rect x="28" y="22.500" width="13.500" height="10.500"/></svg><span>Spreadsheet</span><i></i></div><a class="fc-c" href="pulp-paper-packaging.html" style="--k:3"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h16v11H4zM4 9l-2.500 4M20 9l2.500 4M4 9l3-5h10l3 5M9.500 14h5"/></svg><h3>Pulp, Paper &amp; Packaging</h3><div class="fc-s"><span>Mill system</span><span>ERP</span></div><ul><li>Fibre deliveries</li><li>Job tickets</li><li>Orders and invoices</li></ul></a></div></figure><!-- /FC -->
     <div class="reveal d2 body-copy" style="margin-top:clamp(28px,4vw,40px)">
-      <p>As capture improves, the problem gets bigger. Each new source arrives with its own format and its own system, and every hand-off between forest, mill and customer adds more to reconcile, with no more time to do it.</p>
-      <p>The timber industry has had less enterprise software than agriculture, mining or oil and gas, and the mid-sized operators who make up most of it, from forest managers to mills and converters, cannot justify a data team of their own. That is the gap we build for.</p>
+      <p>Each new source arrives with its own format and its own system, and every hand-off between forest, mill and customer adds more to reconcile, with no more time to do it.</p>
+      <p>The timber industry has had less enterprise software than agriculture, mining or oil and gas, and the mid-sized operators who make up most of it, from forest managers to mills and converters, cannot justify a data team of their own.</p>
     </div>
     <p class="source reveal d3">A peer-reviewed review of 69 studies on AI in the forest products supply chain lists seven barriers to adoption. One concerns the models; three concern the data and three the organisations that hold it. Subedi, Gautam and LeBel, Forestry 99(2), 2026. <a href="insights/forest-supply-chain-ai-barrier-is-data.html" style="color:var(--coral)">Our write-up of the paper</a>.</p>
   </div>
@@ -354,10 +354,10 @@
       <h2 class="reveal d1">Run as a change programme, <span class="coral">with your team building.</span></h2>
     </div>
     <div class="promises reveal d1">
-      <div class="promise"><span class="pnum">01</span><h3>A goal before a build</h3><p>One goal for the business and a measure for it, such as hours moved from data entry to checking.</p></div>
+      <div class="promise"><span class="pnum">01</span><h3>Agree the goal</h3><p>One goal for the business and a measure for it, such as hours moved from data entry to checking.</p></div>
       <div class="promise"><span class="pnum">02</span><h3>Team leads choose what comes first</h3><p>Each team names the process that takes longest and the question it cannot answer today.</p></div>
-      <div class="promise"><span class="pnum">03</span><h3>Encoded once, run the same way</h3><p>Built with the people who will run it, then run on Quarri&#39;s server the same way every time.</p></div>
-      <div class="promise"><span class="pnum">04</span><h3>Straight about cost</h3><p>If your own project management will do the job, we say so. Advice while you get started is free.</p></div>
+      <div class="promise"><span class="pnum">03</span><h3>Rules that run the same way every time</h3><p>Written with the people who use them, and run on Quarri&rsquo;s server.</p></div>
+      <div class="promise"><span class="pnum">04</span><h3>Clear costs</h3><p>If your own project management will do the job, we say so. Advice while you get started is free.</p></div>
     </div>
     <p class="reveal d2" style="margin-top:30px;max-width:760px;color:#d9d7d2">How we protect your data is on our <a href="security.html" style="color:var(--coral-hi,#f0906a)">security page</a>.</p>
   </div>
@@ -367,8 +367,8 @@
 <section class="bordered bg-white" style="padding:clamp(48px,7vw,88px) 0">
   <div class="container">
     <div class="hero-cta reveal" style="justify-content:center;margin-top:0">
-      <a href="https://app.quarri.ai/signup" class="btn btn-primary">Start free <span class="arw">&rarr;</span></a>
-      <a href="book-a-demo.html" class="btn btn-ghost">Request a demo <span class="arw">&rarr;</span></a>
+      <a href="https://app.quarri.ai/signup" class="btn btn-primary">Try Quarri free <span class="arw">&rarr;</span></a>
+      <a href="book-a-demo.html" class="btn btn-ghost">Book a call <span class="arw">&rarr;</span></a>
     </div>
   </div>
 </section>
@@ -384,7 +384,7 @@
       <div>
         <h4>Platform</h4>
         <ul>
-          <li><a href="index.html#platform">Quarri Platform</a></li>
+          <li><a href="platform.html">Quarri Platform</a></li>
           <li><a href="how-it-works.html">How We Work</a></li>
           <li><a href="security.html">Security</a></li>
           <li><a href="pricing.html">Pricing</a></li>
@@ -397,18 +397,23 @@
           <li><a href="sawmills.html">Sawmills</a></li>
           <li><a href="wood-products.html">Wood Products</a></li>
           <li><a href="pulp-paper-packaging.html">Pulp, Paper &amp; Packaging</a></li>
+          <li><a href="finance-and-strategy-teams.html">Finance &amp; Strategy</a></li>
+          <li><a href="operations-teams.html">Operations</a></li>
         </ul>
       </div>
       <div>
         <h4>Company</h4>
         <ul>
           <li><a href="about.html">About</a></li>
+          <li><a href="case-studies.html">Case studies</a></li>
           <li><a href="insights.html">Insights</a></li>
           <li><a href="faq.html">FAQ</a></li>
-          <li><a href="book-a-demo.html">Request a demo</a></li>
-          <li><a href="https://app.quarri.ai/signup">Start free</a></li>
+          <li><a href="support.html">Support</a></li>
+          <li><a href="book-a-demo.html">Book a call</a></li>
+          <li><a href="https://app.quarri.ai/signup">Try Quarri free</a></li>
           <li><a href="privacy.html">Privacy</a></li>
           <li><a href="terms.html">Terms</a></li>
+          <li><a href="free-tier-terms.html">Free tier terms</a></li>
           <li><a href="https://www.linkedin.com/company/quarri" rel="me noopener" target="_blank">LinkedIn</a></li>
         </ul>
       </div>
@@ -431,6 +436,6 @@
   } else { els.forEach(function(e){e.classList.add('in')}); }
 })();
 </script>
-<script src="assets/consent.js?v=153" defer></script>
+<script src="assets/consent.js?v=245" defer></script>
 </body>
 </html>

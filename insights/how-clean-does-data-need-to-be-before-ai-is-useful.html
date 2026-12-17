@@ -35,8 +35,9 @@
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap"></noscript>
-<link rel="stylesheet" href="../styles.css?v=153">
-<link rel="stylesheet" href="../components.css?v=153">
+<link rel="stylesheet" href="../styles.css?v=245">
+<link rel="stylesheet" href="../components.css?v=245">
+<meta name="quarri-modified" content="2026-12-17">
 <meta name="quarri-corpus" content="article">
 <meta name="quarri-section" content="Data practice">
 <meta name="quarri-section-url" content="https://quarri.ai/insights/data-practice.html">
@@ -46,6 +47,7 @@
 <meta name="quarri-hero" content="https://quarri.ai/images/opt/cracked-tree-rings.webp">
 <meta name="quarri-hero-alt" content="Cross-section of a log showing its growth rings and radial cracks">
 <link rel="preload" as="image" href="../images/opt/cracked-tree-rings.webp" fetchpriority="high">
+<script src="../assets/slide.js?v=245"></script>
 
 <script type="application/ld+json" id="quarri-schema">
 {
@@ -155,7 +157,8 @@
       "breadcrumb": {
         "@id": "https://quarri.ai/insights/how-clean-does-data-need-to-be-before-ai-is-useful.html#breadcrumb"
       },
-      "datePublished": "2026-09-28"
+      "datePublished": "2026-09-28",
+      "dateModified": "2026-12-17"
     },
     {
       "@type": "Person",
@@ -211,8 +214,8 @@
       <div class="nav-group">
         <a href="../how-it-works.html" tabindex="0" data-t="open" onclick="if(innerWidth<=1080){event.preventDefault();this.parentNode.classList.toggle(this.dataset.t)}">How it works</a>
         <div class="nav-pop">
-          <a class="np-ic" href="../index.html#platform"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
-          <a class="np-ic" href="../how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">A layer, not a migration</span></a>
+          <a class="np-ic" href="../platform.html"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
+          <a class="np-ic" href="../how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">From first connection to training</span></a>
         </div>
       </div>
       <div class="nav-group">
@@ -239,15 +242,15 @@
         </div>
       </div>
       <a href="../about.html">About</a>
-      <a href="https://app.quarri.ai/signup" class="nav-login">Sign in</a>
-      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Start free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="../book-a-demo.html">Request a demo <span class="arw" aria-hidden="true">&rarr;</span></a></span>
+      <a href="https://app.quarri.ai/login" class="nav-login">Sign in</a>
+      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Try Quarri free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="../book-a-demo.html">Book a call <span class="arw" aria-hidden="true">&rarr;</span></a></span>
     </nav>
   </div>
 </header>
 
 <div role="img" aria-label="Cross-section of a log showing its growth rings and radial cracks" class="art-hero" style="background-image:url('../images/opt/cracked-tree-rings.webp')">
   <div class="in">
-    <span class="meta">Data practice &middot; 28 Sep 2026</span>
+    <span class="meta">Data practice &middot; 28 Sep 2026 &middot; Updated Dec 2026</span>
     <h1>How clean does data need to be before AI is useful?</h1>
     <p class="byline">Theo Leslie &middot; 4 min read</p>
   </div>
@@ -257,8 +260,8 @@
   <a class="art-back" href="data-practice.html">&larr; Data practice</a>
 
   <p class="standfirst">Clean enough for the question being asked, and for most business questions that means free of systematic error in the fields the question uses. Scattered errors, such as a misspelt customer or an impossible board length, rarely move a total. Systematic errors, repeated across many rows in the same direction, move every total built on them: one supplier's lines in the wrong unit, records that never close, a missing month, a join that drops records. Those are also the errors automated cleaning, including AI cleaning, handles worst. For payments and invoices, where each record is acted on, scattered errors matter too.</p>
-  <h2>What the usual answer says</h2>
-  <p>The top answers now agree that cleanliness is relative. "There's no such thing as 'clean data,'" one data leader told <a href="https://www.cio.com/article/3611247/when-is-data-too-clean-to-be-useful-for-enterprise-ai.html" target="_blank" rel="noopener">CIO in November 2024</a>. "It's always relative to what it is you're using it for." That is right, and it stops businesses waiting for perfect data. It doesn't say which errors to look for.</p>
+  <h2>Clean enough for the question you're asking</h2>
+  <p>Most guides now agree that cleanliness is relative. "There's no such thing as 'clean data,'" one data leader told <a href="https://www.cio.com/article/3611247/when-is-data-too-clean-to-be-useful-for-enterprise-ai.html" target="_blank" rel="noopener">CIO in November 2024</a>. "It's always relative to what it is you're using it for." That advice stops businesses waiting for perfect data, but it doesn't say which errors to look for.</p>
   <figure class="art-fig">
   <svg viewBox="0 0 720 400" role="img" aria-label="Two columns of data errors: row-level errors such as a misspelt name or an impossible length rarely move a total; systematic errors such as wrong units on one supplier's lines, records that never close, a missing month or a join that drops records move every total">
     <defs><marker id="ah-103" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#888888"/></marker><marker id="ac-103" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#da7756"/></marker></defs>
@@ -299,15 +302,15 @@
   <h2>A systematic error, in practice</h2>
   <p>From Quarri's own work with a lumber and millwork manufacturer: a units labelling error had inflated recorded purchase spend by about a fifth.</p>
   <p>No single line looked impossible. The error only shows when lines are compared, which is the cross-row kind the research says AI cleaning struggles with.</p>
-  <h2>Broken identity</h2>
-  <p>A third kind of error sits between the two: the same supplier, product or tract under different codes in different systems. Each record is valid, and no distribution looks odd, but an assistant asked for spend with one supplier will give half the answer. For question-answering, matching those identities is often the first cleaning job.</p>
+  <h2>Duplicate and mismatched names</h2>
+  <p>A third kind of error falls between the two: the same supplier, product or tract under different codes in different systems. Each record is valid, and no distribution looks odd, but an assistant asked for spend with one supplier will give half the answer. For question-answering, matching those identities is often the first cleaning job.</p>
   <h2>How to decide what to clean</h2>
   <p>Start from the question and list the fields it depends on. Then test those fields for the systematic errors that usually matter in timber data. Records that never close, such as tags, open orders or accruals, show up in an age profile. A unit or conversion that is wrong for one supplier shows up in implied prices per unit. Missing periods show up as gaps in a monthly count, and joins that drop or duplicate records show up when totals are compared before and after the join. Fix those, and match entities that appear under several codes. For totals, leave scattered row errors to checks as they come up.</p>
   <h2>Where AI does help</h2>
   <p>The research finding is about AI asked to clean a table unprompted. Asked a specific question, the same tools can compute the profiles that expose cross-row errors: the age profile of open records, implied price per unit by supplier and month, record counts by period, totals before and after each join. The person still has to know which profiles to ask for. Once the checks exist, they can run every month, so a systematic error is caught in the period it starts rather than at year end.</p>
   <h2>Why waiting costs more</h2>
   <p>Cleaning without a question has no finish line, because there is always another field. It also tends to fix what is easy to see, the row errors, while the systematic ones stay hidden until a question exposes them.</p>
-  <h2>When it doesn't apply</h2>
+  <h2>Work that needs every record right</h2>
   <p>Training a model from scratch, such as a grading or defect model, needs clean labels across the training set. Payments, invoices and regulatory reports need every record right, as well as the total. And some businesses have data so poor that no question can be answered, in which case capture, not cleaning, is the first job.</p>
   <p><a href="../operations-teams.html">Quarri for operations teams</a> is built for the people running the crews, the lines and the yard.</p>
 
@@ -315,7 +318,7 @@
 
   <div class="art-sources">
     <h2>Sources</h2>
-    <ol><li>Bendinelli, Dox and Holz, "Exploring LLM Agents for Cleaning Tabular Machine Learning Datasets", arXiv 2503.06664, 9 March 2025: <a href="https://arxiv.org/abs/2503.06664" target="_blank" rel="noopener">arxiv.org</a></li><li>Abdelaal, Hammacher and Schoening, "REIN: A Comprehensive Benchmark Framework for Data Cleaning Methods in ML Pipelines", arXiv 2302.04702, 9 February 2023: <a href="https://arxiv.org/abs/2302.04702" target="_blank" rel="noopener">arxiv.org</a></li><li>Côté, Nikanjam, Ahmed, Humeniuk et al., "Data Cleaning and Machine Learning: A Systematic Literature Review", arXiv 2310.01765, 3 October 2023: <a href="https://arxiv.org/abs/2310.01765" target="_blank" rel="noopener">arxiv.org</a></li><li>CIO, "When is data too clean to be useful for enterprise AI?", 27 November 2024: <a href="https://www.cio.com/article/3611247/when-is-data-too-clean-to-be-useful-for-enterprise-ai.html" target="_blank" rel="noopener">cio.com</a></li><li>Quarri evidence ledger, E6 (proven)</li></ol>
+    <ol><li>Bendinelli, Dox and Holz, "Exploring LLM Agents for Cleaning Tabular Machine Learning Datasets", arXiv 2503.06664, 9 March 2025: <a href="https://arxiv.org/abs/2503.06664" target="_blank" rel="noopener">arxiv.org</a></li><li>Abdelaal, Hammacher and Schoening, "REIN: A Comprehensive Benchmark Framework for Data Cleaning Methods in ML Pipelines", arXiv 2302.04702, 9 February 2023: <a href="https://arxiv.org/abs/2302.04702" target="_blank" rel="noopener">arxiv.org</a></li><li>Côté, Nikanjam, Ahmed, Humeniuk et al., "Data Cleaning and Machine Learning: A Systematic Literature Review", arXiv 2310.01765, 3 October 2023: <a href="https://arxiv.org/abs/2310.01765" target="_blank" rel="noopener">arxiv.org</a></li><li>CIO, "When is data too clean to be useful for enterprise AI?", 27 November 2024: <a href="https://www.cio.com/article/3611247/when-is-data-too-clean-to-be-useful-for-enterprise-ai.html" target="_blank" rel="noopener">cio.com</a></li></ol>
   </div>
 
   <p class="art-about">Quarri is an AI-native data platform for the timber supply chain. It connects buying, production, sales and inventory for forest management, sawmill, wood products and pulp, paper and packaging operators.</p>
@@ -337,8 +340,8 @@
 <section class="on-dark cta cta-forest" style="background-image:url('../images/opt/pexels-nc-farm-bureau-mark-12278574.webp')">
   <div class="container">
     <h2 class="display reveal">See it on <span class="coral">your own data.</span></h2>
-    <p class="lead reveal d1">Live in two weeks, on the systems you already run.</p>
-    <div class="hero-cta reveal d2"><a href="../book-a-demo.html" class="btn btn-primary">Request a demo <span class="arw">&rarr;</span></a></div>
+    <p class="lead reveal d1">Quarri live on your ERP within 30 days.</p>
+    <div class="hero-cta reveal d2"><a href="../book-a-demo.html" class="btn btn-primary">Book a call <span class="arw">&rarr;</span></a></div>
   </div>
 </section>
 
@@ -352,9 +355,10 @@
       <div>
         <h4>Platform</h4>
         <ul>
-          <li><a href="../index.html#platform">Modules</a></li>
+          <li><a href="../platform.html">Quarri Platform</a></li>
           <li><a href="../how-it-works.html">How We Work</a></li>
           <li><a href="../security.html">Security</a></li>
+          <li><a href="../pricing.html">Pricing</a></li>
         </ul>
       </div>
       <div>
@@ -363,17 +367,24 @@
           <li><a href="../forest-management.html">Forest Management</a></li>
           <li><a href="../sawmills.html">Sawmills</a></li>
           <li><a href="../wood-products.html">Wood Products</a></li>
+          <li><a href="../pulp-paper-packaging.html">Pulp, Paper &amp; Packaging</a></li>
+          <li><a href="../finance-and-strategy-teams.html">Finance &amp; Strategy</a></li>
+          <li><a href="../operations-teams.html">Operations</a></li>
         </ul>
       </div>
       <div>
         <h4>Company</h4>
         <ul>
           <li><a href="../about.html">About</a></li>
+          <li><a href="../case-studies.html">Case studies</a></li>
           <li><a href="../insights.html">Insights</a></li>
-          <li><a href="../pricing.html">Pricing</a></li>
           <li><a href="../faq.html">FAQ</a></li>
-          <li><a href="../book-a-demo.html">Request a demo</a></li>
-          <li><a href="https://app.quarri.ai/signup">Start free</a></li>
+          <li><a href="../support.html">Support</a></li>
+          <li><a href="../book-a-demo.html">Book a call</a></li>
+          <li><a href="https://app.quarri.ai/signup">Try Quarri free</a></li>
+          <li><a href="../privacy.html">Privacy</a></li>
+          <li><a href="../terms.html">Terms</a></li>
+          <li><a href="../free-tier-terms.html">Free tier terms</a></li>
           <li><a href="https://www.linkedin.com/company/quarri" rel="me noopener" target="_blank">LinkedIn</a></li>
         </ul>
       </div>
@@ -396,7 +407,7 @@
   } else { els.forEach(function(e){e.classList.add('in')}); }
 })();
 </script>
-<script src="../assets/consent.js?v=153" defer></script>
-<script src="../assets/blueprint.js?v=153" defer></script>
+<script src="../assets/consent.js?v=245" defer></script>
+<script src="../assets/blueprint.js?v=245" defer></script>
 </body>
 </html>

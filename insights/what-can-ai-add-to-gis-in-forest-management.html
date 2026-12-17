@@ -35,8 +35,9 @@
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap"></noscript>
-<link rel="stylesheet" href="../styles.css?v=153">
-<link rel="stylesheet" href="../components.css?v=153">
+<link rel="stylesheet" href="../styles.css?v=245">
+<link rel="stylesheet" href="../components.css?v=245">
+<meta name="quarri-modified" content="2026-12-17">
 <meta name="quarri-corpus" content="article">
 <meta name="quarri-section" content="Maps and GIS">
 <meta name="quarri-section-url" content="https://quarri.ai/insights/maps-and-gis.html">
@@ -46,6 +47,7 @@
 <meta name="quarri-hero" content="https://quarri.ai/images/opt/mixed-forest-aerial-winter.webp">
 <meta name="quarri-hero-alt" content="Aerial view of mixed conifer and bare broadleaf forest in winter">
 <link rel="preload" as="image" href="../images/opt/mixed-forest-aerial-winter.webp" fetchpriority="high">
+<script src="../assets/slide.js?v=245"></script>
 
 <script type="application/ld+json" id="quarri-schema">
 {
@@ -155,7 +157,8 @@
       "breadcrumb": {
         "@id": "https://quarri.ai/insights/what-can-ai-add-to-gis-in-forest-management.html#breadcrumb"
       },
-      "datePublished": "2026-09-28"
+      "datePublished": "2026-09-28",
+      "dateModified": "2026-12-17"
     },
     {
       "@type": "Person",
@@ -211,8 +214,8 @@
       <div class="nav-group">
         <a href="../how-it-works.html" tabindex="0" data-t="open" onclick="if(innerWidth<=1080){event.preventDefault();this.parentNode.classList.toggle(this.dataset.t)}">How it works</a>
         <div class="nav-pop">
-          <a class="np-ic" href="../index.html#platform"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
-          <a class="np-ic" href="../how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">A layer, not a migration</span></a>
+          <a class="np-ic" href="../platform.html"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
+          <a class="np-ic" href="../how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">From first connection to training</span></a>
         </div>
       </div>
       <div class="nav-group">
@@ -239,15 +242,15 @@
         </div>
       </div>
       <a href="../about.html">About</a>
-      <a href="https://app.quarri.ai/signup" class="nav-login">Sign in</a>
-      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Start free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="../book-a-demo.html">Request a demo <span class="arw" aria-hidden="true">&rarr;</span></a></span>
+      <a href="https://app.quarri.ai/login" class="nav-login">Sign in</a>
+      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Try Quarri free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="../book-a-demo.html">Book a call <span class="arw" aria-hidden="true">&rarr;</span></a></span>
     </nav>
   </div>
 </header>
 
 <div role="img" aria-label="Aerial view of mixed conifer and bare broadleaf forest in winter" class="art-hero" style="background-image:url('../images/opt/mixed-forest-aerial-winter.webp')">
   <div class="in">
-    <span class="meta">Maps and GIS &middot; 28 Sep 2026</span>
+    <span class="meta">Maps and GIS &middot; 28 Sep 2026 &middot; Updated Dec 2026</span>
     <h1>What can AI add to GIS in forest management?</h1>
     <p class="byline">Theo Leslie &middot; 4 min read</p>
   </div>
@@ -257,8 +260,8 @@
   <a class="art-back" href="maps-and-gis.html">&larr; Maps and GIS</a>
 
   <p class="standfirst">The biggest thing AI adds to a forestry GIS is new layers: canopy height, tree crowns, species, disturbance and volume, estimated from satellite, aerial and LiDAR data at a scale no field crew could measure. A smaller addition is help running analyses, where AI agents turn questions into GIS steps. Each new layer comes with an error, and that error decides what it can be used for. A layer good enough to show where to send a crew may not be good enough to value a sale.</p>
-  <h2>What the usual answer says</h2>
-  <p>The descriptions that rank for this question list AI capabilities for GIS: automated mapping, species classification, change detection, predictive analytics and plain-language queries. All of them exist. None comes with a measure of how accurate the result is, which is the first thing a forest manager needs to know before using it.</p>
+  <h2>The AI features usually listed for GIS</h2>
+  <p>Most descriptions list AI capabilities for GIS: automated mapping, species classification, change detection, predictive analytics and plain-language queries. All of them exist. None comes with a measure of how accurate the result is, which is the first thing a forest manager needs to know before using it.</p>
   <figure class="art-fig">
   <svg viewBox="0 0 720 440" role="img" aria-label="AI-derived forest layers with their published error, and the error each decision can tolerate, from targeting field work to valuing a sale">
     <defs><marker id="ah-037" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#888888"/></marker><marker id="ahc-037" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#da7756"/></marker></defs>
@@ -309,13 +312,13 @@
   <p>Volume is harder to predict than height. FLORA, <a href="https://arxiv.org/abs/2606.32023" target="_blank" rel="noopener">a June 2026 preprint</a> by Emilie Vautier and colleagues, predicted forest attributes directly from airborne LiDAR on 32,052 inventory plots. It "achieves an rRMSE of about 12.3% (R2 = 0.88) for dominant height and 39% (R2 = 0.74) for total volume". In our reading, the further an attribute is from what the sensor measures, the larger the error tends to be.</p>
   <h2>Matching the layer to the decision</h2>
   <p>For each AI-derived layer, record its published or tested error beside it in the GIS: the metric, the value and what it was tested against. Then list the decisions it might feed, and ask for each whether an error of that size would change the decision.</p>
-  <p>Targeting field work can live with large errors, planning with moderate ones, and valuing a sale with small ones only. The same canopy height layer can be right for the first and wrong for the third.</p>
+  <p>You can accept large errors when targeting field work and moderate ones when planning, but only small ones when valuing a sale. The same canopy height layer can be right for the first and wrong for the third.</p>
   <p>Layers also age. A canopy map built from imagery of a given year describes that year, and harvesting, storms and growth change the forest after it. Record the date of the imagery with the error, and treat an older layer's error as larger than the figure published for it. In our view, a layer updated each year can be worth more than a sharper one that is never refreshed.</p>
   <h2>Test it on your own plots</h2>
   <p>Published errors were measured where each model was trained. Applied to another forest, the error is unknown until it is measured, so a published figure beside a layer can give false comfort. Local calibration changes the picture. A <a href="https://doi.org/10.3390/f16050784" target="_blank" rel="noopener">2025 study in Forests</a> by Sparks and colleagues, read from its abstract, trained LiDAR models on local plots and checked stand volumes against logs "scaled at the processing mill". The LiDAR estimates came within −8 to 6% of scaled volume, similar to the field cruise at −16 to 6%. Before any AI layer feeds more than targeting, test it against your own plots or scale records.</p>
   <h2>Help with analysis</h2>
-  <p>The second addition, AI agents that run GIS analyses from plain-language requests, is earlier, and title 34 sets out how often they get the answer exactly right. Quarri's own work on map questions is in design, not delivered, and this piece describes the field.</p>
-  <h2>When it doesn't apply</h2>
+  <p>The second addition, AI agents that run GIS analyses from plain-language requests, is at an earlier stage, and our article on <a href="what-is-agentic-gis.html">agentic GIS</a> sets out how often they get the answer exactly right. Quarri's own work on map questions is in design, not delivered, and this piece describes the field.</p>
+  <h2>GIS work that needs little accuracy</h2>
   <p>Layers used only to decide where to look, such as a first pass for storm damage, need little accuracy, because the field visit does the measuring. And some GIS work, such as boundary maintenance and legal mapping, is not helped by AI estimates at all.</p>
   <p><a href="../forest-management.html">Quarri for forest management</a> is built around how a forest operation runs, from the cruise to the settled account.</p>
 
@@ -345,8 +348,8 @@
 <section class="on-dark cta cta-forest" style="background-image:url('../images/opt/pexels-nc-farm-bureau-mark-12278574.webp')">
   <div class="container">
     <h2 class="display reveal">See it on <span class="coral">your own data.</span></h2>
-    <p class="lead reveal d1">Live in two weeks, on the systems you already run.</p>
-    <div class="hero-cta reveal d2"><a href="../book-a-demo.html" class="btn btn-primary">Request a demo <span class="arw">&rarr;</span></a></div>
+    <p class="lead reveal d1">Quarri live on your ERP within 30 days.</p>
+    <div class="hero-cta reveal d2"><a href="../book-a-demo.html" class="btn btn-primary">Book a call <span class="arw">&rarr;</span></a></div>
   </div>
 </section>
 
@@ -360,9 +363,10 @@
       <div>
         <h4>Platform</h4>
         <ul>
-          <li><a href="../index.html#platform">Modules</a></li>
+          <li><a href="../platform.html">Quarri Platform</a></li>
           <li><a href="../how-it-works.html">How We Work</a></li>
           <li><a href="../security.html">Security</a></li>
+          <li><a href="../pricing.html">Pricing</a></li>
         </ul>
       </div>
       <div>
@@ -371,17 +375,24 @@
           <li><a href="../forest-management.html">Forest Management</a></li>
           <li><a href="../sawmills.html">Sawmills</a></li>
           <li><a href="../wood-products.html">Wood Products</a></li>
+          <li><a href="../pulp-paper-packaging.html">Pulp, Paper &amp; Packaging</a></li>
+          <li><a href="../finance-and-strategy-teams.html">Finance &amp; Strategy</a></li>
+          <li><a href="../operations-teams.html">Operations</a></li>
         </ul>
       </div>
       <div>
         <h4>Company</h4>
         <ul>
           <li><a href="../about.html">About</a></li>
+          <li><a href="../case-studies.html">Case studies</a></li>
           <li><a href="../insights.html">Insights</a></li>
-          <li><a href="../pricing.html">Pricing</a></li>
           <li><a href="../faq.html">FAQ</a></li>
-          <li><a href="../book-a-demo.html">Request a demo</a></li>
-          <li><a href="https://app.quarri.ai/signup">Start free</a></li>
+          <li><a href="../support.html">Support</a></li>
+          <li><a href="../book-a-demo.html">Book a call</a></li>
+          <li><a href="https://app.quarri.ai/signup">Try Quarri free</a></li>
+          <li><a href="../privacy.html">Privacy</a></li>
+          <li><a href="../terms.html">Terms</a></li>
+          <li><a href="../free-tier-terms.html">Free tier terms</a></li>
           <li><a href="https://www.linkedin.com/company/quarri" rel="me noopener" target="_blank">LinkedIn</a></li>
         </ul>
       </div>
@@ -404,7 +415,7 @@
   } else { els.forEach(function(e){e.classList.add('in')}); }
 })();
 </script>
-<script src="../assets/consent.js?v=153" defer></script>
-<script src="../assets/blueprint.js?v=153" defer></script>
+<script src="../assets/consent.js?v=245" defer></script>
+<script src="../assets/blueprint.js?v=245" defer></script>
 </body>
 </html>

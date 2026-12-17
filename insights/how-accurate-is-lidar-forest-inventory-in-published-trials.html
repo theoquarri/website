@@ -35,8 +35,9 @@
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap"></noscript>
-<link rel="stylesheet" href="../styles.css?v=153">
-<link rel="stylesheet" href="../components.css?v=153">
+<link rel="stylesheet" href="../styles.css?v=245">
+<link rel="stylesheet" href="../components.css?v=245">
+<meta name="quarri-modified" content="2026-12-17">
 <meta name="quarri-corpus" content="article">
 <meta name="quarri-section" content="Research through a data lens">
 <meta name="quarri-section-url" content="https://quarri.ai/insights/research-through-a-data-lens.html">
@@ -46,6 +47,7 @@
 <meta name="quarri-hero" content="https://quarri.ai/images/opt/log-decks-treeline.webp">
 <meta name="quarri-hero-alt" content="Log decks in a mill yard against a green treeline">
 <link rel="preload" as="image" href="../images/opt/log-decks-treeline.webp" fetchpriority="high">
+<script src="../assets/slide.js?v=245"></script>
 
 <script type="application/ld+json" id="quarri-schema">
 {
@@ -155,7 +157,8 @@
       "breadcrumb": {
         "@id": "https://quarri.ai/insights/how-accurate-is-lidar-forest-inventory-in-published-trials.html#breadcrumb"
       },
-      "datePublished": "2026-09-28"
+      "datePublished": "2026-09-28",
+      "dateModified": "2026-12-17"
     },
     {
       "@type": "Person",
@@ -211,8 +214,8 @@
       <div class="nav-group">
         <a href="../how-it-works.html" tabindex="0" data-t="open" onclick="if(innerWidth<=1080){event.preventDefault();this.parentNode.classList.toggle(this.dataset.t)}">How it works</a>
         <div class="nav-pop">
-          <a class="np-ic" href="../index.html#platform"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
-          <a class="np-ic" href="../how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">A layer, not a migration</span></a>
+          <a class="np-ic" href="../platform.html"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
+          <a class="np-ic" href="../how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">From first connection to training</span></a>
         </div>
       </div>
       <div class="nav-group">
@@ -239,15 +242,15 @@
         </div>
       </div>
       <a href="../about.html">About</a>
-      <a href="https://app.quarri.ai/signup" class="nav-login">Sign in</a>
-      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Start free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="../book-a-demo.html">Request a demo <span class="arw" aria-hidden="true">&rarr;</span></a></span>
+      <a href="https://app.quarri.ai/login" class="nav-login">Sign in</a>
+      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Try Quarri free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="../book-a-demo.html">Book a call <span class="arw" aria-hidden="true">&rarr;</span></a></span>
     </nav>
   </div>
 </header>
 
 <div role="img" aria-label="Log decks in a mill yard against a green treeline" class="art-hero" style="background-image:url('../images/opt/log-decks-treeline.webp')">
   <div class="in">
-    <span class="meta">Research through a data lens &middot; 28 Sep 2026</span>
+    <span class="meta">Research through a data lens &middot; 28 Sep 2026 &middot; Updated Dec 2026</span>
     <h1>How accurate is LiDAR forest inventory in published trials?</h1>
     <p class="byline">Theo Leslie &middot; 4 min read</p>
   </div>
@@ -257,8 +260,8 @@
   <a class="art-back" href="research-through-a-data-lens.html">&larr; Research through a data lens</a>
 
   <p class="standfirst">At the stand level, about as accurate as a field cruise, when both are checked against what was actually harvested. A 2025 trial in a mixed conifer forest checked a cruise and airborne laser scanning inventories against logs scaled at the mill. The laser methods produced "stand-level volume estimates with similar errors". They ranged from minus 8 to 6%, against minus 16 to 6% for the cruise. Below the stand, accuracy falls away. The same group found laser methods missing trees in a single stand, and a 2023 validation found volume by diameter class often wrong by more than 100%.</p>
-  <h2>What the usual answer says</h2>
-  <p>The usual answer quotes LiDAR accuracy as agreement with field measurements of height, diameter and volume, often within 5 to 15% for stand volume. Those comparisons are real. They leave out two things: which level of question the figure answers, and how accurate the field reference was.</p>
+  <h2>Accuracy quoted for stand volume</h2>
+  <p>Most sources quote LiDAR accuracy as agreement with field measurements of height, diameter and volume, often within 5 to 15% for stand volume. They leave out which level of question the figure answers, and how accurate the field reference was.</p>
   <figure class="art-fig">
   <svg viewBox="0 0 720 380" role="img" aria-label="Published LiDAR error by level of question: stand volume close to a cruise against mill scale, tree-level laser volume 71% to 99% of scaled volume, diameter-class volume often above 100% RMSE, with field plots themselves at 5% to 16% error">
     <g font-family="Archivo, sans-serif">
@@ -305,15 +308,15 @@
   <p>The same authors, in a 2024 <a href="https://doi.org/10.1093/forsci/fxae015" target="_blank" rel="noopener">Forest Science</a> study, went further in a single 1.1 ha stand. They measured felled trees directly and followed the logs to the mill. Laser heights had lower error and bias than field heights. But the laser methods "underdetected trees". They accounted for 78% to 91% of the merchantable volume in the field reference, and 71% to 99% of "the merchantable volume scaled at the mill". So at tree level, laser inventory missed as much as 29% of what was scaled. The authors add that the study illustrates "challenges of using mill-scaled volume estimates as validation data". We read this one as an abstract too.</p>
   <h2>Volume by diameter class</h2>
   <p>Strunk and McGaughey, in a <a href="https://www.fs.usda.gov/pnw/pubs/journals/pnw_2023_strunk001.pdf" target="_blank" rel="noopener">2023 stand validation</a> of an area-based model for a managed pine forest, found that "Stand-level results were consistently better than pixel-level results", by 10 to over 200 percentage points. Totals held up. Product detail did not. Volume predictions for specific diameter classes "often fared poorly", with errors above 100% RMSE, "especially for larger (less common) diameter trees". The authors note that in practice diameter data are rarely used one narrow class at a time, and speculated that wider classes might be acceptable.</p>
-  <h2>How good is the reference?</h2>
+  <h2>How accurate field measurements are</h2>
   <p>Most accuracy figures, in our reading of the literature, compare laser estimates with field plots. Those plots have errors of their own. Noordermeer, Gobakken and colleagues, in <a href="https://www.silvafennica.fi/article/25003" target="_blank" rel="noopener">Silva Fennica</a> (June 2025), used 12,420 plots of 250 square metres from a national inventory and 45 local management inventories. They varied how sample trees were chosen and how plot values were calculated, for timber volume, Lorey's mean height and dominant height. Root mean square errors "ranged from 5% to 16% relative to the mean observed values, across the factors studied". The best accuracy came from choosing sample trees in proportion to basal area and keeping their measured heights. Plot data are, in the study's words, "an essential reference for calibrating predictive models", so plot error feeds into the laser model as well as into judging it.</p>
-  <h2>Reading it through a data lens</h2>
+  <h2>Testing LiDAR against your own scale tickets</h2>
   <p>An accuracy figure means little without its reference and its level. <em>Within 8% of mill scale for a stand</em> and <em>within 8% of field plots for a pixel</em> are different claims. Neither says anything about volume in the 40 cm class. The fairest reference an operation holds is its own harvest record, where scale tickets can be tied to a stand and a load. The 2025 trial was possible because harvest data had been "tracked by load and location". An operation that keeps that link can run the same test on any inventory it buys.</p>
-  <h2>When it doesn't apply</h2>
+  <h2>Where a mill-scale test isn't possible</h2>
   <p>Where harvest volumes can't be tied to stands, the mill-scale test isn't available, and field plots remain the practical reference. In our judgement, scaled volume measures merchantable removals, not standing volume, since breakage and cull left in the woods never reach the mill. And trials in one forest type don't settle accuracy for others.</p>
   <p><a href="../forest-management.html">Quarri for forest management</a> is built around how a forest operation runs, from the cruise to the settled account.</p>
 
-  <aside class="art-related"><h2>Related reading</h2><ul><li><a href="../insights/why-is-public-forestry-data-so-hard-to-use.html">Why is public forestry data so hard to use?</a></li><li><a href="../insights/what-does-the-research-say-about-decision-support-in-forest-planning.html">What does the research say about decision support in forest planning?</a></li><li><a href="../insights/can-harvester-data-predict-productivity-what-the-studies-found.html">Can harvester data predict productivity? What the studies found</a></li></ul></aside>
+  <aside class="art-related"><h2>Related reading</h2><ul><li><a href="../insights/what-can-ai-do-with-lidar-data-in-forestry.html">What can AI do with LiDAR data in forestry?</a></li><li><a href="../insights/why-is-public-forestry-data-so-hard-to-use.html">Why is public forestry data so hard to use?</a></li><li><a href="../insights/what-does-the-research-say-about-decision-support-in-forest-planning.html">What does the research say about decision support in forest planning?</a></li><li><a href="../insights/can-harvester-data-predict-productivity-what-the-studies-found.html">Can harvester data predict productivity? What the studies found</a></li></ul></aside>
 
   <div class="art-sources">
     <h2>Sources</h2>
@@ -339,8 +342,8 @@
 <section class="on-dark cta cta-forest" style="background-image:url('../images/opt/pexels-nc-farm-bureau-mark-12278574.webp')">
   <div class="container">
     <h2 class="display reveal">See it on <span class="coral">your own data.</span></h2>
-    <p class="lead reveal d1">Live in two weeks, on the systems you already run.</p>
-    <div class="hero-cta reveal d2"><a href="../book-a-demo.html" class="btn btn-primary">Request a demo <span class="arw">&rarr;</span></a></div>
+    <p class="lead reveal d1">Quarri live on your ERP within 30 days.</p>
+    <div class="hero-cta reveal d2"><a href="../book-a-demo.html" class="btn btn-primary">Book a call <span class="arw">&rarr;</span></a></div>
   </div>
 </section>
 
@@ -354,9 +357,10 @@
       <div>
         <h4>Platform</h4>
         <ul>
-          <li><a href="../index.html#platform">Modules</a></li>
+          <li><a href="../platform.html">Quarri Platform</a></li>
           <li><a href="../how-it-works.html">How We Work</a></li>
           <li><a href="../security.html">Security</a></li>
+          <li><a href="../pricing.html">Pricing</a></li>
         </ul>
       </div>
       <div>
@@ -365,17 +369,24 @@
           <li><a href="../forest-management.html">Forest Management</a></li>
           <li><a href="../sawmills.html">Sawmills</a></li>
           <li><a href="../wood-products.html">Wood Products</a></li>
+          <li><a href="../pulp-paper-packaging.html">Pulp, Paper &amp; Packaging</a></li>
+          <li><a href="../finance-and-strategy-teams.html">Finance &amp; Strategy</a></li>
+          <li><a href="../operations-teams.html">Operations</a></li>
         </ul>
       </div>
       <div>
         <h4>Company</h4>
         <ul>
           <li><a href="../about.html">About</a></li>
+          <li><a href="../case-studies.html">Case studies</a></li>
           <li><a href="../insights.html">Insights</a></li>
-          <li><a href="../pricing.html">Pricing</a></li>
           <li><a href="../faq.html">FAQ</a></li>
-          <li><a href="../book-a-demo.html">Request a demo</a></li>
-          <li><a href="https://app.quarri.ai/signup">Start free</a></li>
+          <li><a href="../support.html">Support</a></li>
+          <li><a href="../book-a-demo.html">Book a call</a></li>
+          <li><a href="https://app.quarri.ai/signup">Try Quarri free</a></li>
+          <li><a href="../privacy.html">Privacy</a></li>
+          <li><a href="../terms.html">Terms</a></li>
+          <li><a href="../free-tier-terms.html">Free tier terms</a></li>
           <li><a href="https://www.linkedin.com/company/quarri" rel="me noopener" target="_blank">LinkedIn</a></li>
         </ul>
       </div>
@@ -398,7 +409,7 @@
   } else { els.forEach(function(e){e.classList.add('in')}); }
 })();
 </script>
-<script src="../assets/consent.js?v=153" defer></script>
-<script src="../assets/blueprint.js?v=153" defer></script>
+<script src="../assets/consent.js?v=245" defer></script>
+<script src="../assets/blueprint.js?v=245" defer></script>
 </body>
 </html>

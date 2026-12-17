@@ -35,8 +35,9 @@
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap"></noscript>
-<link rel="stylesheet" href="../styles.css?v=153">
-<link rel="stylesheet" href="../components.css?v=153">
+<link rel="stylesheet" href="../styles.css?v=245">
+<link rel="stylesheet" href="../components.css?v=245">
+<meta name="quarri-modified" content="2026-12-17">
 <meta name="quarri-corpus" content="article">
 <meta name="quarri-section" content="AI and data by vertical and segment">
 <meta name="quarri-section-url" content="https://quarri.ai/insights/ai-and-data-by-vertical-and-segment.html">
@@ -46,6 +47,7 @@
 <meta name="quarri-hero" content="https://quarri.ai/images/opt/lumber-drying-shed.webp">
 <meta name="quarri-hero-alt" content="Stickered lumber packs under an open drying shed">
 <link rel="preload" as="image" href="../images/opt/lumber-drying-shed.webp" fetchpriority="high">
+<script src="../assets/slide.js?v=245"></script>
 
 <script type="application/ld+json" id="quarri-schema">
 {
@@ -155,7 +157,8 @@
       "breadcrumb": {
         "@id": "https://quarri.ai/insights/can-ai-schedule-a-sawmill-against-open-orders.html#breadcrumb"
       },
-      "datePublished": "2026-09-28"
+      "datePublished": "2026-09-28",
+      "dateModified": "2026-12-17"
     },
     {
       "@type": "Person",
@@ -211,8 +214,8 @@
       <div class="nav-group">
         <a href="../how-it-works.html" tabindex="0" data-t="open" onclick="if(innerWidth<=1080){event.preventDefault();this.parentNode.classList.toggle(this.dataset.t)}">How it works</a>
         <div class="nav-pop">
-          <a class="np-ic" href="../index.html#platform"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
-          <a class="np-ic" href="../how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">A layer, not a migration</span></a>
+          <a class="np-ic" href="../platform.html"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
+          <a class="np-ic" href="../how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">From first connection to training</span></a>
         </div>
       </div>
       <div class="nav-group">
@@ -239,15 +242,15 @@
         </div>
       </div>
       <a href="../about.html">About</a>
-      <a href="https://app.quarri.ai/signup" class="nav-login">Sign in</a>
-      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Start free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="../book-a-demo.html">Request a demo <span class="arw" aria-hidden="true">&rarr;</span></a></span>
+      <a href="https://app.quarri.ai/login" class="nav-login">Sign in</a>
+      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Try Quarri free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="../book-a-demo.html">Book a call <span class="arw" aria-hidden="true">&rarr;</span></a></span>
     </nav>
   </div>
 </header>
 
 <div role="img" aria-label="Stickered lumber packs under an open drying shed" class="art-hero" style="background-image:url('../images/opt/lumber-drying-shed.webp')">
   <div class="in">
-    <span class="meta">AI and data by vertical and segment &middot; 28 Sep 2026</span>
+    <span class="meta">AI and data by vertical and segment &middot; 28 Sep 2026 &middot; Updated Dec 2026</span>
     <h1>Can AI schedule a sawmill against open orders?</h1>
     <p class="byline">Theo Leslie &middot; 4 min read</p>
   </div>
@@ -257,8 +260,8 @@
   <a class="art-back" href="ai-and-data-by-vertical-and-segment.html">&larr; AI and data by vertical and segment</a>
 
   <p class="standfirst">Yes, but the bar is higher than it sounds, because the simple rule many mills already use does well. In a 2024 study, sequencing whole orders by earliest due date left 0.5% of orders late, while a textbook optimisation model that planned by product total left 17% late. So the question for an AI scheduler is what it adds beyond the due-date rule. The study doesn't test that. Our answer is re-planning when logs, machines or orders change, handling uncertain yields, and reading orders that arrive as documents.</p>
-  <h2>What the usual answer says</h2>
-  <p>Descriptions of AI scheduling for sawmills say it uses machine learning and optimisation to plan cutting patterns and runs against orders, log supply and capacity, improving on-time delivery and yield. That is the promise. It rarely says what the scheduler is compared with, and the comparison decides whether it is worth having.</p>
+  <h2>What AI scheduling promises</h2>
+  <p>Descriptions of AI scheduling for sawmills say it uses machine learning and optimisation to plan cutting patterns and runs against orders, log supply and capacity, improving on-time delivery and yield. They rarely say what the scheduler is compared with, and the comparison decides whether it is worth having.</p>
   <figure class="art-fig">
   <svg viewBox="0 0 720 222" role="img" aria-label="The same test orders scheduled two ways: a product-by-period optimisation model left 17% of orders late, earliest-due-date sequencing of whole orders left 0.5% late">
     <g font-family="Archivo, sans-serif">
@@ -278,7 +281,7 @@
   <p>Francisco Vergara, Cristian Palma and John Nelson, in a study <a href="https://revistas.ubiobio.cl/index.php/MCT/article/view/6479" target="_blank" rel="noopener">published in April 2024</a>, compared ways of planning the same sawmill orders under the same constraints. One was an optimisation model "where orders were split up into products demand by period". The others sequenced whole orders by simple rules. The costs were similar. The lateness was not: "0,5 % of orders were delayed using PS-E, and 17 % of orders were delayed using PL", where PS-E is sequencing by earliest due date and PL the product-level model.</p>
   <p>They also note how mills schedule in practice: "in most cases static heuristics, such as earliest due date (E), longest processing time (L), and shortest processing time (S), are used because of their simplicity". For a mill cutting to order at 300,000 cubic metres a year, they estimate that adopting the order-based approach, under a conservative backlog cost, would cut backlogged orders by 51,000 cubic metres a year, compared with product-level planning.</p>
   <p>A related 2024 study by Palma and colleagues, <a href="https://doi.org/10.3390/math12193029" target="_blank" rel="noopener">in Mathematics</a>, which we read as its abstract, found that modelling orders explicitly in a planning model cut costs by about 6%, by allowing early order completion.</p>
-  <p>The lesson from both is to keep orders whole. The due-date rule does that, and so should any scheduler that replaces it.</p>
+  <p>Both results suggest keeping orders whole. The due-date rule does that, and so should any scheduler that replaces it.</p>
   <h2>What the study can't show</h2>
   <p>The test orders were fixed and the logs known. In a running mill, logs arrive with a different size mix than planned, machines go down, and customers add orders or move dates. If rebuilding a schedule takes a day, the mill follows the old one after it has stopped being right, or falls back to the due-date rule without knowing what that costs. The study doesn't measure any of that.</p>
   <p>That is where solving speed matters. From Quarri's own work with a sawmill: a production scheduler re-solves an order book in about a second, and lands within 1 to 1.6% of the best possible schedule found by exhaustive search. That is our own evidence, and it shows speed and closeness to the best schedule, not fewer late orders than the due-date rule. That comparison is the one to ask any vendor for.</p>
@@ -288,15 +291,15 @@
   <p>It needs open orders with products, quantities and dates; the log inventory by class; what each class yields in each product under each cutting pattern; and machine capacities and planned downtime. Check where the yield table came from and when. If it predates the current scanner and tally data, the mill's own data can supply a current one.</p>
   <h2>How to judge a scheduler</h2>
   <p>Measure it on late orders against the due-date rule, not on product totals. Take a past month's orders, logs and downtime, run both as if live, and count late orders for each. Then change something mid-month, such as a breakdown or a rush order, and compare again. If the scheduler doesn't beat the rule after disruptions, the rule is the better buy.</p>
-  <h2>When it doesn't apply</h2>
+  <h2>Mills that produce to stock</h2>
   <p>Mills producing only to stock, for sale on the open market, have no order due dates to protect, and product-level planning suits them. Very small mills with a few orders a week can sequence them by hand. And the 2024 figures come from one set of test orders, so they show the size of the gap, not what any given mill will see.</p>
-  <p><a href="../sawmills.html">Quarri for sawmills</a> is built around how a sawmill runs, from log intake to shipped order.</p>
+  <p><a href="../sawmills.html">Quarri for sawmills</a> is built around how a sawmill runs, from log intake to shipped order. You can also see our <a href="../deployment-smart-scheduling.html">scheduling application</a>.</p>
 
   <aside class="art-related"><h2>Related reading</h2><ul><li><a href="../insights/what-can-sawmill-optimisation-software-do-and-what-cant-it.html">What can sawmill optimisation software do, and what can&#x27;t it?</a></li><li><a href="../insights/can-you-find-a-mills-bottleneck-from-the-data-alone.html">Can you find a mill&#x27;s bottleneck from the data alone?</a></li><li><a href="../insights/can-ai-plan-remanufacturing-runs-to-cut-changeovers.html">Can AI plan remanufacturing runs to cut changeovers?</a></li></ul></aside>
 
   <div class="art-sources">
     <h2>Sources</h2>
-    <ol><li>Vergara, Palma and Nelson, "Assessing the effectiveness of static heuristics for scheduling lumber orders in the sawmilling production process", Maderas. Ciencia y Tecnología, published 23 April 2024: <a href="https://revistas.ubiobio.cl/index.php/MCT/article/view/6479" target="_blank" rel="noopener">revistas.ubiobio.cl</a></li><li>Palma, Vergara and Muñoz-Herrera, "Explicit Modeling of Multi-Product Customer Orders in a Multi-Period Production Planning Model", Mathematics 12(19), 3029, 27 September 2024: <a href="https://doi.org/10.3390/math12193029" target="_blank" rel="noopener">doi.org</a></li><li>Quarri evidence ledger, E21 (proven)</li></ol>
+    <ol><li>Vergara, Palma and Nelson, "Assessing the effectiveness of static heuristics for scheduling lumber orders in the sawmilling production process", Maderas. Ciencia y Tecnología, published 23 April 2024: <a href="https://revistas.ubiobio.cl/index.php/MCT/article/view/6479" target="_blank" rel="noopener">revistas.ubiobio.cl</a></li><li>Palma, Vergara and Muñoz-Herrera, "Explicit Modeling of Multi-Product Customer Orders in a Multi-Period Production Planning Model", Mathematics 12(19), 3029, 27 September 2024: <a href="https://doi.org/10.3390/math12193029" target="_blank" rel="noopener">doi.org</a></li></ol>
   </div>
 
   <p class="art-about">Quarri is an AI-native data platform for the timber supply chain. It connects buying, production, sales and inventory for forest management, sawmill, wood products and pulp, paper and packaging operators.</p>
@@ -318,8 +321,8 @@
 <section class="on-dark cta cta-forest" style="background-image:url('../images/opt/pexels-nc-farm-bureau-mark-12278574.webp')">
   <div class="container">
     <h2 class="display reveal">See it on <span class="coral">your own data.</span></h2>
-    <p class="lead reveal d1">Live in two weeks, on the systems you already run.</p>
-    <div class="hero-cta reveal d2"><a href="../book-a-demo.html" class="btn btn-primary">Request a demo <span class="arw">&rarr;</span></a></div>
+    <p class="lead reveal d1">Quarri live on your ERP within 30 days.</p>
+    <div class="hero-cta reveal d2"><a href="../book-a-demo.html" class="btn btn-primary">Book a call <span class="arw">&rarr;</span></a></div>
   </div>
 </section>
 
@@ -333,9 +336,10 @@
       <div>
         <h4>Platform</h4>
         <ul>
-          <li><a href="../index.html#platform">Modules</a></li>
+          <li><a href="../platform.html">Quarri Platform</a></li>
           <li><a href="../how-it-works.html">How We Work</a></li>
           <li><a href="../security.html">Security</a></li>
+          <li><a href="../pricing.html">Pricing</a></li>
         </ul>
       </div>
       <div>
@@ -344,17 +348,24 @@
           <li><a href="../forest-management.html">Forest Management</a></li>
           <li><a href="../sawmills.html">Sawmills</a></li>
           <li><a href="../wood-products.html">Wood Products</a></li>
+          <li><a href="../pulp-paper-packaging.html">Pulp, Paper &amp; Packaging</a></li>
+          <li><a href="../finance-and-strategy-teams.html">Finance &amp; Strategy</a></li>
+          <li><a href="../operations-teams.html">Operations</a></li>
         </ul>
       </div>
       <div>
         <h4>Company</h4>
         <ul>
           <li><a href="../about.html">About</a></li>
+          <li><a href="../case-studies.html">Case studies</a></li>
           <li><a href="../insights.html">Insights</a></li>
-          <li><a href="../pricing.html">Pricing</a></li>
           <li><a href="../faq.html">FAQ</a></li>
-          <li><a href="../book-a-demo.html">Request a demo</a></li>
-          <li><a href="https://app.quarri.ai/signup">Start free</a></li>
+          <li><a href="../support.html">Support</a></li>
+          <li><a href="../book-a-demo.html">Book a call</a></li>
+          <li><a href="https://app.quarri.ai/signup">Try Quarri free</a></li>
+          <li><a href="../privacy.html">Privacy</a></li>
+          <li><a href="../terms.html">Terms</a></li>
+          <li><a href="../free-tier-terms.html">Free tier terms</a></li>
           <li><a href="https://www.linkedin.com/company/quarri" rel="me noopener" target="_blank">LinkedIn</a></li>
         </ul>
       </div>
@@ -377,7 +388,7 @@
   } else { els.forEach(function(e){e.classList.add('in')}); }
 })();
 </script>
-<script src="../assets/consent.js?v=153" defer></script>
-<script src="../assets/blueprint.js?v=153" defer></script>
+<script src="../assets/consent.js?v=245" defer></script>
+<script src="../assets/blueprint.js?v=245" defer></script>
 </body>
 </html>

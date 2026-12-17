@@ -35,8 +35,9 @@
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap"></noscript>
-<link rel="stylesheet" href="../styles.css?v=153">
-<link rel="stylesheet" href="../components.css?v=153">
+<link rel="stylesheet" href="../styles.css?v=245">
+<link rel="stylesheet" href="../components.css?v=245">
+<meta name="quarri-modified" content="2026-12-17">
 <meta name="quarri-corpus" content="article">
 <meta name="quarri-section" content="The case for a timber data platform">
 <meta name="quarri-section-url" content="https://quarri.ai/insights/the-case-for-a-timber-data-platform.html">
@@ -46,6 +47,7 @@
 <meta name="quarri-hero" content="https://quarri.ai/images/opt/bundled-paper-records.webp">
 <meta name="quarri-hero-alt" content="Shelves of old paper records tied into bundles with string">
 <link rel="preload" as="image" href="../images/opt/bundled-paper-records.webp" fetchpriority="high">
+<script src="../assets/slide.js?v=245"></script>
 
 <script type="application/ld+json" id="quarri-schema">
 {
@@ -155,7 +157,8 @@
       "breadcrumb": {
         "@id": "https://quarri.ai/insights/what-does-it-cost-to-leave-forestry-data-on-paper.html#breadcrumb"
       },
-      "datePublished": "2026-09-28"
+      "datePublished": "2026-09-28",
+      "dateModified": "2026-12-17"
     },
     {
       "@type": "Person",
@@ -211,8 +214,8 @@
       <div class="nav-group">
         <a href="../how-it-works.html" tabindex="0" data-t="open" onclick="if(innerWidth<=1080){event.preventDefault();this.parentNode.classList.toggle(this.dataset.t)}">How it works</a>
         <div class="nav-pop">
-          <a class="np-ic" href="../index.html#platform"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
-          <a class="np-ic" href="../how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">A layer, not a migration</span></a>
+          <a class="np-ic" href="../platform.html"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
+          <a class="np-ic" href="../how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">From first connection to training</span></a>
         </div>
       </div>
       <div class="nav-group">
@@ -239,15 +242,15 @@
         </div>
       </div>
       <a href="../about.html">About</a>
-      <a href="https://app.quarri.ai/signup" class="nav-login">Sign in</a>
-      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Start free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="../book-a-demo.html">Request a demo <span class="arw" aria-hidden="true">&rarr;</span></a></span>
+      <a href="https://app.quarri.ai/login" class="nav-login">Sign in</a>
+      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Try Quarri free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="../book-a-demo.html">Book a call <span class="arw" aria-hidden="true">&rarr;</span></a></span>
     </nav>
   </div>
 </header>
 
 <div role="img" aria-label="Shelves of old paper records tied into bundles with string" class="art-hero" style="background-image:url('../images/opt/bundled-paper-records.webp')">
   <div class="in">
-    <span class="meta">The case for a timber data platform &middot; 28 Sep 2026</span>
+    <span class="meta">The case for a timber data platform &middot; 28 Sep 2026 &middot; Updated Dec 2026</span>
     <h1>What does it cost to leave forestry data on paper?</h1>
     <p class="byline">Theo Leslie &middot; 4 min read</p>
   </div>
@@ -257,8 +260,8 @@
   <a class="art-back" href="the-case-for-a-timber-data-platform.html">&larr; The case for a timber data platform</a>
 
   <p class="standfirst">The cost of paper forestry records comes in three layers, and the one usually quoted is the smallest. The first is handling: keying, filing, chasing and approving each document by hand. The second is exceptions: tickets, settlements and invoices that do not match, found weeks later because nobody could compare them sooner. The third is the questions never asked. Records on paper are rarely read together, so the patterns in them stay invisible. In our judgement that third cost is the largest, though no benchmark measures it.</p>
-  <h2>What the usual answer says</h2>
-  <p>The case for digital tickets is usually made on handling time. A <a href="https://www.waldologs.com/post/the-real-implications-of-switching-to-digital-trip-tickets-in-forestry" target="_blank" rel="noopener">forestry ticketing vendor</a> promises to "Reduce admin time by 50%+. Reduce field operations time by ~25%. Eliminate ticket errors." A <a href="https://remsoft.com/blog/forestry-supply-chain-paper-to-proof/" target="_blank" rel="noopener">forest planning software company's blog</a>, the top result for this question, argues that "paper tickets don't just slow things down, they remove your ability to prove what actually happened." The ticketing figures are the vendor's own, and neither page gives a figure a reader could check.</p>
+  <h2>Vendor claims about handling time</h2>
+  <p>The case for digital tickets is usually made on handling time. A <a href="https://www.waldologs.com/post/the-real-implications-of-switching-to-digital-trip-tickets-in-forestry" target="_blank" rel="noopener">forestry ticketing vendor</a> promises to "Reduce admin time by 50%+. Reduce field operations time by ~25%. Eliminate ticket errors." A <a href="https://remsoft.com/blog/forestry-supply-chain-paper-to-proof/" target="_blank" rel="noopener">forest planning software company's blog</a>argues that "paper tickets don't just slow things down, they remove your ability to prove what actually happened." The ticketing figures are the vendor's own, and neither page gives a figure a reader could check.</p>
   <figure class="art-fig">
   <svg viewBox="0 0 720 340" role="img" aria-label="Three stacked layers of the cost of paper records: handling, measurable from benchmarks; exceptions, measurable from records; unasked questions, visible only once records are digitised">
     <defs><marker id="ah-012" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#888888"/></marker><marker id="ac-012" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#da7756"/></marker></defs>
@@ -284,27 +287,27 @@
   </svg>
   <figcaption>The handling cost is the one usually quoted and the easiest to measure. The third layer, the questions nobody asks of records on paper, has no benchmark at all. Diagram: Quarri.</figcaption>
 </figure>
-  <p>Handling time matters, and it is the easiest of the three costs to measure. It is also the easiest to overstate as the whole case.</p>
-  <h2>The measurable layer</h2>
+  <p>Handling time matters, and it is the easiest of the three costs to measure. It is often presented as the only one.</p>
+  <h2>Handling time</h2>
   <p>A usable public benchmark for handling cost comes from accounts payable, which processes the same kind of paper a forestry office handles: invoices, settlements, statements. Ardent Partners' <a href="https://www.datocms-assets.com/80283/1744404602-ardent-partners-ap-metrics-that-matter-in-2025-pagero-final.pdf" target="_blank" rel="noopener">2025 metrics report</a>, sponsored by the e-invoicing company Pagero and based on 212 survey responses, found that "The average AP organization spends $9.40 to process a single invoice," all costs included. The average invoice took 9.2 days to process. The report also gives $2.78 for its best-performing fifth and $12.88 for everyone else. Those figures don't reconcile with the $9.40 average, which is the safer number to use.</p>
   <p>The survey spans more than 24 industries. Its smallest band is companies under $250 million in revenue, 16% of the sample, which is still far larger than most forestry offices, so the per-document costs may not scale down. The best performers are also chosen by cost and speed, not by whether they have left paper. So the gap between the segments is an upper bound on what better processing is worth, not a measure of paper. The method still carries over: document count, times a cost per document, is a first estimate of the handling layer.</p>
-  <h2>The exceptions layer</h2>
+  <h2>The cost of exceptions</h2>
   <p>The same report found that 14% of invoices raised exceptions in 2024, flagged for "coding errors, missing information, approval bottlenecks, lack of purchase order data, etc." On paper, an exception is found only when someone compares two documents. Once both records are data, the comparison can run on every load as it arrives, rather than when someone has time.</p>
   <p>Our reasoning is that the cost of an exception grows with the time it takes to find, because a repeated error is repeated on every record until it is caught. The error itself has nothing to do with paper. The delay before anyone sees it does.</p>
-  <h2>The layer nobody sees</h2>
+  <h2>The cost of analysis never done</h2>
   <p>The third cost is the analysis that never happens. A filing cabinet of contracts, tickets and statements holds the answers to questions about volume, rate and yield, but nobody reads a thousand documents to ask them.</p>
-  <p>From Quarri's own work with a timberland manager: 140+ timber sale documents were read with every scanned page recovered, and the owner's own ledger turned out to be under-counting volume on some properties. No handling benchmark would have priced that.</p>
+  <p>For one timberland manager, Quarri read 140+ timber sale documents, recovered every scanned page, and found that the owner's own ledger under-counted volume on some properties. No handling benchmark would have priced that.</p>
   <h2>How to estimate it for your operation</h2>
-  <p>Start with the documents that carry money: contracts, trip tickets, scale slips, settlements. Estimate the handling cost from their volume and the benchmark. Estimate the exceptions from the corrections booked last year. Then take one set of paper records, a single year of one contract type, and have it read and compared with the ledger. What that comparison finds is the first real measure of the third cost.</p>
-  <h2>When it doesn't apply</h2>
-  <p>Many of the documents that carry money may already be digital, where scale systems store weights and mills settle electronically. There, the cost sits less in paper than in digital records that aren't joined to each other, and the same comparison applies to them. Records that nobody will ever need to query, such as historical correspondence, cost little to leave on paper. A small operation with a handful of contracts a year may find the whole comparison can be done by one careful person. And digitising only to file, as scanned images nobody reads, removes some handling cost and none of the third.</p>
+  <p>Start with the documents that carry money: contracts, trip tickets, scale slips, settlements. Estimate the handling cost from their volume and the benchmark. Estimate the exceptions from the corrections booked last year. Then take one set of paper records, a single year of one contract type, and have it read and compared with the ledger. That comparison gives you a first measure of the third cost.</p>
+  <h2>Documents that can stay on paper</h2>
+  <p>Many of the documents that carry money may already be digital, where scale systems store weights and mills settle electronically. There, the cost sits less in paper than in digital records that aren't joined to each other, and the same comparison applies to them. Records that nobody will ever need to query, such as historical correspondence, cost little to leave on paper. A small operation with a handful of contracts a year may find the whole comparison can be done by one careful person. Digitising only to file, as scanned images nobody reads, removes some handling cost and does nothing for the analysis.</p>
   <p><a href="../forest-management.html">Quarri for forest management</a> is built around how a forest operation runs, from the cruise to the settled account.</p>
 
   <aside class="art-related"><h2>Related reading</h2><ul><li><a href="../insights/can-ai-read-handwritten-trip-tickets-and-scale-slips.html">Can AI read handwritten trip tickets and scale slips?</a></li><li><a href="../insights/how-do-you-digitise-forestry-paperwork.html">How do you digitise forestry paperwork?</a></li><li><a href="../insights/why-isnt-a-scanned-document-the-same-as-having-the-data.html">Why isn&#x27;t a scanned document the same as having the data?</a></li></ul></aside>
 
   <div class="art-sources">
     <h2>Sources</h2>
-    <ol><li>Ardent Partners, "Accounts Payable Metrics That Matter in 2025": <a href="https://www.datocms-assets.com/80283/1744404602-ardent-partners-ap-metrics-that-matter-in-2025-pagero-final.pdf" target="_blank" rel="noopener">datocms-assets.com</a></li><li>Remsoft, "From Paper to Proof: The Hidden Cost in the Forestry Supply Chain", 17 February 2026: <a href="https://remsoft.com/blog/forestry-supply-chain-paper-to-proof/" target="_blank" rel="noopener">remsoft.com</a></li><li>Waldo, "The Real Implications of Switching to Digital Trip Tickets in Forestry", 10 December 2025: <a href="https://www.waldologs.com/post/the-real-implications-of-switching-to-digital-trip-tickets-in-forestry" target="_blank" rel="noopener">waldologs.com</a></li><li>Quarri evidence ledger, E22 (proven)</li></ol>
+    <ol><li>Ardent Partners, "Accounts Payable Metrics That Matter in 2025": <a href="https://www.datocms-assets.com/80283/1744404602-ardent-partners-ap-metrics-that-matter-in-2025-pagero-final.pdf" target="_blank" rel="noopener">datocms-assets.com</a></li><li>Remsoft, "From Paper to Proof: The Hidden Cost in the Forestry Supply Chain", 17 February 2026: <a href="https://remsoft.com/blog/forestry-supply-chain-paper-to-proof/" target="_blank" rel="noopener">remsoft.com</a></li><li>Waldo, "The Real Implications of Switching to Digital Trip Tickets in Forestry", 10 December 2025: <a href="https://www.waldologs.com/post/the-real-implications-of-switching-to-digital-trip-tickets-in-forestry" target="_blank" rel="noopener">waldologs.com</a></li></ol>
   </div>
 
   <p class="art-about">Quarri is an AI-native data platform for the timber supply chain. It connects buying, production, sales and inventory for forest management, sawmill, wood products and pulp, paper and packaging operators.</p>
@@ -326,8 +329,8 @@
 <section class="on-dark cta cta-forest" style="background-image:url('../images/opt/pexels-nc-farm-bureau-mark-12278574.webp')">
   <div class="container">
     <h2 class="display reveal">See it on <span class="coral">your own data.</span></h2>
-    <p class="lead reveal d1">Live in two weeks, on the systems you already run.</p>
-    <div class="hero-cta reveal d2"><a href="../book-a-demo.html" class="btn btn-primary">Request a demo <span class="arw">&rarr;</span></a></div>
+    <p class="lead reveal d1">Quarri live on your ERP within 30 days.</p>
+    <div class="hero-cta reveal d2"><a href="../book-a-demo.html" class="btn btn-primary">Book a call <span class="arw">&rarr;</span></a></div>
   </div>
 </section>
 
@@ -341,9 +344,10 @@
       <div>
         <h4>Platform</h4>
         <ul>
-          <li><a href="../index.html#platform">Modules</a></li>
+          <li><a href="../platform.html">Quarri Platform</a></li>
           <li><a href="../how-it-works.html">How We Work</a></li>
           <li><a href="../security.html">Security</a></li>
+          <li><a href="../pricing.html">Pricing</a></li>
         </ul>
       </div>
       <div>
@@ -352,17 +356,24 @@
           <li><a href="../forest-management.html">Forest Management</a></li>
           <li><a href="../sawmills.html">Sawmills</a></li>
           <li><a href="../wood-products.html">Wood Products</a></li>
+          <li><a href="../pulp-paper-packaging.html">Pulp, Paper &amp; Packaging</a></li>
+          <li><a href="../finance-and-strategy-teams.html">Finance &amp; Strategy</a></li>
+          <li><a href="../operations-teams.html">Operations</a></li>
         </ul>
       </div>
       <div>
         <h4>Company</h4>
         <ul>
           <li><a href="../about.html">About</a></li>
+          <li><a href="../case-studies.html">Case studies</a></li>
           <li><a href="../insights.html">Insights</a></li>
-          <li><a href="../pricing.html">Pricing</a></li>
           <li><a href="../faq.html">FAQ</a></li>
-          <li><a href="../book-a-demo.html">Request a demo</a></li>
-          <li><a href="https://app.quarri.ai/signup">Start free</a></li>
+          <li><a href="../support.html">Support</a></li>
+          <li><a href="../book-a-demo.html">Book a call</a></li>
+          <li><a href="https://app.quarri.ai/signup">Try Quarri free</a></li>
+          <li><a href="../privacy.html">Privacy</a></li>
+          <li><a href="../terms.html">Terms</a></li>
+          <li><a href="../free-tier-terms.html">Free tier terms</a></li>
           <li><a href="https://www.linkedin.com/company/quarri" rel="me noopener" target="_blank">LinkedIn</a></li>
         </ul>
       </div>
@@ -385,7 +396,7 @@
   } else { els.forEach(function(e){e.classList.add('in')}); }
 })();
 </script>
-<script src="../assets/consent.js?v=153" defer></script>
-<script src="../assets/blueprint.js?v=153" defer></script>
+<script src="../assets/consent.js?v=245" defer></script>
+<script src="../assets/blueprint.js?v=245" defer></script>
 </body>
 </html>

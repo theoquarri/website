@@ -35,8 +35,9 @@
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap"></noscript>
-<link rel="stylesheet" href="../styles.css?v=153">
-<link rel="stylesheet" href="../components.css?v=153">
+<link rel="stylesheet" href="../styles.css?v=245">
+<link rel="stylesheet" href="../components.css?v=245">
+<meta name="quarri-modified" content="2026-12-17">
 <meta name="quarri-corpus" content="article">
 <meta name="quarri-section" content="AI in forestry and lumber">
 <meta name="quarri-section-url" content="https://quarri.ai/insights/ai-in-forestry-and-lumber.html">
@@ -46,6 +47,7 @@
 <meta name="quarri-hero" content="https://quarri.ai/images/opt/harvest-site-aerial.webp">
 <meta name="quarri-hero-alt" content="Aerial view of a harvest site with a loaded log trailer and a loader">
 <link rel="preload" as="image" href="../images/opt/harvest-site-aerial.webp" fetchpriority="high">
+<script src="../assets/slide.js?v=245"></script>
 
 <script type="application/ld+json" id="quarri-schema">
 {
@@ -155,7 +157,8 @@
       "breadcrumb": {
         "@id": "https://quarri.ai/insights/does-ai-make-mistakes-with-numbers-and-how-do-you-catch-them.html#breadcrumb"
       },
-      "datePublished": "2026-09-28"
+      "datePublished": "2026-09-28",
+      "dateModified": "2026-12-17"
     },
     {
       "@type": "Person",
@@ -211,8 +214,8 @@
       <div class="nav-group">
         <a href="../how-it-works.html" tabindex="0" data-t="open" onclick="if(innerWidth<=1080){event.preventDefault();this.parentNode.classList.toggle(this.dataset.t)}">How it works</a>
         <div class="nav-pop">
-          <a class="np-ic" href="../index.html#platform"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
-          <a class="np-ic" href="../how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">A layer, not a migration</span></a>
+          <a class="np-ic" href="../platform.html"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
+          <a class="np-ic" href="../how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">From first connection to training</span></a>
         </div>
       </div>
       <div class="nav-group">
@@ -239,15 +242,15 @@
         </div>
       </div>
       <a href="../about.html">About</a>
-      <a href="https://app.quarri.ai/signup" class="nav-login">Sign in</a>
-      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Start free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="../book-a-demo.html">Request a demo <span class="arw" aria-hidden="true">&rarr;</span></a></span>
+      <a href="https://app.quarri.ai/login" class="nav-login">Sign in</a>
+      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Try Quarri free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="../book-a-demo.html">Book a call <span class="arw" aria-hidden="true">&rarr;</span></a></span>
     </nav>
   </div>
 </header>
 
 <div role="img" aria-label="Aerial view of a harvest site with a loaded log trailer and a loader" class="art-hero" style="background-image:url('../images/opt/harvest-site-aerial.webp')">
   <div class="in">
-    <span class="meta">AI in forestry and lumber &middot; 28 Sep 2026</span>
+    <span class="meta">AI in forestry and lumber &middot; 28 Sep 2026 &middot; Updated Dec 2026</span>
     <h1>Does AI make mistakes with numbers, and how do you catch them?</h1>
     <p class="byline">Theo Leslie &middot; 4 min read</p>
   </div>
@@ -256,9 +259,9 @@
 <article class="article">
   <a class="art-back" href="ai-in-forestry-and-lumber.html">&larr; AI in forestry and lumber</a>
 
-  <p class="standfirst">Yes, and some of the costly ones are confident. A July 2026 study of small open models on financial questions found that when a model gave the same answer on all eight separate attempts, that answer was still wrong 15 to 23% of the time. Asking the model again, or asking it to check its own work, does little against an error it makes consistently. For a business using a hosted tool, what catches it are checks outside the model: a control total the figure must agree with, a recalculation done in code or a spreadsheet, and a count of the records the figure was built from.</p>
-  <h2>What the usual answer says</h2>
-  <p>The advice that ranks for this question is to double-check AI output, ask the model to verify its answer, and keep a person in the loop. <a href="https://dojolabs.co/blog/why-does-ai-get-math-wrong/" target="_blank" rel="noopener">One consultancy's guide</a> goes further and says to "Route all arithmetic to a Python function, spreadsheet API, or dedicated math service". That is sound, and it is one of the checks below. Asking the model to verify leans on the model itself, and a person in the loop needs to know what to check.</p>
+  <p class="standfirst">Yes, and it can be confident when it is wrong. A July 2026 study of small open models on financial questions found that when a model gave the same answer on all eight separate attempts, that answer was still wrong 15 to 23% of the time. Asking the model again, or asking it to check its own work, does little against an error it makes consistently. A business using a hosted tool can catch it with checks outside the model: a control total the figure must agree with, a recalculation done in code or a spreadsheet, and a count of the records the figure was built from.</p>
+  <h2>The common advice on checking AI output</h2>
+  <p>The common advice is to double-check AI output, ask the model to verify its answer, and keep a person in the loop. <a href="https://dojolabs.co/blog/why-does-ai-get-math-wrong/" target="_blank" rel="noopener">One consultancy's guide</a> goes further and says to "Route all arithmetic to a Python function, spreadsheet API, or dedicated math service". That is sound, and it is one of the checks below. Asking the model to verify leans on the model itself, and a person in the loop needs to know what to check.</p>
   <figure class="art-fig">
   <svg viewBox="0 0 720 270" role="img" aria-label="Of confident answers, where all eight attempts agreed, 15 to 23% were still wrong; three checks outside the model catch them: a control total, a recalculation and a record count">
     <defs><marker id="ah-032" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#888888"/></marker></defs>
@@ -289,17 +292,17 @@
   <figcaption>Agreement across attempts is not correctness, so asking again does not catch a consistent error. Checks outside the model do. Bar from a July 2026 study of small open models on financial questions. Diagram: Quarri.</figcaption>
 </figure>
   <h2>Why asking again doesn't work</h2>
-  <p>Richard Zhe Wang <a href="https://arxiv.org/abs/2607.11414" target="_blank" rel="noopener">published "Confidently Wrong" in July 2026</a>, testing how well confident errors can be detected in financial question answering. The paper starts from the risk: "Hedged, uncertain answers invite scrutiny, whereas confident errors silently degrade downstream decisions without warning." It measured confidence as agreement across eight resampled answers to the same question. The finding: "among confident answers, those for which all eight resamples agree, 15-23% are wrong on FinQA". The models tested were small open models of eight or nine billion parameters, without tools, and part of that rate may be errors in the benchmark's own answers. No source here measures the same thing for frontier models with code execution. The paper also found that probes reading the model's internal activations detect these errors better than the model's own self-assessment, which it recommends as "a cost-effective triage mechanism". A business using a hosted model can't read its activations, which leaves checks on the output.</p>
+  <p>Richard Zhe Wang <a href="https://arxiv.org/abs/2607.11414" target="_blank" rel="noopener">published "Confidently Wrong" in July 2026</a>, testing how well confident errors can be detected in financial question answering. The paper starts from the risk: "Hedged, uncertain answers invite scrutiny, whereas confident errors silently degrade downstream decisions without warning." It measured confidence as agreement across eight resampled answers to the same question. It found that "among confident answers, those for which all eight resamples agree, 15-23% are wrong on FinQA". The models tested were small open models of eight or nine billion parameters, without tools, and part of that rate may be errors in the benchmark's own answers. No source here measures the same thing for frontier models with code execution. The paper also found that probes reading the model's internal activations detect these errors better than the model's own self-assessment, which it recommends as "a cost-effective triage mechanism". A business using a hosted model can't read its activations, which leaves checks on the output.</p>
   <p>A separate 2026 paper by Hao Chen and colleagues, <a href="https://arxiv.org/html/2605.31064" target="_blank" rel="noopener">on numerical hallucinations in financial question answering</a>, names three problems that retrieval-based systems face: "noise sensitivity, calculation fragility, and an auditability crisis". Its remedy is to have the model write a program that computes the answer, rather than state the answer, so the calculation can be run and checked. That points to the checks a business can apply itself.</p>
-  <h2>Three checks outside the model</h2>
-  <p>The first is a control total. Most timber figures have a total they must agree with. Delivered volume by contract should add up to the scale's total for the period. Margin by customer should add up to the gross margin in the accounts. If the AI's breakdown does not sum to the known total, something is missing or double-counted.</p>
+  <h2>Checks to run outside the model</h2>
+  <p>The first is a control total. Most timber figures have a total they must agree with. Delivered volume by contract should add up to the scale's total for the period. Margin by customer should add up to the gross margin in the accounts. If the AI's breakdown does not add up to the known total, records are missing or double-counted.</p>
   <p>The second is a recalculation. Have the figure computed from the records by a query or a spreadsheet formula, rather than stated by the model in prose. Arithmetic done in code is repeatable and can be inspected, though units and rounding still need checking.</p>
-  <p>The third is a record count. Know how many records a figure should use: loads in the month, invoices for the customer, tags in the yard. Compare it with the number the AI's answer was built from. A correct calculation over an incomplete set of records gives a confident, consistent, wrong answer.</p>
+  <p>The third is a record count. Know how many records a figure should use: loads in the month, invoices for the customer, tags in the yard. Compare it with the number the AI's answer was built from. A correct calculation over an incomplete set of records still gives the wrong answer.</p>
   <h2>Where to put the checks</h2>
   <p>Checks done by hand after the fact get skipped when time is short. For each figure a business relies on, write down once its control total and its expected record count, so the checks can run wherever the figure is produced, and a figure that fails is marked rather than passed on.</p>
   <h2>The checks catch human errors too</h2>
-  <p>These checks were not invented for AI. From Quarri's own work with a sawmill: a join error was hiding about half of finished inventory from reporting. No AI made that error. A record count against the physical inventory, or a control total against the ledger, is the kind of check that exposes an error like it, whoever or whatever produced the figure.</p>
-  <h2>When it doesn't apply</h2>
+  <p>From Quarri's own work with a sawmill: a join error was hiding about half of finished inventory from reporting. AI wasn't involved. A record count against the physical inventory, or a control total against the ledger, exposes an error like that, whoever or whatever produced the figure.</p>
+  <h2>When fewer checks are enough</h2>
   <p>Rough estimates, used only to decide whether a question is worth pursuing, don't need all three checks. Figures read directly from a single record, such as the total on one invoice, need only a glance at the record. And where no control total exists, as with a forecast, the check has to wait until the actual figure arrives. The forecast should be compared with it then.</p>
   <p><a href="../finance-and-strategy-teams.html">Quarri for finance and strategy teams</a> is built for the people who close the month, explain the margin and answer the board.</p>
 
@@ -307,7 +310,7 @@
 
   <div class="art-sources">
     <h2>Sources</h2>
-    <ol><li>Wang, "Confidently Wrong: Detecting Hallucinations in Financial Question Answering from LLM Internal States", arXiv 2607.11414, 13 July 2026: <a href="https://arxiv.org/abs/2607.11414" target="_blank" rel="noopener">arxiv.org</a></li><li>Chen et al., "Fighting Numerical Hallucinations via Data-centric Compilation for Online Financial QA", arXiv 2605.31064, 29 May 2026: <a href="https://arxiv.org/html/2605.31064" target="_blank" rel="noopener">arxiv.org</a></li><li>Dojo Labs, "Why AI Gets Math Wrong and How to Actually Fix It": <a href="https://dojolabs.co/blog/why-does-ai-get-math-wrong/" target="_blank" rel="noopener">dojolabs.co</a></li><li>Quarri evidence ledger, E15 (proven)</li></ol>
+    <ol><li>Wang, "Confidently Wrong: Detecting Hallucinations in Financial Question Answering from LLM Internal States", arXiv 2607.11414, 13 July 2026: <a href="https://arxiv.org/abs/2607.11414" target="_blank" rel="noopener">arxiv.org</a></li><li>Chen et al., "Fighting Numerical Hallucinations via Data-centric Compilation for Online Financial QA", arXiv 2605.31064, 29 May 2026: <a href="https://arxiv.org/html/2605.31064" target="_blank" rel="noopener">arxiv.org</a></li><li>Dojo Labs, "Why AI Gets Math Wrong and How to Actually Fix It": <a href="https://dojolabs.co/blog/why-does-ai-get-math-wrong/" target="_blank" rel="noopener">dojolabs.co</a></li></ol>
   </div>
 
   <p class="art-about">Quarri is an AI-native data platform for the timber supply chain. It connects buying, production, sales and inventory for forest management, sawmill, wood products and pulp, paper and packaging operators.</p>
@@ -329,8 +332,8 @@
 <section class="on-dark cta cta-forest" style="background-image:url('../images/opt/pexels-nc-farm-bureau-mark-12278574.webp')">
   <div class="container">
     <h2 class="display reveal">See it on <span class="coral">your own data.</span></h2>
-    <p class="lead reveal d1">Live in two weeks, on the systems you already run.</p>
-    <div class="hero-cta reveal d2"><a href="../book-a-demo.html" class="btn btn-primary">Request a demo <span class="arw">&rarr;</span></a></div>
+    <p class="lead reveal d1">Quarri live on your ERP within 30 days.</p>
+    <div class="hero-cta reveal d2"><a href="../book-a-demo.html" class="btn btn-primary">Book a call <span class="arw">&rarr;</span></a></div>
   </div>
 </section>
 
@@ -344,9 +347,10 @@
       <div>
         <h4>Platform</h4>
         <ul>
-          <li><a href="../index.html#platform">Modules</a></li>
+          <li><a href="../platform.html">Quarri Platform</a></li>
           <li><a href="../how-it-works.html">How We Work</a></li>
           <li><a href="../security.html">Security</a></li>
+          <li><a href="../pricing.html">Pricing</a></li>
         </ul>
       </div>
       <div>
@@ -355,17 +359,24 @@
           <li><a href="../forest-management.html">Forest Management</a></li>
           <li><a href="../sawmills.html">Sawmills</a></li>
           <li><a href="../wood-products.html">Wood Products</a></li>
+          <li><a href="../pulp-paper-packaging.html">Pulp, Paper &amp; Packaging</a></li>
+          <li><a href="../finance-and-strategy-teams.html">Finance &amp; Strategy</a></li>
+          <li><a href="../operations-teams.html">Operations</a></li>
         </ul>
       </div>
       <div>
         <h4>Company</h4>
         <ul>
           <li><a href="../about.html">About</a></li>
+          <li><a href="../case-studies.html">Case studies</a></li>
           <li><a href="../insights.html">Insights</a></li>
-          <li><a href="../pricing.html">Pricing</a></li>
           <li><a href="../faq.html">FAQ</a></li>
-          <li><a href="../book-a-demo.html">Request a demo</a></li>
-          <li><a href="https://app.quarri.ai/signup">Start free</a></li>
+          <li><a href="../support.html">Support</a></li>
+          <li><a href="../book-a-demo.html">Book a call</a></li>
+          <li><a href="https://app.quarri.ai/signup">Try Quarri free</a></li>
+          <li><a href="../privacy.html">Privacy</a></li>
+          <li><a href="../terms.html">Terms</a></li>
+          <li><a href="../free-tier-terms.html">Free tier terms</a></li>
           <li><a href="https://www.linkedin.com/company/quarri" rel="me noopener" target="_blank">LinkedIn</a></li>
         </ul>
       </div>
@@ -388,7 +399,7 @@
   } else { els.forEach(function(e){e.classList.add('in')}); }
 })();
 </script>
-<script src="../assets/consent.js?v=153" defer></script>
-<script src="../assets/blueprint.js?v=153" defer></script>
+<script src="../assets/consent.js?v=245" defer></script>
+<script src="../assets/blueprint.js?v=245" defer></script>
 </body>
 </html>

@@ -35,8 +35,9 @@
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap"></noscript>
-<link rel="stylesheet" href="../styles.css?v=153">
-<link rel="stylesheet" href="../components.css?v=153">
+<link rel="stylesheet" href="../styles.css?v=245">
+<link rel="stylesheet" href="../components.css?v=245">
+<meta name="quarri-modified" content="2026-12-17">
 <meta name="quarri-corpus" content="article">
 <meta name="quarri-section" content="The case for a timber data platform">
 <meta name="quarri-section-url" content="https://quarri.ai/insights/the-case-for-a-timber-data-platform.html">
@@ -46,6 +47,7 @@
 <meta name="quarri-hero" content="https://quarri.ai/images/opt/mill-yard-sheds.webp">
 <meta name="quarri-hero-alt" content="Mill yard with drying sheds and offcuts in the foreground">
 <link rel="preload" as="image" href="../images/opt/mill-yard-sheds.webp" fetchpriority="high">
+<script src="../assets/slide.js?v=245"></script>
 
 <script type="application/ld+json" id="quarri-schema">
 {
@@ -155,7 +157,8 @@
       "breadcrumb": {
         "@id": "https://quarri.ai/insights/why-do-reports-from-different-systems-never-agree.html#breadcrumb"
       },
-      "datePublished": "2026-09-28"
+      "datePublished": "2026-09-28",
+      "dateModified": "2026-12-17"
     },
     {
       "@type": "Person",
@@ -211,8 +214,8 @@
       <div class="nav-group">
         <a href="../how-it-works.html" tabindex="0" data-t="open" onclick="if(innerWidth<=1080){event.preventDefault();this.parentNode.classList.toggle(this.dataset.t)}">How it works</a>
         <div class="nav-pop">
-          <a class="np-ic" href="../index.html#platform"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
-          <a class="np-ic" href="../how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">A layer, not a migration</span></a>
+          <a class="np-ic" href="../platform.html"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
+          <a class="np-ic" href="../how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">From first connection to training</span></a>
         </div>
       </div>
       <div class="nav-group">
@@ -239,15 +242,15 @@
         </div>
       </div>
       <a href="../about.html">About</a>
-      <a href="https://app.quarri.ai/signup" class="nav-login">Sign in</a>
-      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Start free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="../book-a-demo.html">Request a demo <span class="arw" aria-hidden="true">&rarr;</span></a></span>
+      <a href="https://app.quarri.ai/login" class="nav-login">Sign in</a>
+      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Try Quarri free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="../book-a-demo.html">Book a call <span class="arw" aria-hidden="true">&rarr;</span></a></span>
     </nav>
   </div>
 </header>
 
 <div role="img" aria-label="Mill yard with drying sheds and offcuts in the foreground" class="art-hero" style="background-image:url('../images/opt/mill-yard-sheds.webp')">
   <div class="in">
-    <span class="meta">The case for a timber data platform &middot; 28 Sep 2026</span>
+    <span class="meta">The case for a timber data platform &middot; 28 Sep 2026 &middot; Updated Dec 2026</span>
     <h1>Why do reports from different systems never agree?</h1>
     <p class="byline">Theo Leslie &middot; 4 min read</p>
   </div>
@@ -257,8 +260,8 @@
   <a class="art-back" href="the-case-for-a-timber-data-platform.html">&larr; The case for a timber data platform</a>
 
   <p class="standfirst">Reports from different systems usually disagree for one of three reasons: they use different definitions, they were taken at different moments, or one of them is wrong. Definitions are the most common culprit in our experience. Timing is the one that is easiest to rule out, and it has a twist that the usual explanations miss. Figures for months that are supposedly over can keep moving. A report presented at month end and the same report run two weeks later describe two versions of that month. A re-run test separates timing from the other two causes in an afternoon.</p>
-  <h2>What the usual answer says</h2>
-  <p>The articles that rank for this question cover definitions and filters well. <a href="https://analytically.ca/insights/why-reports-dont-match-between-systems" target="_blank" rel="noopener">One consultancy</a> puts it this way: "Two reports can appear similar while using slightly different rules underneath. Small logic differences often create large reporting discrepancies". <a href="https://riooapp.com/blog/why-reports-show-different-numbers" target="_blank" rel="noopener">A software vendor's explainer</a> adds stored snapshots. When a derived number is saved and never recomputed, "Weeks later, a report reads the stale snapshot, another report recomputes the value live, and the two disagree by exactly the amount of history that accumulated in between".</p>
+  <h2>Definitions, filters and stale snapshots</h2>
+  <p>Published explanations cover definitions and filters well. <a href="https://analytically.ca/insights/why-reports-dont-match-between-systems" target="_blank" rel="noopener">One consultancy</a> puts it this way: "Two reports can appear similar while using slightly different rules underneath. Small logic differences often create large reporting discrepancies". <a href="https://riooapp.com/blog/why-reports-show-different-numbers" target="_blank" rel="noopener">A software vendor's explainer</a> adds stored snapshots. When a derived number is saved and never recomputed, "Weeks later, a report reads the stale snapshot, another report recomputes the value live, and the two disagree by exactly the amount of history that accumulated in between".</p>
   <figure class="art-fig">
   <svg viewBox="0 0 720 330" role="img" aria-label="One month&#x27;s delivered volume reported three times, each version stamped with the moment its data was taken">
     <defs><marker id="ah-014" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#888888"/></marker><marker id="ahc-014" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#da7756"/></marker></defs>
@@ -295,17 +298,17 @@
   </svg>
   <figcaption>The same month, on the same definitions, gives a different figure each time it is re-run, because records entered later are dated back to it. Listing what changed between versions measures the timing part of a disagreement. Diagram: Quarri.</figcaption>
 </figure>
-  <p>What neither covers is the source data itself changing after a period has been reported, or how to tell that apart from a definitions problem.</p>
+  <p>Neither covers the source data itself changing after a period has been reported, or how to tell that apart from a definitions problem.</p>
   <h2>When last month keeps changing</h2>
-  <p>Most ERPs accrue for goods when they are received, so a late invoice does not move the whole cost of last month. What moves is what was not accrued, or not accrued correctly: price and quantity differences between receipt and invoice, items received without a record, and adjustments. Invoices take time to reach the ledger. Ardent Partners' <a href="https://www.datocms-assets.com/80283/1744404602-ardent-partners-ap-metrics-that-matter-in-2025-pagero-final.pdf" target="_blank" rel="noopener">2025 accounts payable benchmark</a>, sponsored by the e-invoicing company Pagero and based on 212 survey responses, found that "The average AP organization takes 9.2 days to process a single invoice". Where the difference between the accrual and the invoice is dated back to the month of receipt, that month's figure changes after it was presented.</p>
+  <p>Most ERPs accrue for goods when they are received, so a late invoice does not move the whole cost of last month. The changes come from what was not accrued, or not accrued correctly: price and quantity differences between receipt and invoice, items received without a record, and adjustments. Invoices take time to reach the ledger. Ardent Partners' <a href="https://www.datocms-assets.com/80283/1744404602-ardent-partners-ap-metrics-that-matter-in-2025-pagero-final.pdf" target="_blank" rel="noopener">2025 accounts payable benchmark</a>, sponsored by the e-invoicing company Pagero and based on 212 survey responses, found that "The average AP organization takes 9.2 days to process a single invoice". Where the difference between the accrual and the invoice is dated back to the month of receipt, that month's figure changes after it was presented.</p>
   <p>In a timber business the question is which records carry the event date and which carry the entry date. A scale ticket carries the load date. A settlement, a rate correction or a deduction may carry either, depending on how it is entered. Any record entered later but dated to the load revises a figure that has already been reported.</p>
-  <h2>When two systems see different moments</h2>
+  <h2>When two systems are read at different times</h2>
   <p>Systems also copy data on schedules. One ERP vendor's analytics add-on, for example, is <a href="https://learn.microsoft.com/en-us/dynamics365/finance/business-performance-analytics/business-performance-analytics-home-page" target="_blank" rel="noopener">documented</a> to support "two data refreshes per day, at 12:00 AM and 12:00 PM (Coordinated Universal Time)". A report from that store at four in the afternoon shows the data as it stood at noon. A report from the ERP itself at the same hour shows it as it stands now. Neither is wrong, and a comparison between them can mislead unless both carry their as-of time.</p>
-  <h2>The test</h2>
+  <h2>How to test two reports against each other</h2>
   <p>Take last month's main report as it was presented at month end. Run the same report today, on the same definitions. If the figures differ, list the transactions that changed and when they were entered. That list measures how much of the disagreement comes from timing. If the re-run matches the original and the departments still disagree, timing is ruled out, and the cause is definitions or an error. The same list shows which documents habitually arrive late, which may be the cheaper thing to fix.</p>
   <h2>What software changes</h2>
-  <p>Most finance teams already book late items against the next period once a month is closed. What data tooling adds is the record of what moved. A report can carry the time its data was taken, and the version that was presented can be kept beside later re-runs. The transactions entered between two versions can then be listed automatically rather than hunted for.</p>
-  <h2>When it doesn't apply</h2>
+  <p>Most finance teams already book late items against the next period once a month is closed. Data tooling adds a record of what moved. A report can carry the time its data was taken, and the version that was presented can be kept beside later re-runs. The transactions entered between two versions can then be listed automatically rather than hunted for.</p>
+  <h2>Closed periods and live counts</h2>
   <p>A business that locks each period at close and never reopens it has little moving past, and its disagreements will come from definitions and filters. Real-time operational counts, such as loads on the road right now, are meant to change by the minute and are not compared across periods. And where the headline disagreement is between tally and scale volume, or shipped and invoiced, it is a definitions problem that no as-of stamp will fix.</p>
   <p><a href="../finance-and-strategy-teams.html">Quarri for finance and strategy teams</a> is built for the people who close the month, explain the margin and answer the board.</p>
 
@@ -335,8 +338,8 @@
 <section class="on-dark cta cta-forest" style="background-image:url('../images/opt/pexels-nc-farm-bureau-mark-12278574.webp')">
   <div class="container">
     <h2 class="display reveal">See it on <span class="coral">your own data.</span></h2>
-    <p class="lead reveal d1">Live in two weeks, on the systems you already run.</p>
-    <div class="hero-cta reveal d2"><a href="../book-a-demo.html" class="btn btn-primary">Request a demo <span class="arw">&rarr;</span></a></div>
+    <p class="lead reveal d1">Quarri live on your ERP within 30 days.</p>
+    <div class="hero-cta reveal d2"><a href="../book-a-demo.html" class="btn btn-primary">Book a call <span class="arw">&rarr;</span></a></div>
   </div>
 </section>
 
@@ -350,9 +353,10 @@
       <div>
         <h4>Platform</h4>
         <ul>
-          <li><a href="../index.html#platform">Modules</a></li>
+          <li><a href="../platform.html">Quarri Platform</a></li>
           <li><a href="../how-it-works.html">How We Work</a></li>
           <li><a href="../security.html">Security</a></li>
+          <li><a href="../pricing.html">Pricing</a></li>
         </ul>
       </div>
       <div>
@@ -361,17 +365,24 @@
           <li><a href="../forest-management.html">Forest Management</a></li>
           <li><a href="../sawmills.html">Sawmills</a></li>
           <li><a href="../wood-products.html">Wood Products</a></li>
+          <li><a href="../pulp-paper-packaging.html">Pulp, Paper &amp; Packaging</a></li>
+          <li><a href="../finance-and-strategy-teams.html">Finance &amp; Strategy</a></li>
+          <li><a href="../operations-teams.html">Operations</a></li>
         </ul>
       </div>
       <div>
         <h4>Company</h4>
         <ul>
           <li><a href="../about.html">About</a></li>
+          <li><a href="../case-studies.html">Case studies</a></li>
           <li><a href="../insights.html">Insights</a></li>
-          <li><a href="../pricing.html">Pricing</a></li>
           <li><a href="../faq.html">FAQ</a></li>
-          <li><a href="../book-a-demo.html">Request a demo</a></li>
-          <li><a href="https://app.quarri.ai/signup">Start free</a></li>
+          <li><a href="../support.html">Support</a></li>
+          <li><a href="../book-a-demo.html">Book a call</a></li>
+          <li><a href="https://app.quarri.ai/signup">Try Quarri free</a></li>
+          <li><a href="../privacy.html">Privacy</a></li>
+          <li><a href="../terms.html">Terms</a></li>
+          <li><a href="../free-tier-terms.html">Free tier terms</a></li>
           <li><a href="https://www.linkedin.com/company/quarri" rel="me noopener" target="_blank">LinkedIn</a></li>
         </ul>
       </div>
@@ -394,7 +405,7 @@
   } else { els.forEach(function(e){e.classList.add('in')}); }
 })();
 </script>
-<script src="../assets/consent.js?v=153" defer></script>
-<script src="../assets/blueprint.js?v=153" defer></script>
+<script src="../assets/consent.js?v=245" defer></script>
+<script src="../assets/blueprint.js?v=245" defer></script>
 </body>
 </html>

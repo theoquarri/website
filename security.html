@@ -6,19 +6,19 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="theme-color" content="#102a1c">
 <title>Security &amp; trust | Quarri</title>
-<meta name="description" content="Database-per-customer isolation, AES-256 encryption end to end, US/EU residency and no model training, the full Quarri security architecture.">
+<meta name="description" content="Database-per-customer isolation, AES-256 encryption, multi-factor sign-in and US or EU data storage.">
 <link rel="canonical" href="https://quarri.ai/security.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Quarri">
 <meta property="og:title" content="Security &amp; trust | Quarri">
-<meta property="og:description" content="Database-per-customer isolation, AES-256 encryption end to end, US/EU residency and no model training.">
+<meta property="og:description" content="Database-per-customer isolation, AES-256 encryption, multi-factor sign-in and US or EU data storage.">
 <meta property="og:url" content="https://quarri.ai/security.html">
 <meta property="og:image" content="https://quarri.ai/assets/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Security &amp; trust | Quarri">
-<meta name="twitter:description" content="Database-per-customer isolation, AES-256 encryption end to end, US/EU residency and no model training.">
+<meta name="twitter:description" content="Database-per-customer isolation, AES-256 encryption, multi-factor sign-in and US or EU data storage.">
 <meta name="twitter:image" content="https://quarri.ai/assets/og-image.jpg">
 <link rel="icon" type="image/png" href="assets/favicon.png" media="(prefers-color-scheme: light)">
 <link rel="icon" type="image/png" href="assets/favicon-dark-mode.png" media="(prefers-color-scheme: dark)">
@@ -31,8 +31,10 @@
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap"></noscript>
-<link rel="stylesheet" href="styles.css?v=153">
-<link rel="stylesheet" href="components.css?v=153">
+<link rel="stylesheet" href="styles.css?v=245">
+<link rel="stylesheet" href="components.css?v=245">
+<link rel="stylesheet" href="assets/scenes.css?v=245">
+<script src="assets/slide.js?v=245"></script>
 
 <script type="application/ld+json" id="quarri-schema">
 {
@@ -95,7 +97,7 @@
       "@id": "https://quarri.ai/security.html#webpage",
       "url": "https://quarri.ai/security.html",
       "name": "Security & trust | Quarri",
-      "description": "Database-per-customer isolation, AES-256 encryption end to end, US/EU residency and no model training, the full Quarri security architecture.",
+      "description": "Database-per-customer isolation, AES-256 encryption, multi-factor sign-in and US or EU data storage.",
       "isPartOf": {
         "@id": "https://quarri.ai/#website"
       },
@@ -145,8 +147,8 @@
       <div class="nav-group">
         <a href="how-it-works.html" tabindex="0" data-t="open" onclick="if(innerWidth<=1080){event.preventDefault();this.parentNode.classList.toggle(this.dataset.t)}">How it works</a>
         <div class="nav-pop">
-          <a class="np-ic" href="index.html#platform"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
-          <a class="np-ic" href="how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">A layer, not a migration</span></a>
+          <a class="np-ic" href="platform.html"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
+          <a class="np-ic" href="how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">From first connection to training</span></a>
         </div>
       </div>
       <div class="nav-group">
@@ -173,175 +175,82 @@
         </div>
       </div>
       <a href="about.html">About</a>
-      <a href="https://app.quarri.ai/signup" class="nav-login">Sign in</a>
-      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Start free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="book-a-demo.html">Request a demo <span class="arw" aria-hidden="true">&rarr;</span></a></span>
+      <a href="https://app.quarri.ai/login" class="nav-login">Sign in</a>
+      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Try Quarri free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="book-a-demo.html">Book a call <span class="arw" aria-hidden="true">&rarr;</span></a></span>
     </nav>
   </div>
 </header>
 
 <main id="main">
-<!-- HERO (dark, sets the trust tone) -->
 <section class="on-dark" style="padding-top:clamp(56px,8vh,96px)">
   <div class="container">
-    <span class="label reveal">// Security &amp; trust</span>
-    <h1 class="display reveal d1" style="margin-top:14px">Secure <span class="coral">by design.</span></h1>
-    <p class="lead reveal d2" style="margin-top:22px">Quarri runs on certified enterprise infrastructure with database-per-customer isolation, end-to-end encryption, full audit logging and customer-controlled data residency. For a platform whose job is holding your numbers, this page is the contract.</p>
+    <h1 class="qs-h" style="color:#fff">Secure <span class="coral">by design.</span></h1>
+    <p class="lead reveal d2" style="margin-top:22px;max-width:80ch">Every customer gets their own database. Your data is encrypted, every sign-in can be protected with a second factor, and we never use your data to train AI models.</p>
     <div class="sec-strip reveal d3" style="margin-top:clamp(30px,4vw,48px)">
-      <div class="sec-cell"><div class="sv">1 : 1</div><div class="sl">Customer-to-database mapping, no shared tables</div></div>
-      <div class="sec-cell"><div class="sv">0</div><div class="sl">Cross-tenant access paths, enforced below the application layer</div></div>
-      <div class="sec-cell"><div class="sv">AES-256</div><div class="sl">Encryption at rest, per tenant</div></div>
-      <div class="sec-cell"><div class="sv">OAuth</div><div class="sl">Tokens bound to a single customer database</div></div>
+      <div class="sec-cell"><div class="sv">1 : 1</div><div class="sl">One separate database for every customer</div></div>
+      <div class="sec-cell"><div class="sv">AES-256</div><div class="sl">Your stored data, encrypted</div></div>
+      <div class="sec-cell"><div class="sv">MFA</div><div class="sl">With passkeys, for every user</div></div>
+      <div class="sec-cell"><div class="sv">0</div><div class="sl">Customer records used to train AI models</div></div>
     </div>
   </div>
 </section>
 
-<!-- 01 FOUNDATIONS -->
 <section class="bordered bg-white">
   <div class="container">
-    <div class="section-intro">
-      <span class="label reveal">// 01 · Foundations</span>
-      <h2 class="reveal d1">Built on infrastructure that's <span class="coral">already certified.</span></h2>
-      <p class="lead reveal d2">Quarri runs on AWS cloud infrastructure and an isolated, SOC 2 Type II certified data platform, and connects to Anthropic's Claude for reasoning. We inherit their compliance and add tenant isolation on top.</p>
+    <div class="section-intro" style="margin-bottom:0">
+      <span class="label reveal">// How we protect it</span>
+      <h2 class="reveal d1">How your <span class="coral">data is protected.</span></h2>
     </div>
-    <div class="prob-grid reveal d2">
-      <div class="prob"><span class="pn">// Cloud infrastructure</span><h3>AWS</h3><p>Multi-AZ deployment in US or EU regions. SOC 2, ISO 27001 and FedRAMP certified. You choose the region; your data never leaves it.</p></div>
-      <div class="prob"><span class="pn">// Data platform</span><h3>Isolated by design</h3><p>A SOC 2 Type II certified data platform with database-per-customer isolation at the platform level, physically separated, OAuth-bound, encrypted at rest with AES-256.</p></div>
-      <div class="prob"><span class="pn">// AI integration</span><h3>Anthropic Claude</h3><p>Used for reasoning over your data via Quarri's tools. Customer data is never used to train models, under Anthropic's enterprise data terms.</p></div>
+    <div class="prob-grid qs-p3 reveal d2" style="margin-top:clamp(36px,4vw,56px)">
+      <div class="prob"><h3>Isolated database</h3><p>Each customer&rsquo;s data sits in its own database, with no shared tables. Access is checked on every request.</p></div>
+      <div class="prob"><h3>Post-quantum encryption</h3><p>Post-quantum key exchange from current browsers to Quarri, and on to your database. AES-256 for everything stored.</p></div>
+      <div class="prob"><h3>Multi-factor sign-in</h3><p>Authenticator apps, passkeys, and Google or Microsoft sign-in. Admins can require a second factor for everyone.</p></div>
+      <div class="prob"><h3>The right access</h3><p>People see only what their role allows. Remove someone and their access ends straight away.</p></div>
+      <div class="prob"><h3>Contained scripts</h3><p>Every script runs in its own sandbox and can only send data to places you have approved.</p></div>
+      <div class="prob"><h3>Your choice of region</h3><p>Have your data stored in the US or the EU. It sits on a SOC 2 Type II certified data platform.</p></div>
     </div>
+    <div class="qs-btns"><a href="book-a-demo.html" class="btn btn-primary">Ask us about security <span class="arw">&rarr;</span></a></div>
   </div>
 </section>
 
-<!-- 02 ISOLATION -->
-<section class="on-dark">
+<!-- SEC-DETAIL -->
+<section class="bordered">
   <div class="container">
-    <div class="section-intro">
-      <span class="label reveal">// 02 · Tenant isolation</span>
-      <h2 class="reveal d1">Your data, in <span class="coral">your database.</span> Always.</h2>
-      <p class="lead reveal d2">Every customer gets their own isolated database at the platform layer. No shared tables. No application-level cross-tenant access. OAuth tokens are bound to a single customer database, there is no API path that could read another customer's data.</p>
-    </div>
+    <div class="section-intro" style="margin-bottom:0"><span class="label reveal">// Where your data goes</span><h2 class="reveal d1">How your <span class="coral">data moves.</span></h2></div>
+    <ol class="sf"><li><i></i><h3>Your systems</h3><p>Quarri reads from them. What it writes goes into your own Quarri database.</p></li><li><i></i><h3>In transit</h3><p>Post-quantum key exchange from current browsers to Quarri, and on to your database.</p></li><li><i></i><h3>Your database</h3><p>Yours alone, encrypted with AES-256, in the US or the EU.</p></li><li><i></i><h3>Your AI</h3><p>Gets what it needs to answer the question, and works within your access rules.</p></li></ol>
   </div>
 </section>
 
-<!-- 03 ENCRYPTION & RESIDENCY -->
-<section class="bg-white bordered">
+<section class="bordered bg-white" id="detail">
   <div class="container">
-    <div class="section-intro">
-      <span class="label reveal">// 03 · Encryption &amp; residency</span>
-      <h2 class="reveal d1">Encrypted in transit and at rest. Hosted <span class="coral">where you choose.</span></h2>
-    </div>
-    <div class="capb reveal d1">
-      <div class="capb-row">
-        <div class="capb-head"><span class="capb-num">01</span><span class="capb-name">In transit.</span></div>
-        <div class="capb-tags">
-          <span>TLS 1.2+ on every connection</span><span class="sep">&middot;</span>
-          <span>HSTS enforced</span><span class="sep">&middot;</span>
-          <span>Certificate pinning where supported</span><span class="sep">&middot;</span>
-          <span>No plaintext data transmission, anywhere</span>
-        </div>
-      </div>
-      <div class="capb-row">
-        <div class="capb-head"><span class="capb-num">02</span><span class="capb-name">At rest.</span></div>
-        <div class="capb-tags">
-          <span>AES-256 encryption with platform-managed keys</span><span class="sep">&middot;</span>
-          <span>Geo-redundant snapshots within your region</span><span class="sep">&middot;</span>
-          <span>Encrypted credential storage</span>
-        </div>
-      </div>
-      <div class="capb-row">
-        <div class="capb-head"><span class="capb-num">03</span><span class="capb-name">Residency.</span></div>
-        <div class="capb-tags">
-          <span>US-only hosting available</span><span class="sep">&middot;</span>
-          <span>EU-only hosting available</span><span class="sep">&middot;</span>
-          <span>Locked at provisioning, data does not move regions</span><span class="sep">&middot;</span>
-          <span>GDPR-aligned for EU customers</span>
-        </div>
-      </div>
-    </div>
+    <div class="section-intro" style="margin-bottom:0"><span class="label reveal">// The detail</span><h2 class="reveal d1">For your <span class="coral">IT team.</span></h2></div>
+    <div class="sd"><div><h3>Data</h3><dl><div><dt>Separation</dt><dd>One database for each customer, with no shared tables</dd></div><div><dt>Data at rest</dt><dd>AES-256 encryption</dd></div><div><dt>Data in transit</dt><dd>TLS 1.2 or later, with post-quantum key exchange in current browsers</dd></div><div><dt>Location</dt><dd>US or EU, chosen when your workspace is set up</dd></div><div><dt>Data platform</dt><dd>SOC 2 Type II certified</dd></div><div><dt>Uptime</dt><dd>99.9% SLA, measured monthly</dd></div></dl></div><div><h3>People</h3><dl><div><dt>Sign-in</dt><dd>Password, Google or Microsoft</dd></div><div><dt>Second factor</dt><dd>Authenticator app, passkey or recovery code, and admins can require it for everyone</dd></div><div><dt>New locations</dt><dd>With a second factor on, we ask for it again on an unfamiliar network</dd></div><div><dt>Access</dt><dd>Set by role and team</dd></div><div><dt>Leavers</dt><dd>Sign-ins ended and access tokens cancelled at once</dd></div></dl></div><div><h3>Activity</h3><dl><div><dt>Scripts</dt><dd>Each one runs in its own sandbox</dd></div><div><dt>Outbound data</dt><dd>Scripts can only send to addresses on your approved list</dd></div><div><dt>Logging</dt><dd>Every query and every admin change</dd></div><div><dt>New workspaces</dt><dd>Approved by one of us before they open</dd></div><div><dt>AI training</dt><dd>We never use your data for it</dd></div></dl></div></div>
   </div>
 </section>
+<!-- /SEC-DETAIL -->
 
-<!-- 04 ACCESS & AUDIT -->
-<section>
-  <div class="container">
-    <div class="section-intro">
-      <span class="label reveal">// 04 · Access &amp; audit</span>
-      <h2 class="reveal d1">Least-privilege access. <span class="coral">Every action logged.</span></h2>
-      <p class="lead reveal d2">Role-based access control with quarterly reviews, and a comprehensive audit trail accessible to customers on request.</p>
-    </div>
-    <div class="capb reveal d1">
-      <div class="capb-row">
-        <div class="capb-head"><span class="capb-num">01</span><span class="capb-name">Authentication.</span></div>
-        <div class="capb-tags">
-          <span>Unique credentials per user</span><span class="sep">&middot;</span>
-          <span>12+ character password complexity</span><span class="sep">&middot;</span>
-          <span>Failed-login monitoring and account lockout</span><span class="sep">&middot;</span>
-          <span>SSO / SAML on the roadmap</span>
-        </div>
-      </div>
-      <div class="capb-row">
-        <div class="capb-head"><span class="capb-num">02</span><span class="capb-name">Authorisation.</span></div>
-        <div class="capb-tags">
-          <span>Admin and user role separation</span><span class="sep">&middot;</span>
-          <span>Principle of least privilege</span><span class="sep">&middot;</span>
-          <span>Access rights reviewed quarterly</span><span class="sep">&middot;</span>
-          <span>Immediate revocation on offboarding</span>
-        </div>
-      </div>
-      <div class="capb-row">
-        <div class="capb-head"><span class="capb-num">03</span><span class="capb-name">Audit trail.</span></div>
-        <div class="capb-tags">
-          <span>Full query history per user</span><span class="sep">&middot;</span>
-          <span>Authentication events, success and failure</span><span class="sep">&middot;</span>
-          <span>Configuration changes and admin actions</span><span class="sep">&middot;</span>
-          <span>Customer-accessible logs on request</span><span class="sep">&middot;</span>
-          <span>Immutable retention for the customer relationship</span>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- 05 WHAT WE WON'T DO -->
 <section class="on-dark why-photo" style="background-image:url('images/opt/forestry-vertical-page-2.webp')">
   <div class="container">
-    <div class="section-intro">
-      <span class="label reveal">// 05 · What we won't do</span>
-      <h2 class="reveal d1">Four explicit promises, <span class="coral">enforced in the architecture.</span></h2>
+    <div class="section-intro" style="margin-bottom:0">
+      <span class="label reveal">// Our promises</span>
+      <h2 class="reveal d1">What we won&rsquo;t do <span class="coral">with your data.</span></h2>
     </div>
-    <div class="promises reveal d1">
-      <div class="promise"><span class="pnum">01</span><h3>No PII or PHI storage</h3><p>Quarri does not store personally identifiable or protected health information. Data scope is contractual.</p></div>
-      <div class="promise"><span class="pnum">02</span><h3>No model training</h3><p>Customer data is never used to train Quarri's models, nor passed to Anthropic for training under our enterprise terms.</p></div>
-      <div class="promise"><span class="pnum">03</span><h3>No cross-tenant access</h3><p>No application or API path exists to read another customer's data. Isolation is enforced below the application layer.</p></div>
-      <div class="promise"><span class="pnum">04</span><h3>No user-injected code</h3><p>Users cannot directly inject or execute code. Pipelines are generated only by controlled agents running in subprocess isolation.</p></div>
+    <div class="qs-four reveal">
+      <div><h3>No model training</h3><p>We never use your data to train AI models.</p></div>
+      <div><h3>No shared databases</h3><p>One customer&rsquo;s data is never stored with another&rsquo;s.</p></div>
+      <div><h3>No hidden activity</h3><p>Queries and admin changes are logged.</p></div>
+      <div><h3>No health records</h3><p>We don&rsquo;t ask for or store protected health information.</p></div>
     </div>
   </div>
 </section>
 
-<!-- 06 RELIABILITY -->
-<section class="bg-white bordered">
-  <div class="container">
-    <div class="section-intro">
-      <span class="label reveal">// 06 · Reliability &amp; recovery</span>
-      <h2 class="reveal d1">Continuous backup. <span class="coral">Recovery in hours, not days.</span></h2>
-      <p class="lead reveal d2">A documented disaster recovery plan with continuous replication, regional redundancy, and a 72-hour customer-notification commitment for any incident affecting your data.</p>
-    </div>
-    <div class="stats reveal d1">
-      <div class="stat"><div class="num">99.9%</div><div class="lbl">Uptime SLA, measured monthly</div></div>
-      <div class="stat"><div class="num">4 hr</div><div class="lbl">Recovery time objective (RTO)</div></div>
-      <div class="stat"><div class="num">1 hr</div><div class="lbl">Recovery point objective (RPO)</div></div>
-      <div class="stat"><div class="num">30 days</div><div class="lbl">Geo-redundant snapshot retention</div></div>
-    </div>
-    <p class="reveal d2" style="margin-top:34px;font-size:14px;color:var(--ink-3)">Continuous database replication &middot; daily integrity verification &middot; annual full DR test &middot; 72-hour customer notification on incidents</p>
-  </div>
-</section>
-
-<!-- CTA -->
 <section class="on-dark cta cta-forest" style="background-image:url('images/opt/pexels-nc-farm-bureau-mark-12278574.webp')">
   <div class="container">
-    <h2 class="display reveal">See it on <span class="coral">your own data.</span> Securely.</h2>
-    <p class="lead reveal d1">Live in two weeks, on the systems you already run.</p>
+    <h2 class="display reveal">See it on <span class="coral">your own data.</span></h2>
+    <p class="lead reveal d1">Quarri live on your ERP within 30 days.</p>
     <div class="hero-cta reveal d2">
-      <a href="book-a-demo.html" class="btn btn-primary">Request a demo <span class="arw">&rarr;</span></a>
+      <a href="book-a-demo.html" class="btn btn-primary">Book a call <span class="arw">&rarr;</span></a>
+      <a href="platform.html" class="btn btn-ghost">The Quarri platform <span class="arw">&rarr;</span></a>
     </div>
   </div>
 </section>
@@ -357,7 +266,7 @@
       <div>
         <h4>Platform</h4>
         <ul>
-          <li><a href="index.html#platform">Quarri Platform</a></li>
+          <li><a href="platform.html">Quarri Platform</a></li>
           <li><a href="how-it-works.html">How We Work</a></li>
           <li><a href="security.html">Security</a></li>
           <li><a href="pricing.html">Pricing</a></li>
@@ -370,18 +279,23 @@
           <li><a href="sawmills.html">Sawmills</a></li>
           <li><a href="wood-products.html">Wood Products</a></li>
           <li><a href="pulp-paper-packaging.html">Pulp, Paper &amp; Packaging</a></li>
+          <li><a href="finance-and-strategy-teams.html">Finance &amp; Strategy</a></li>
+          <li><a href="operations-teams.html">Operations</a></li>
         </ul>
       </div>
       <div>
         <h4>Company</h4>
         <ul>
           <li><a href="about.html">About</a></li>
+          <li><a href="case-studies.html">Case studies</a></li>
           <li><a href="insights.html">Insights</a></li>
           <li><a href="faq.html">FAQ</a></li>
-          <li><a href="book-a-demo.html">Request a demo</a></li>
-          <li><a href="https://app.quarri.ai/signup">Start free</a></li>
+          <li><a href="support.html">Support</a></li>
+          <li><a href="book-a-demo.html">Book a call</a></li>
+          <li><a href="https://app.quarri.ai/signup">Try Quarri free</a></li>
           <li><a href="privacy.html">Privacy</a></li>
           <li><a href="terms.html">Terms</a></li>
+          <li><a href="free-tier-terms.html">Free tier terms</a></li>
           <li><a href="https://www.linkedin.com/company/quarri" rel="me noopener" target="_blank">LinkedIn</a></li>
         </ul>
       </div>
@@ -404,6 +318,7 @@
   } else { els.forEach(function(e){e.classList.add('in')}); }
 })();
 </script>
-<script src="assets/consent.js?v=153" defer></script>
+<script src="assets/scenes.js?v=245" defer></script>
+<script src="assets/consent.js?v=245" defer></script>
 </body>
 </html>

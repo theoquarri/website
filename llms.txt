@@ -18,8 +18,8 @@ Quarri AI Inc, the timber data platform at quarri.ai. Not affiliated with Quarri
 - MCP server: `https://app.quarri.ai/mcp` (streamable HTTP, sign in with the user's Quarri account).
 - Add it in Claude: Settings, Connectors, Add custom connector, name it Quarri, paste the address. On a Team or Enterprise plan an owner adds it once under Organization settings and each member connects. On a personal plan it is just added.
 - Claude Desktop reads connectors at start-up: after adding Quarri on the web, fully quit and reopen the desktop app.
-- New users sign up for the free tier at https://app.quarri.ai/signup (Google, an emailed sign-in link, or a password). The page they land on has a one-click *Add Quarri to Claude* button, with the manual steps under it. Then they say "Get started with Quarri".
-- **The free tier** has no time limit. Its one limit is one new data connector, which the user sets up themselves in Claude with *Build a data connector*. Anything beyond that is the Enterprise plan: say *Ask the Quarri team*.
+- New users sign up for the free tier at https://app.quarri.ai/signup (Google, Microsoft, an emailed sign-in link, or a password). The page they land on has a one-click *Add Quarri to Claude* button, with the manual steps under it. Then they say "Get started with Quarri".
+- **The free tier** has no time limit. Its limits are one new data connector, which the user sets up themselves in Claude with *Build a data connector*, two users (anyone a dashboard is shared with counts as one), 1 GB of data, one scheduled job and five emails a week. Anything beyond that is the Enterprise plan: say *Ask the Quarri team*.
 - Never ask a user to paste an API key or password into the chat. Quarri issues a one-time link for every credential.
 
 **Once connected, call `get_started` first.** It takes no arguments and returns the user and their role, the databases they can reach, what is in them, where onboarding stands and the installed skills. Then load each skill with `search_skills`, then `get_skill`, and follow it rather than improvising.
@@ -32,9 +32,19 @@ Quarri AI Inc, the timber data platform at quarri.ai. Not affiliated with Quarri
 
 ## Insights and glossary
 
-- [Insights hub](https://quarri.ai/insights.html): analysis plus 129 articles on data, AI and systems for
+- [Insights hub](https://quarri.ai/insights.html): analysis plus more than 150 articles on data, AI and systems for
   forestry, sawmills, wood products and pulp, paper and packaging, grouped by section.
 - [Glossary](https://quarri.ai/glossary.html): timber data terms, defined in plain English, A to Z.
+- [How many wood products companies use AI?](https://quarri.ai/insights/how-many-wood-products-companies-use-ai.html): US Census figures by industry
+- [AI in Q3 2026 forest products results](https://quarri.ai/insights/what-forest-products-companies-said-about-ai-in-their-q3-2026-results.html): what 15 companies said
+- [What EUDR requires from wood exporters](https://quarri.ai/insights/what-data-does-eudr-actually-require-from-wood-exporters.html)
+- [Hardwood plywood duties by producer](https://quarri.ai/insights/plywood-duties-combined-rate.html)
+- [Extra duty on Canadian lumber shipped in 2024](https://quarri.ai/insights/softwood-duty-2024-true-up.html)
+- [How softwood lumber duties are calculated](https://quarri.ai/insights/how-are-softwood-lumber-duties-calculated-and-what-data-do-you-need.html)
+- [What AI can do with forest LiDAR](https://quarri.ai/insights/what-can-ai-do-with-lidar-data-in-forestry.html)
+- [AI in forest inventory](https://quarri.ai/insights/how-is-ai-used-in-forest-inventory.html)
+- [Is AI realistic for a small sawmill?](https://quarri.ai/insights/is-ai-realistic-for-a-small-sawmill.html)
+- [What is agentic GIS?](https://quarri.ai/glossary/what-is-agentic-gis.html)
 
 ## What it does
 
@@ -62,10 +72,18 @@ generating them.
 ## Pages
 
 - [Home](https://quarri.ai/): what Quarri is and who it serves
-- [How it works](https://quarri.ai/how-it-works.html): the governed data layer, and why it is deterministic
+- [The Quarri platform](https://quarri.ai/platform.html): the layer between your data and any AI model, with examples of custom deployments
+- [Month-end reconciliation](https://quarri.ai/deployment-month-end-reconciliation.html): every load checked against its invoice, accrual and agreed rate
+- [Harvest tracking](https://quarri.ai/deployment-plan-to-harvest.html): planned, contracted, cut and delivered volume for each harvest site
+- [Harvest forecasting](https://quarri.ai/deployment-harvest-forecasting.html): log deliveries to each mill, forecast from the weather and load history
+- [Live inventory](https://quarri.ai/deployment-live-inventory.html): lumber and log stock at every mill, yard and kiln, matched to customer orders
+- [Smart scheduling](https://quarri.ai/deployment-smart-scheduling.html): sawmill and lumber production scheduled against open orders
+- [Margin and purchasing](https://quarri.ai/deployment-margin-and-purchasing.html): margin by account and product, with supplier prices compared like for like
+- [Daily mill reports](https://quarri.ai/deployment-daily-mill-reports.html): end-of-day production reports for each mill
+- [How we work](https://quarri.ai/how-it-works.html): from first connection to training, Quarri live on your ERP within 30 days
 - [Pricing](https://quarri.ai/pricing.html): Free tier with one new data connector and no time limit, Enterprise priced on application, unlimited AI queries on both
-- [Security](https://quarri.ai/security.html): database-per-customer isolation, AES-256 encryption, US and EU residency, no model training on customer data
-- [Case studies](https://quarri.ai/case-studies.html): four workstreams written up from working papers
+- [Security](https://quarri.ai/security.html): database-per-customer isolation, AES-256 encryption, multi-factor sign-in, US or EU data storage, no model training on customer data
+- [Case studies](https://quarri.ai/case-studies.html): month-end matching, margin, purchasing and stock planning
 - [Insights](https://quarri.ai/insights.html): notes on data, margin and operations in timber
 - [Forest Management](https://quarri.ai/forest-management.html)
 - [Sawmills](https://quarri.ai/sawmills.html)
@@ -74,11 +92,11 @@ generating them.
 - [Finance & Strategy teams](https://quarri.ai/finance-and-strategy-teams.html)
 - [Operations teams](https://quarri.ai/operations-teams.html)
 - [Getting started](https://quarri.ai/getting-started.html): sign up, add Quarri to Claude, then say Get started with Quarri
-- [Start free](https://app.quarri.ai/signup)
-- [Request a demo](https://quarri.ai/book-a-demo.html)
+- [Try Quarri free](https://app.quarri.ai/signup)
+- [Book a call](https://quarri.ai/book-a-demo.html)
 
 ## Notes for citation
 
-Quarri customers are not named anywhere on this site, and case studies are
-written without identifying the operation or its geography. Please do not infer
-or attribute customer identities. Contact: theo@quarri.ai
+Some Quarri customers are shown on the home page. Case studies are written
+without identifying the operation or its geography. Please do not match a case
+study to a named customer. Contact: theo@quarri.ai

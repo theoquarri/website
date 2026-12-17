@@ -35,8 +35,9 @@
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap"></noscript>
-<link rel="stylesheet" href="../styles.css?v=153">
-<link rel="stylesheet" href="../components.css?v=153">
+<link rel="stylesheet" href="../styles.css?v=245">
+<link rel="stylesheet" href="../components.css?v=245">
+<meta name="quarri-modified" content="2026-12-17">
 <meta name="quarri-corpus" content="article">
 <meta name="quarri-section" content="Maps and GIS">
 <meta name="quarri-section-url" content="https://quarri.ai/insights/maps-and-gis.html">
@@ -46,6 +47,7 @@
 <meta name="quarri-hero" content="https://quarri.ai/images/opt/forest-clearing-aerial.webp">
 <meta name="quarri-hero-alt" content="Aerial view of bright green conifers around a small forest clearing">
 <link rel="preload" as="image" href="../images/opt/forest-clearing-aerial.webp" fetchpriority="high">
+<script src="../assets/slide.js?v=245"></script>
 
 <script type="application/ld+json" id="quarri-schema">
 {
@@ -155,7 +157,8 @@
       "breadcrumb": {
         "@id": "https://quarri.ai/insights/can-you-ask-a-map-questions-in-plain-english.html#breadcrumb"
       },
-      "datePublished": "2026-09-28"
+      "datePublished": "2026-09-28",
+      "dateModified": "2026-12-17"
     },
     {
       "@type": "Person",
@@ -211,8 +214,8 @@
       <div class="nav-group">
         <a href="../how-it-works.html" tabindex="0" data-t="open" onclick="if(innerWidth<=1080){event.preventDefault();this.parentNode.classList.toggle(this.dataset.t)}">How it works</a>
         <div class="nav-pop">
-          <a class="np-ic" href="../index.html#platform"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
-          <a class="np-ic" href="../how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">A layer, not a migration</span></a>
+          <a class="np-ic" href="../platform.html"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
+          <a class="np-ic" href="../how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">From first connection to training</span></a>
         </div>
       </div>
       <div class="nav-group">
@@ -239,15 +242,15 @@
         </div>
       </div>
       <a href="../about.html">About</a>
-      <a href="https://app.quarri.ai/signup" class="nav-login">Sign in</a>
-      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Start free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="../book-a-demo.html">Request a demo <span class="arw" aria-hidden="true">&rarr;</span></a></span>
+      <a href="https://app.quarri.ai/login" class="nav-login">Sign in</a>
+      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Try Quarri free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="../book-a-demo.html">Book a call <span class="arw" aria-hidden="true">&rarr;</span></a></span>
     </nav>
   </div>
 </header>
 
 <div role="img" aria-label="Aerial view of bright green conifers around a small forest clearing" class="art-hero" style="background-image:url('../images/opt/forest-clearing-aerial.webp')">
   <div class="in">
-    <span class="meta">Maps and GIS &middot; 28 Sep 2026</span>
+    <span class="meta">Maps and GIS &middot; 28 Sep 2026 &middot; Updated Dec 2026</span>
     <h1>Can you ask a map questions in plain English?</h1>
     <p class="byline">Theo Leslie &middot; 4 min read</p>
   </div>
@@ -257,8 +260,8 @@
   <a class="art-back" href="maps-and-gis.html">&larr; Maps and GIS</a>
 
   <p class="standfirst">Yes, if the layers are clean and the words are defined. Consumer maps now take plain questions about places. Asking a business's own map layers for analysis, such as <em>which stands near the road were recently harvested</em>, is harder for two reasons. The layers have to be clean: consistent projections and sound geometry. And the question's words have to mean something fixed. Near might be 200 metres or two kilometres, and recently might mean this year or the last five. An AI answering has to choose, and nothing in the map it returns shows which choice it made. Plain-language map questions work when a business has fixed both the layers and the words.</p>
-  <h2>What the usual answer says</h2>
-  <p>The pages that rank for this question are about consumer maps. <a href="https://support.google.com/maps/answer/16842041?hl=en&amp;co=GENIE.Platform%3DDesktop" target="_blank" rel="noopener">Google's help page</a> says users "can get recommendations and answers from Ask Maps". That is a different task: finding places, not measuring a business's own stands, roads and harvests. Descriptions of natural-language GIS for business make a similar promise: anyone can ask a map a question and get an answer instantly. They leave out what happens to the parts of the question the words don't pin down.</p>
+  <h2>Consumer maps and business maps</h2>
+  <p>Most pages on this question are about consumer maps. <a href="https://support.google.com/maps/answer/16842041?hl=en&amp;co=GENIE.Platform%3DDesktop" target="_blank" rel="noopener">Google's help page</a> says users "can get recommendations and answers from Ask Maps". That tool finds places. It doesn't measure a business's own stands, roads and harvests. Descriptions of natural-language GIS for business make a similar promise: anyone can ask a map a question and get an answer instantly. They leave out what happens to the parts of the question the words don't pin down.</p>
   <figure class="art-fig">
   <svg viewBox="0 0 720 340" role="img" aria-label="A table of four spatial words a forest business uses, near a road, adjacent stand, along a stream and recently harvested, with what each needs and a definition a business might write">
     <defs><marker id="ah-035" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#888888"/></marker><marker id="ac-035" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#da7756"/></marker></defs>
@@ -300,14 +303,14 @@
   <h2>What the benchmarks show</h2>
   <p>GISAgentBench, <a href="https://arxiv.org/abs/2608.01645" target="_blank" rel="noopener">a preprint from August 2026</a> by Abhinav Pothuri and colleagues, built its tasks from practitioners' real questions and scored agents against exact outputs. Its full text names the language problem directly: "practitioner requests are often underspecified, leaving the intended spatial predicate, measurement unit, or attribute schema to be inferred". Its example is a request for features inside a boundary, which "does not say whether features touching that boundary should be retained". The consequence is the dangerous part: <a href="https://arxiv.org/html/2608.01645" target="_blank" rel="noopener">such requests</a> "produce syntactically valid but semantically wrong outputs rather than failed calls, so they cost accuracy without raising the error rate".</p>
   <p>The same paper ranks the damage, and the data mattered more. Tasks involving geometry and topology errors or mismatched coordinate systems scored worst, and ambiguous wording and unit mismatches cost less. A vocabulary helps, and clean layers come first.</p>
-  <p>An earlier benchmark shows why valid-looking output reassures. GeoAnalystBench, published by Qianheng Zhang and colleagues <a href="https://arxiv.org/abs/2509.05881" target="_blank" rel="noopener">in Transactions in GIS in 2025</a>, set models 50 code-generation tasks from real geospatial problems. One commercial model produced valid workflows 95% of the time, while a small open model managed 48.5%. The hardest tasks for every model were those "requiring deeper spatial reasoning, such as spatial relationship detection or optimal site selection". A valid workflow is not a correct answer.</p>
-  <h2>Where the words go wrong</h2>
+  <p>An earlier benchmark shows why valid-looking output reassures. GeoAnalystBench, published by Qianheng Zhang and colleagues <a href="https://arxiv.org/abs/2509.05881" target="_blank" rel="noopener">in Transactions in GIS in 2025</a>, set models 50 code-generation tasks from real geospatial problems. One commercial model produced valid workflows 95% of the time, while a small open model managed 48.5%. The hardest tasks for every model were those "requiring deeper spatial reasoning, such as spatial relationship detection or optimal site selection". A workflow can run without errors and still give the wrong answer.</p>
+  <h2>Spatial words that need a definition</h2>
   <p>Spatial words carry numbers and rules that plain English omits. <em>Near</em> needs a distance and a point to measure from. <em>Adjacent</em> needs a rule: sharing a boundary, or within some gap. <em>Along</em> a stream needs a buffer width and, often, a regulation behind it. <em>Recently harvested</em> needs a date range and a source, such as the harvest plan, the scale records or the satellite. Each choice changes the answer, and the map looks equally convincing whichever was made.</p>
   <p>This is the spatial version of the problem that business definitions solve for ordinary data. A margin question needs a written definition of margin, and a map question needs a written definition of near.</p>
   <h2>A spatial vocabulary</h2>
-  <p>Write down the spatial words the business actually uses, and define each one in a line: the distance, the layer measured from, the rule. Near a road might be within 300 metres of the road centreline layer. An adjacent stand might be one that shares a boundary. Along a stream might mean within the riparian buffer set by the applicable rules. Then require the AI to state, with every answer, which definitions it applied, so a forester can judge the answer quickly. In our experience the list is short, and it is worth having without AI, because it settles arguments between people who use the same word differently.</p>
+  <p>Write down the spatial words the business actually uses, and define each one in a line: the distance, the layer measured from, the rule. Near a road might be within 300 metres of the road centreline layer. An adjacent stand might be one that shares a boundary. Along a stream might mean within the riparian buffer set by the applicable rules. Then require the AI to state, with every answer, which definitions it applied, so a forester can judge the answer quickly. In our experience the list is short, and useful even without AI, because it settles arguments between people who use the same word differently.</p>
   <p>Quarri's own work on map questions is in design, not delivered, and this piece describes the general approach, not a product.</p>
-  <h2>When it doesn't apply</h2>
+  <h2>Questions without spatial terms</h2>
   <p>Questions without spatial terms, such as the area of a named stand, need no spatial vocabulary. Exploratory questions, where a rough first map is enough to decide where to look, can accept the AI's defaults. And where definitions are set by regulation, such as buffer widths along watercourses, the vocabulary should quote the rule rather than restate it.</p>
   <p><a href="../forest-management.html">Quarri for forest management</a> is built around how a forest operation runs, from the cruise to the settled account.</p>
 
@@ -315,7 +318,7 @@
 
   <div class="art-sources">
     <h2>Sources</h2>
-    <ol><li>Google Maps Help, "Ask questions in Google Maps": <a href="https://support.google.com/maps/answer/16842041?hl=en&amp;co=GENIE.Platform%3DDesktop" target="_blank" rel="noopener">support.google.com</a></li><li>Zhang et al., "GeoAnalystBench: A GeoAI benchmark for assessing large language models for spatial analysis workflow and code generation", Transactions in GIS, 2025 (arXiv 2509.05881): <a href="https://arxiv.org/abs/2509.05881" target="_blank" rel="noopener">arxiv.org</a></li><li>Pothuri, Jiang, Xu and Yang, "GISAgentBench: A Practitioner-Sourced Benchmark for Evaluating LLM Agents on GIS Tasks", arXiv preprint 2608.01645, 3 August 2026 (full text: <a href="https://arxiv.org/html/2608.01645):" target="_blank" rel="noopener">arxiv.org</a> <a href="https://arxiv.org/abs/2608.01645" target="_blank" rel="noopener">arxiv.org</a></li></ol>
+    <ol><li>Google Maps Help, "Ask questions in Google Maps": <a href="https://support.google.com/maps/answer/16842041?hl=en&amp;co=GENIE.Platform%3DDesktop" target="_blank" rel="noopener">support.google.com</a></li><li>Zhang et al., "GeoAnalystBench: A GeoAI benchmark for assessing large language models for spatial analysis workflow and code generation", Transactions in GIS, 2025 (arXiv 2509.05881): <a href="https://arxiv.org/abs/2509.05881" target="_blank" rel="noopener">arxiv.org</a></li><li>Pothuri, Jiang, Xu and Yang, "GISAgentBench: A Practitioner-Sourced Benchmark for Evaluating LLM Agents on GIS Tasks", arXiv preprint 2608.01645, 3 August 2026 (full text: <a href="https://arxiv.org/html/2608.01645" target="_blank" rel="noopener">arxiv.org</a> <a href="https://arxiv.org/abs/2608.01645" target="_blank" rel="noopener">arxiv.org</a></li></ol>
   </div>
 
   <p class="art-about">Quarri is an AI-native data platform for the timber supply chain. It connects buying, production, sales and inventory for forest management, sawmill, wood products and pulp, paper and packaging operators.</p>
@@ -337,8 +340,8 @@
 <section class="on-dark cta cta-forest" style="background-image:url('../images/opt/pexels-nc-farm-bureau-mark-12278574.webp')">
   <div class="container">
     <h2 class="display reveal">See it on <span class="coral">your own data.</span></h2>
-    <p class="lead reveal d1">Live in two weeks, on the systems you already run.</p>
-    <div class="hero-cta reveal d2"><a href="../book-a-demo.html" class="btn btn-primary">Request a demo <span class="arw">&rarr;</span></a></div>
+    <p class="lead reveal d1">Quarri live on your ERP within 30 days.</p>
+    <div class="hero-cta reveal d2"><a href="../book-a-demo.html" class="btn btn-primary">Book a call <span class="arw">&rarr;</span></a></div>
   </div>
 </section>
 
@@ -352,9 +355,10 @@
       <div>
         <h4>Platform</h4>
         <ul>
-          <li><a href="../index.html#platform">Modules</a></li>
+          <li><a href="../platform.html">Quarri Platform</a></li>
           <li><a href="../how-it-works.html">How We Work</a></li>
           <li><a href="../security.html">Security</a></li>
+          <li><a href="../pricing.html">Pricing</a></li>
         </ul>
       </div>
       <div>
@@ -363,17 +367,24 @@
           <li><a href="../forest-management.html">Forest Management</a></li>
           <li><a href="../sawmills.html">Sawmills</a></li>
           <li><a href="../wood-products.html">Wood Products</a></li>
+          <li><a href="../pulp-paper-packaging.html">Pulp, Paper &amp; Packaging</a></li>
+          <li><a href="../finance-and-strategy-teams.html">Finance &amp; Strategy</a></li>
+          <li><a href="../operations-teams.html">Operations</a></li>
         </ul>
       </div>
       <div>
         <h4>Company</h4>
         <ul>
           <li><a href="../about.html">About</a></li>
+          <li><a href="../case-studies.html">Case studies</a></li>
           <li><a href="../insights.html">Insights</a></li>
-          <li><a href="../pricing.html">Pricing</a></li>
           <li><a href="../faq.html">FAQ</a></li>
-          <li><a href="../book-a-demo.html">Request a demo</a></li>
-          <li><a href="https://app.quarri.ai/signup">Start free</a></li>
+          <li><a href="../support.html">Support</a></li>
+          <li><a href="../book-a-demo.html">Book a call</a></li>
+          <li><a href="https://app.quarri.ai/signup">Try Quarri free</a></li>
+          <li><a href="../privacy.html">Privacy</a></li>
+          <li><a href="../terms.html">Terms</a></li>
+          <li><a href="../free-tier-terms.html">Free tier terms</a></li>
           <li><a href="https://www.linkedin.com/company/quarri" rel="me noopener" target="_blank">LinkedIn</a></li>
         </ul>
       </div>
@@ -396,7 +407,7 @@
   } else { els.forEach(function(e){e.classList.add('in')}); }
 })();
 </script>
-<script src="../assets/consent.js?v=153" defer></script>
-<script src="../assets/blueprint.js?v=153" defer></script>
+<script src="../assets/consent.js?v=245" defer></script>
+<script src="../assets/blueprint.js?v=245" defer></script>
 </body>
 </html>

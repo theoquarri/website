@@ -35,8 +35,9 @@
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap"></noscript>
-<link rel="stylesheet" href="../styles.css?v=153">
-<link rel="stylesheet" href="../components.css?v=153">
+<link rel="stylesheet" href="../styles.css?v=245">
+<link rel="stylesheet" href="../components.css?v=245">
+<meta name="quarri-modified" content="2026-12-17">
 <meta name="quarri-corpus" content="article">
 <meta name="quarri-section" content="Research through a data lens">
 <meta name="quarri-section-url" content="https://quarri.ai/insights/research-through-a-data-lens.html">
@@ -46,6 +47,7 @@
 <meta name="quarri-hero" content="https://quarri.ai/images/opt/lumber-pack-yard.webp">
 <meta name="quarri-hero-alt" content="A yard of banded lumber packs under overcast light">
 <link rel="preload" as="image" href="../images/opt/lumber-pack-yard.webp" fetchpriority="high">
+<script src="../assets/slide.js?v=245"></script>
 
 <script type="application/ld+json" id="quarri-schema">
 {
@@ -155,7 +157,8 @@
       "breadcrumb": {
         "@id": "https://quarri.ai/insights/does-machine-learning-forecast-lumber-prices-better-than-the-market.html#breadcrumb"
       },
-      "datePublished": "2026-09-28"
+      "datePublished": "2026-09-28",
+      "dateModified": "2026-12-17"
     },
     {
       "@type": "Person",
@@ -211,8 +214,8 @@
       <div class="nav-group">
         <a href="../how-it-works.html" tabindex="0" data-t="open" onclick="if(innerWidth<=1080){event.preventDefault();this.parentNode.classList.toggle(this.dataset.t)}">How it works</a>
         <div class="nav-pop">
-          <a class="np-ic" href="../index.html#platform"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
-          <a class="np-ic" href="../how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">A layer, not a migration</span></a>
+          <a class="np-ic" href="../platform.html"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
+          <a class="np-ic" href="../how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">From first connection to training</span></a>
         </div>
       </div>
       <div class="nav-group">
@@ -239,15 +242,15 @@
         </div>
       </div>
       <a href="../about.html">About</a>
-      <a href="https://app.quarri.ai/signup" class="nav-login">Sign in</a>
-      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Start free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="../book-a-demo.html">Request a demo <span class="arw" aria-hidden="true">&rarr;</span></a></span>
+      <a href="https://app.quarri.ai/login" class="nav-login">Sign in</a>
+      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Try Quarri free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="../book-a-demo.html">Book a call <span class="arw" aria-hidden="true">&rarr;</span></a></span>
     </nav>
   </div>
 </header>
 
 <div role="img" aria-label="A yard of banded lumber packs under overcast light" class="art-hero" style="background-image:url('../images/opt/lumber-pack-yard.webp')">
   <div class="in">
-    <span class="meta">Research through a data lens &middot; 28 Sep 2026</span>
+    <span class="meta">Research through a data lens &middot; 28 Sep 2026 &middot; Updated Dec 2026</span>
     <h1>Does machine learning forecast lumber prices better than the market?</h1>
     <p class="byline">Theo Leslie &middot; 4 min read</p>
   </div>
@@ -258,8 +261,8 @@
 
   <p class="standfirst">The four recent studies we read don't say, at least in their abstracts, because none compares its models with the market. A 2026 study forecast daily lumber prices with Gaussian process regression and reported a relative root mean square error of 3.32% over two years out of sample. A 2023 study of roundwood prices found a neural network "far superior" to classical models on price changes and levels, though error measures varied by species. A 2022 study found deep learning beat other machine learning on lumber futures. None of the four abstracts reports how the models did against the forecast that tomorrow's price equals today's, or against the futures price.</p>
   <p>Source: Jin and Xu, "Machine learning lumber price forecasts", International Journal of Financial Engineering, published 5 January 2026. Read from its <a href="https://doi.org/10.1142/S2424786326500039" target="_blank" rel="noopener">abstract</a>; the full text is behind a paywall, and it may contain benchmarks the abstract omits.</p>
-  <h2>What the usual answer says</h2>
-  <p>The top results are the lumber futures nowcasting study, a 2021 neural network study and the 2026 paper. The usual answer is that machine learning forecasts lumber prices with low error and often beats traditional methods. Individual papers do report that. Beating a traditional model is a different claim from beating the market.</p>
+  <h2>Accuracy claims for price models</h2>
+  <p>Most articles say that machine learning forecasts lumber prices with low error and often beats traditional methods. Individual papers do report that. The studies below don't test whether a model beats the market.</p>
   <figure class="art-fig">
   <svg viewBox="0 0 720 300" role="img" aria-label="The model's reported error of 3.32% beside two benchmark errors that the abstract does not report">
     <defs><marker id="ah-153" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#888888"/></marker><marker id="ahc-153" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#da7756"/></marker></defs>
@@ -289,12 +292,12 @@
   <p>Jin and Xu used "the lumber price that is released every day", from "January 2, 2014 to April 30, 2024". Their abstract doesn't say whether that is a futures or a cash price series. They tested from "April 15, 2022 to April 30, 2024". Their result: "the relative root mean square error for the price of lumber was 3.3216%". They call the estimates "reasonably accurate".</p>
   <p>The <a href="https://doi.org/10.3390/f14020177" target="_blank" rel="noopener">2023 roundwood study</a> by Kożuch, Cywicka and Adamowicz compared neural networks with classical models on quarterly prices from 2005 to 2021. Its headline is clear. "MLP was found to be far superior to other models in terms of forecasting price changes and levels." Classical models "had a tendency to smooth price trends and produce forecasts biased toward average values". But "Ex-post error-based measures of prediction accuracy revealed a complex picture". Exponential smoothing did best for one species and other classical models for another.</p>
   <p>He, Li, Via and Zhang's <a href="https://doi.org/10.13073/fpj-d-21-00061" target="_blank" rel="noopener">2022 study</a> used internet search data to nowcast lumber futures. It found that "deep learning models can better capture trends and provide more accurate predictions than machine learning models". A <a href="https://doi.org/10.3390/f12040428" target="_blank" rel="noopener">2021 study</a> used a recurrent network on lumber prices through two recessions. It reported that the network "was able to capture the trend for both recession periods with a remarkably low degree of error".</p>
-  <h2>Reading it through a data lens</h2>
+  <h2>Two forecasts a price model has to beat</h2>
   <p>In our view, a price model has two easy rivals. One is the forecast that tomorrow's price equals today's. The other, for any horizon beyond a day, is the futures price, if the series being forecast isn't itself a futures price. A model earns trust by beating both over the same test period. All four studies compare models with models, which says which model is best among those tried, not whether any of them adds to what the price already shows.</p>
   <p>The test window matters too. A low error over one stretch of prices may not survive a sudden spike. The 2021 study's choice of two recessions is a useful exception. So is the 2023 study's finding that the best method changed from one species to the next. A buyer comparing models across products should expect the same, and test each product's series separately rather than trusting one headline figure.</p>
-  <h2>A worked check</h2>
+  <h2>Example: testing a vendor's price model</h2>
   <p>Say a dealer wants to test a vendor's lumber price model over the last two years. It computes three errors for next-week forecasts: the model's, a no-change forecast's, and the nearest futures price's. If the model beats both, it has earned a trial. If it beats the no-change forecast but not futures, the market already knew what the model knows. If it beats neither, the low headline error came from the series, not the model.</p>
-  <h2>What we cannot take from it</h2>
+  <h2>What these abstracts don't show</h2>
   <p>We read abstracts, so the papers may report benchmarks we can't see. The 2023 study covers roundwood, not lumber. None of the studies measures whether traders or mills using the models did better.</p>
   <p><a href="../finance-and-strategy-teams.html">Quarri for finance and strategy teams</a> is built for the people who close the month, explain the margin and answer the board.</p>
 
@@ -324,8 +327,8 @@
 <section class="on-dark cta cta-forest" style="background-image:url('../images/opt/pexels-nc-farm-bureau-mark-12278574.webp')">
   <div class="container">
     <h2 class="display reveal">See it on <span class="coral">your own data.</span></h2>
-    <p class="lead reveal d1">Live in two weeks, on the systems you already run.</p>
-    <div class="hero-cta reveal d2"><a href="../book-a-demo.html" class="btn btn-primary">Request a demo <span class="arw">&rarr;</span></a></div>
+    <p class="lead reveal d1">Quarri live on your ERP within 30 days.</p>
+    <div class="hero-cta reveal d2"><a href="../book-a-demo.html" class="btn btn-primary">Book a call <span class="arw">&rarr;</span></a></div>
   </div>
 </section>
 
@@ -339,9 +342,10 @@
       <div>
         <h4>Platform</h4>
         <ul>
-          <li><a href="../index.html#platform">Modules</a></li>
+          <li><a href="../platform.html">Quarri Platform</a></li>
           <li><a href="../how-it-works.html">How We Work</a></li>
           <li><a href="../security.html">Security</a></li>
+          <li><a href="../pricing.html">Pricing</a></li>
         </ul>
       </div>
       <div>
@@ -350,17 +354,24 @@
           <li><a href="../forest-management.html">Forest Management</a></li>
           <li><a href="../sawmills.html">Sawmills</a></li>
           <li><a href="../wood-products.html">Wood Products</a></li>
+          <li><a href="../pulp-paper-packaging.html">Pulp, Paper &amp; Packaging</a></li>
+          <li><a href="../finance-and-strategy-teams.html">Finance &amp; Strategy</a></li>
+          <li><a href="../operations-teams.html">Operations</a></li>
         </ul>
       </div>
       <div>
         <h4>Company</h4>
         <ul>
           <li><a href="../about.html">About</a></li>
+          <li><a href="../case-studies.html">Case studies</a></li>
           <li><a href="../insights.html">Insights</a></li>
-          <li><a href="../pricing.html">Pricing</a></li>
           <li><a href="../faq.html">FAQ</a></li>
-          <li><a href="../book-a-demo.html">Request a demo</a></li>
-          <li><a href="https://app.quarri.ai/signup">Start free</a></li>
+          <li><a href="../support.html">Support</a></li>
+          <li><a href="../book-a-demo.html">Book a call</a></li>
+          <li><a href="https://app.quarri.ai/signup">Try Quarri free</a></li>
+          <li><a href="../privacy.html">Privacy</a></li>
+          <li><a href="../terms.html">Terms</a></li>
+          <li><a href="../free-tier-terms.html">Free tier terms</a></li>
           <li><a href="https://www.linkedin.com/company/quarri" rel="me noopener" target="_blank">LinkedIn</a></li>
         </ul>
       </div>
@@ -383,7 +394,7 @@
   } else { els.forEach(function(e){e.classList.add('in')}); }
 })();
 </script>
-<script src="../assets/consent.js?v=153" defer></script>
-<script src="../assets/blueprint.js?v=153" defer></script>
+<script src="../assets/consent.js?v=245" defer></script>
+<script src="../assets/blueprint.js?v=245" defer></script>
 </body>
 </html>

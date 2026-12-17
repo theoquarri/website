@@ -35,8 +35,9 @@
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap"></noscript>
-<link rel="stylesheet" href="../styles.css?v=153">
-<link rel="stylesheet" href="../components.css?v=153">
+<link rel="stylesheet" href="../styles.css?v=245">
+<link rel="stylesheet" href="../components.css?v=245">
+<meta name="quarri-modified" content="2026-12-17">
 <meta name="quarri-corpus" content="article">
 <meta name="quarri-section" content="Maps and GIS">
 <meta name="quarri-section-url" content="https://quarri.ai/insights/maps-and-gis.html">
@@ -46,6 +47,7 @@
 <meta name="quarri-hero" content="https://quarri.ai/images/opt/ring-binders-paperwork.webp">
 <meta name="quarri-hero-alt" content="Overfull ring binders of printed paperwork stacked on a desk">
 <link rel="preload" as="image" href="../images/opt/ring-binders-paperwork.webp" fetchpriority="high">
+<script src="../assets/slide.js?v=245"></script>
 
 <script type="application/ld+json" id="quarri-schema">
 {
@@ -155,7 +157,8 @@
       "breadcrumb": {
         "@id": "https://quarri.ai/insights/how-do-you-connect-harvest-plans-contracts-and-remaining-volume-on-a-map.html#breadcrumb"
       },
-      "datePublished": "2026-09-28"
+      "datePublished": "2026-09-28",
+      "dateModified": "2026-12-17"
     },
     {
       "@type": "Person",
@@ -211,8 +214,8 @@
       <div class="nav-group">
         <a href="../how-it-works.html" tabindex="0" data-t="open" onclick="if(innerWidth<=1080){event.preventDefault();this.parentNode.classList.toggle(this.dataset.t)}">How it works</a>
         <div class="nav-pop">
-          <a class="np-ic" href="../index.html#platform"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
-          <a class="np-ic" href="../how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">A layer, not a migration</span></a>
+          <a class="np-ic" href="../platform.html"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
+          <a class="np-ic" href="../how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">From first connection to training</span></a>
         </div>
       </div>
       <div class="nav-group">
@@ -239,15 +242,15 @@
         </div>
       </div>
       <a href="../about.html">About</a>
-      <a href="https://app.quarri.ai/signup" class="nav-login">Sign in</a>
-      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Start free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="../book-a-demo.html">Request a demo <span class="arw" aria-hidden="true">&rarr;</span></a></span>
+      <a href="https://app.quarri.ai/login" class="nav-login">Sign in</a>
+      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Try Quarri free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="../book-a-demo.html">Book a call <span class="arw" aria-hidden="true">&rarr;</span></a></span>
     </nav>
   </div>
 </header>
 
 <div role="img" aria-label="Overfull ring binders of printed paperwork stacked on a desk" class="art-hero" style="background-image:url('../images/opt/ring-binders-paperwork.webp')">
   <div class="in">
-    <span class="meta">Maps and GIS &middot; 28 Sep 2026</span>
+    <span class="meta">Maps and GIS &middot; 28 Sep 2026 &middot; Updated Dec 2026</span>
     <h1>How do you connect harvest plans, contracts and remaining volume on a map?</h1>
     <p class="byline">Theo Leslie &middot; 4 min read</p>
   </div>
@@ -257,8 +260,8 @@
   <a class="art-back" href="maps-and-gis.html">&larr; Maps and GIS</a>
 
   <p class="standfirst">Give each contract the sale area or harvest unit it covers, as a shape on the map. Give each scale ticket or load record the contract it belongs to. Then remaining volume for each area is the appraised or cruised volume less the scaled removals to date. The map is the easy part. The harder part is that this subtracts a measurement from an estimate, so the result needs showing as an estimate, with the history of how past estimates compared with what the scale found.</p>
-  <h2>What the usual answer says</h2>
-  <p>Nothing that ranks for this question answers it: the top results are farm software help pages, video game forums and contract definitions. The common vendor pitch elsewhere promises real-time visibility, with harvest plans, contracts and standing volume on one map and progress updated as loads come in. That is achievable once the keys exist. It presents remaining volume as a measured quantity, and it is not one.</p>
+  <h2>Remaining volume as vendors describe it</h2>
+  <p>Vendors promise real-time visibility, with harvest plans, contracts and standing volume on one map and progress updated as loads come in. That is achievable once the keys exist, but remaining volume is an estimate, and the pitch presents it as measured.</p>
   <figure class="art-fig">
   <svg viewBox="0 0 720 300" role="img" aria-label="One sale area's appraised volume split into measured removals to date and an estimated remainder shown as a range, beside the scaled to appraised ratio from closed sales">
     <defs><marker id="ah-041" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#888888"/></marker><marker id="ahc-041" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#da7756"/></marker></defs>
@@ -292,7 +295,7 @@
   </svg>
   <figcaption>Remaining volume subtracts a measurement from an estimate, so it is shown as a range. The ratio from closed sales says which way the estimate has tended to miss. Bar and range are schematic, not to scale; cruise error can run either way. Diagram: Quarri.</figcaption>
 </figure>
-  <h2>Two kinds of number</h2>
+  <h2>Appraised volume and scaled volume</h2>
   <p>On scale sales, the removal side is measured load by load. The starting side is estimated, from a cruise, an appraisal or a LiDAR model. The gap between the two is large enough to matter. In a <a href="https://academic.oup.com/forestscience/article/70/3/228/7637489" target="_blank" rel="noopener">2024 study in Forest Science</a>, Aaron Sparks and colleagues followed three LiDAR inventories of a single stand through to the mill, and found they accounted for 71% to 99% of the merchantable volume scaled there. A <a href="https://doi.org/10.3390/f16050784" target="_blank" rel="noopener">2025 study</a> by the same group, comparing inventories of several stands with logs scaled at the mill, found cruise volume estimates between −16% and 6% of scaled volume. Remaining volume inherits the whole estimate error, and it grows as a share of what is left as the sale proceeds.</p>
   <p>On some sales, the measurement never reaches the owner. A <a href="https://www.lccmr.mn.gov/projects/2013/finals/2013_03i.pdf" target="_blank" rel="noopener">2016 study of public timber sale programmes</a>, led by Charles Blinn, compared payment by scale with lump-sum sales on appraised volume. Under scale payment, it says, "the seller tracks harvested volume using scale tickets which require administrative time to process." Under lump sum, some managers "do not always receive accurate information on how much was ultimately removed from the lot." Participants also listed a benefit of scale sales that matters for any map of remaining volume: "Timber cruisers receive feedback on accuracy".</p>
   <h2>How to connect them</h2>
@@ -302,9 +305,9 @@
   <p>Harvest plans join the same way. A planned unit carries the identifier it will keep when a contract is let on it, so plan, contract and tickets share one key from the start. Keep a record of which old unit identifiers became which new ones, or the plan's volume and the contract's volume will never line up.</p>
   <p>On the map itself, shade each sale area by the share of appraised volume removed, and show remaining volume as a range rather than a single figure, using the history of closed sales.</p>
   <h2>What AI adds</h2>
-  <p>The keys are often the missing piece, because contracts and tickets arrive as paper or PDFs. AI can read them into records and match tickets to contracts, and title 68 looks at how well it reads handwritten tickets. What AI cannot do is make an appraisal more accurate after the fact. It can make the cruise-to-scale history complete enough to use.</p>
+  <p>The keys are often the missing piece, because contracts and tickets arrive as paper or PDFs. AI can read them into records and match tickets to contracts, and our article on <a href="can-ai-read-handwritten-trip-tickets-and-scale-slips.html">handwritten trip tickets</a> looks at how well it reads them. AI can't make an appraisal more accurate after the fact. It can make the cruise-to-scale history complete enough to use.</p>
   <p>Quarri's own map features are in design, not delivered. This piece describes the approach in general.</p>
-  <h2>When it doesn't apply</h2>
+  <h2>Sales that don't need a remaining-volume figure</h2>
   <p>Sales paid entirely by scale, where the buyer's obligation ends when the wood is cut, may not need a remaining-volume figure at all. Very small programmes with a few sales a year can keep the reconciliation in a table. Scale sales also settle the money on the measurement, and lump-sum sales pass the volume risk to the buyer, so for many owners remaining volume is a planning figure more than a financial one. And the 2016 study covered public programmes in one region.</p>
   <p><a href="../forest-management.html">Quarri for forest management</a> is built around how a forest operation runs, from the cruise to the settled account.</p>
 
@@ -334,8 +337,8 @@
 <section class="on-dark cta cta-forest" style="background-image:url('../images/opt/pexels-nc-farm-bureau-mark-12278574.webp')">
   <div class="container">
     <h2 class="display reveal">See it on <span class="coral">your own data.</span></h2>
-    <p class="lead reveal d1">Live in two weeks, on the systems you already run.</p>
-    <div class="hero-cta reveal d2"><a href="../book-a-demo.html" class="btn btn-primary">Request a demo <span class="arw">&rarr;</span></a></div>
+    <p class="lead reveal d1">Quarri live on your ERP within 30 days.</p>
+    <div class="hero-cta reveal d2"><a href="../book-a-demo.html" class="btn btn-primary">Book a call <span class="arw">&rarr;</span></a></div>
   </div>
 </section>
 
@@ -349,9 +352,10 @@
       <div>
         <h4>Platform</h4>
         <ul>
-          <li><a href="../index.html#platform">Modules</a></li>
+          <li><a href="../platform.html">Quarri Platform</a></li>
           <li><a href="../how-it-works.html">How We Work</a></li>
           <li><a href="../security.html">Security</a></li>
+          <li><a href="../pricing.html">Pricing</a></li>
         </ul>
       </div>
       <div>
@@ -360,17 +364,24 @@
           <li><a href="../forest-management.html">Forest Management</a></li>
           <li><a href="../sawmills.html">Sawmills</a></li>
           <li><a href="../wood-products.html">Wood Products</a></li>
+          <li><a href="../pulp-paper-packaging.html">Pulp, Paper &amp; Packaging</a></li>
+          <li><a href="../finance-and-strategy-teams.html">Finance &amp; Strategy</a></li>
+          <li><a href="../operations-teams.html">Operations</a></li>
         </ul>
       </div>
       <div>
         <h4>Company</h4>
         <ul>
           <li><a href="../about.html">About</a></li>
+          <li><a href="../case-studies.html">Case studies</a></li>
           <li><a href="../insights.html">Insights</a></li>
-          <li><a href="../pricing.html">Pricing</a></li>
           <li><a href="../faq.html">FAQ</a></li>
-          <li><a href="../book-a-demo.html">Request a demo</a></li>
-          <li><a href="https://app.quarri.ai/signup">Start free</a></li>
+          <li><a href="../support.html">Support</a></li>
+          <li><a href="../book-a-demo.html">Book a call</a></li>
+          <li><a href="https://app.quarri.ai/signup">Try Quarri free</a></li>
+          <li><a href="../privacy.html">Privacy</a></li>
+          <li><a href="../terms.html">Terms</a></li>
+          <li><a href="../free-tier-terms.html">Free tier terms</a></li>
           <li><a href="https://www.linkedin.com/company/quarri" rel="me noopener" target="_blank">LinkedIn</a></li>
         </ul>
       </div>
@@ -393,7 +404,7 @@
   } else { els.forEach(function(e){e.classList.add('in')}); }
 })();
 </script>
-<script src="../assets/consent.js?v=153" defer></script>
-<script src="../assets/blueprint.js?v=153" defer></script>
+<script src="../assets/consent.js?v=245" defer></script>
+<script src="../assets/blueprint.js?v=245" defer></script>
 </body>
 </html>

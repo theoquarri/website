@@ -35,8 +35,9 @@
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap"></noscript>
-<link rel="stylesheet" href="../styles.css?v=153">
-<link rel="stylesheet" href="../components.css?v=153">
+<link rel="stylesheet" href="../styles.css?v=245">
+<link rel="stylesheet" href="../components.css?v=245">
+<meta name="quarri-modified" content="2026-12-17">
 <meta name="quarri-corpus" content="article">
 <meta name="quarri-section" content="Software and systems">
 <meta name="quarri-section-url" content="https://quarri.ai/insights/software-and-systems.html">
@@ -46,6 +47,7 @@
 <meta name="quarri-hero" content="https://quarri.ai/images/opt/stamped-lumber-ends.webp">
 <meta name="quarri-hero-alt" content="Close view of stacked lumber with ink-stamped board ends">
 <link rel="preload" as="image" href="../images/opt/stamped-lumber-ends.webp" fetchpriority="high">
+<script src="../assets/slide.js?v=245"></script>
 
 <script type="application/ld+json" id="quarri-schema">
 {
@@ -155,7 +157,8 @@
       "breadcrumb": {
         "@id": "https://quarri.ai/insights/should-a-forest-products-company-build-its-own-data-platform-or-buy-one.html#breadcrumb"
       },
-      "datePublished": "2026-09-28"
+      "datePublished": "2026-09-28",
+      "dateModified": "2026-12-17"
     },
     {
       "@type": "Person",
@@ -211,8 +214,8 @@
       <div class="nav-group">
         <a href="../how-it-works.html" tabindex="0" data-t="open" onclick="if(innerWidth<=1080){event.preventDefault();this.parentNode.classList.toggle(this.dataset.t)}">How it works</a>
         <div class="nav-pop">
-          <a class="np-ic" href="../index.html#platform"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
-          <a class="np-ic" href="../how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">A layer, not a migration</span></a>
+          <a class="np-ic" href="../platform.html"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
+          <a class="np-ic" href="../how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">From first connection to training</span></a>
         </div>
       </div>
       <div class="nav-group">
@@ -239,26 +242,26 @@
         </div>
       </div>
       <a href="../about.html">About</a>
-      <a href="https://app.quarri.ai/signup" class="nav-login">Sign in</a>
-      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Start free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="../book-a-demo.html">Request a demo <span class="arw" aria-hidden="true">&rarr;</span></a></span>
+      <a href="https://app.quarri.ai/login" class="nav-login">Sign in</a>
+      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Try Quarri free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="../book-a-demo.html">Book a call <span class="arw" aria-hidden="true">&rarr;</span></a></span>
     </nav>
   </div>
 </header>
 
 <div role="img" aria-label="Close view of stacked lumber with ink-stamped board ends" class="art-hero" style="background-image:url('../images/opt/stamped-lumber-ends.webp')">
   <div class="in">
-    <span class="meta">Software and systems &middot; 28 Sep 2026</span>
+    <span class="meta">Software and systems &middot; 28 Sep 2026 &middot; Updated Dec 2026</span>
     <h1>Should a forest products company build its own data platform or buy one?</h1>
-    <p class="byline">Theo Leslie &middot; 4 min read</p>
+    <p class="byline">Theo Leslie &middot; 3 min read</p>
   </div>
 </div>
 
 <article class="article">
   <a class="art-back" href="software-and-systems.html">&larr; Software and systems</a>
 
-  <p class="standfirst">Buy the plumbing; almost everyone does. Storage, compute and connectors to common systems are commodities now. The real decision is about the layer on top: the timber meaning. That means units and conversions, random-length tallies, scale to tally, stand, sale and contract keys, and the rules that reconcile tickets to invoices and inventory to scale. That layer is where a data platform earns its value or fails. The question is who builds it, who owns it, and who will still understand it in three years. Quarri sells a platform, so it has an interest in this answer, and the evidence below points less firmly than vendors tend to say.</p>
-  <h2>What the usual answer says</h2>
-  <p>The pages that rank for this question are software directories and vendor pages, including forestry ERP vendors selling their own systems. None addresses build against buy directly. The general advice elsewhere is familiar: build if you have strong data engineering and unique needs, buy if you want speed and support. It skips the question of what the customisation is and who will keep it working.</p>
+  <p class="standfirst">Buy the plumbing; almost everyone does. Storage, compute and connectors to common systems are commodities now. The main decision is who builds and owns the layer on top: the timber definitions. That means units and conversions, random-length tallies, scale to tally, stand, sale and contract keys, and the rules that reconcile tickets to invoices and inventory to scale. Most of a data platform's value is in that layer. The question is who builds it, who owns it, and who will still understand it in three years. Quarri sells a platform, so it has an interest in this answer, and the evidence below points less firmly than vendors tend to say.</p>
+  <h2>General advice on build or buy</h2>
+  <p>The general advice is to build if you have strong data engineering and unique needs, buy if you want speed and support. It doesn't ask what the customisation is, or who will keep it working.</p>
   <figure class="art-fig">
   <svg viewBox="0 0 720 300" role="img" aria-label="A data platform in two layers: bought plumbing at the bottom and the timber meaning on top, which is the real decision">
     <defs><marker id="ah-054" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#888888"/></marker><marker id="ahc-054" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#da7756"/></marker></defs>
@@ -288,14 +291,14 @@
 </figure>
   <h2>What the evidence says</h2>
   <p>The most-discussed recent evidence comes from AI projects, not data platforms. MIT's Project NANDA, in its <a href="https://cloudelligent.com/wp-content/uploads/2026/02/v0.1_State_of_AI_in_Business_2025_Report.pdf" target="_blank" rel="noopener">2025 report on AI in business</a> by Aditya Challapally and colleagues, reported that in its interviews "external partnerships with learning-capable, customized tools reached deployment ~67% of the time, compared to ~33% for internally built tools". The figures come from 52 organisational interviews and are self-reported. The tools were generative AI tools, and the comparison was with teams that "Build and maintain GenAI tools fully in-house". The authors add that "The correlation between external partnerships and success does not necessarily prove causation." Companies that buy may differ from companies that build in risk appetite and technical capacity.</p>
-  <p>Maintenance is a burden whichever way a company goes. Matillion, which sells data integration software, commissioned a <a href="https://www.matillion.com/news/data-ai-readiness-survey" target="_blank" rel="noopener">survey of 307 data decision-makers</a> in January 2025. It found 64% of organisations reported their data teams spent more than half their time on repetitive or manual tasks, and 70% rated pipeline management as somewhat or extremely complex. The sponsor has an interest in selling automation, and the survey doesn't separate teams that built from teams that bought. It shows that data work is mostly upkeep, which is the point that matters for the timber layer.</p>
-  <h2>Where the value sits</h2>
+  <p>Maintenance is a burden whichever way a company goes. Matillion, which sells data integration software, commissioned a <a href="https://www.matillion.com/news/data-ai-readiness-survey" target="_blank" rel="noopener">survey of 307 data decision-makers</a> in January 2025. It found 64% of organisations reported their data teams spent more than half their time on repetitive or manual tasks, and 70% rated pipeline management as somewhat or extremely complex. The sponsor has an interest in selling automation, and the survey doesn't separate teams that built from teams that bought. It shows that data work is mostly upkeep, and the timber layer needs upkeep too.</p>
+  <h2>Who owns the timber definitions</h2>
   <p>For a timber business, the plumbing is the easy part. A cloud warehouse and connectors to an accounting package are available off the shelf. The hard part is making the data mean the right thing. That means converting board feet, pieces and lineal feet correctly, keeping a tally as a tally, and joining scale tickets to contracts and stands. It means computing overrun by period, and reconciling a haul-rate accrual against what was invoiced.</p>
-  <p>In our experience that knowledge lives in a few people. A platform built in-house encodes it in their code, and it walks out when they do. A platform bought from a general vendor arrives without it. A platform from a timber-specific vendor may arrive with some of it, and that claim can be tested.</p>
-  <p>There is also a case for keeping the timber layer in-house. It is the business's own definitions of overrun, recovery and cost, and a vendor that encodes them where the business can't see them creates a deeper lock-in than any infrastructure choice. The answer is to own the definitions, whoever writes the code.</p>
+  <p>In our experience only a few people have that knowledge. A platform built in-house holds it in their code, and the business loses it when they leave. A platform bought from a general vendor arrives without it. A platform from a timber-specific vendor may arrive with some of it, and that claim can be tested.</p>
+  <p>There is also a case for keeping the timber layer in-house. It is the business's own definitions of overrun, recovery and cost, and a vendor that encodes them where the business can't see them creates a deeper lock-in than any infrastructure choice. So own the definitions, whoever writes the code.</p>
   <h2>How to decide</h2>
   <p>Ask who will maintain the timber layer, by name, and what happens when they leave; if the answer is one analyst, building is a key-person risk. Ask whether a vendor can show its timber logic on your own data within weeks, using your scale tickets, your tallies and your ledger, with a reconciliation that ties exactly. And whatever you choose, make sure the definitions, keys and rules are yours, in a form you can read and export.</p>
-  <h2>When it doesn't apply</h2>
+  <h2>Companies with their own data team</h2>
   <p>A company with a standing data team that already maintains timber-specific logic, and plans to keep it, may reasonably build and own the whole stack. Very small businesses may need neither, if their accounting package and a few well-kept spreadsheets answer their questions.</p>
   <p><a href="../finance-and-strategy-teams.html">Quarri for finance and strategy teams</a> is built for the people who close the month, explain the margin and answer the board.</p>
 
@@ -325,8 +328,8 @@
 <section class="on-dark cta cta-forest" style="background-image:url('../images/opt/pexels-nc-farm-bureau-mark-12278574.webp')">
   <div class="container">
     <h2 class="display reveal">See it on <span class="coral">your own data.</span></h2>
-    <p class="lead reveal d1">Live in two weeks, on the systems you already run.</p>
-    <div class="hero-cta reveal d2"><a href="../book-a-demo.html" class="btn btn-primary">Request a demo <span class="arw">&rarr;</span></a></div>
+    <p class="lead reveal d1">Quarri live on your ERP within 30 days.</p>
+    <div class="hero-cta reveal d2"><a href="../book-a-demo.html" class="btn btn-primary">Book a call <span class="arw">&rarr;</span></a></div>
   </div>
 </section>
 
@@ -340,9 +343,10 @@
       <div>
         <h4>Platform</h4>
         <ul>
-          <li><a href="../index.html#platform">Modules</a></li>
+          <li><a href="../platform.html">Quarri Platform</a></li>
           <li><a href="../how-it-works.html">How We Work</a></li>
           <li><a href="../security.html">Security</a></li>
+          <li><a href="../pricing.html">Pricing</a></li>
         </ul>
       </div>
       <div>
@@ -351,17 +355,24 @@
           <li><a href="../forest-management.html">Forest Management</a></li>
           <li><a href="../sawmills.html">Sawmills</a></li>
           <li><a href="../wood-products.html">Wood Products</a></li>
+          <li><a href="../pulp-paper-packaging.html">Pulp, Paper &amp; Packaging</a></li>
+          <li><a href="../finance-and-strategy-teams.html">Finance &amp; Strategy</a></li>
+          <li><a href="../operations-teams.html">Operations</a></li>
         </ul>
       </div>
       <div>
         <h4>Company</h4>
         <ul>
           <li><a href="../about.html">About</a></li>
+          <li><a href="../case-studies.html">Case studies</a></li>
           <li><a href="../insights.html">Insights</a></li>
-          <li><a href="../pricing.html">Pricing</a></li>
           <li><a href="../faq.html">FAQ</a></li>
-          <li><a href="../book-a-demo.html">Request a demo</a></li>
-          <li><a href="https://app.quarri.ai/signup">Start free</a></li>
+          <li><a href="../support.html">Support</a></li>
+          <li><a href="../book-a-demo.html">Book a call</a></li>
+          <li><a href="https://app.quarri.ai/signup">Try Quarri free</a></li>
+          <li><a href="../privacy.html">Privacy</a></li>
+          <li><a href="../terms.html">Terms</a></li>
+          <li><a href="../free-tier-terms.html">Free tier terms</a></li>
           <li><a href="https://www.linkedin.com/company/quarri" rel="me noopener" target="_blank">LinkedIn</a></li>
         </ul>
       </div>
@@ -384,7 +395,7 @@
   } else { els.forEach(function(e){e.classList.add('in')}); }
 })();
 </script>
-<script src="../assets/consent.js?v=153" defer></script>
-<script src="../assets/blueprint.js?v=153" defer></script>
+<script src="../assets/consent.js?v=245" defer></script>
+<script src="../assets/blueprint.js?v=245" defer></script>
 </body>
 </html>

@@ -31,8 +31,10 @@
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap"></noscript>
-<link rel="stylesheet" href="styles.css?v=153">
-<link rel="stylesheet" href="components.css?v=154">
+<link rel="stylesheet" href="styles.css?v=245">
+<link rel="stylesheet" href="components.css?v=245">
+<link rel="stylesheet" href="assets/scenes.css?v=245">
+<script src="assets/slide.js?v=245"></script>
 
 <script type="application/ld+json" id="quarri-schema">
 {
@@ -145,8 +147,8 @@
       <div class="nav-group">
         <a href="how-it-works.html" tabindex="0" data-t="open" onclick="if(innerWidth<=1080){event.preventDefault();this.parentNode.classList.toggle(this.dataset.t)}">How it works</a>
         <div class="nav-pop">
-          <a class="np-ic" href="index.html#platform"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
-          <a class="np-ic" href="how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">A layer, not a migration</span></a>
+          <a class="np-ic" href="platform.html"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
+          <a class="np-ic" href="how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">From first connection to training</span></a>
         </div>
       </div>
       <div class="nav-group">
@@ -173,331 +175,106 @@
         </div>
       </div>
       <a href="about.html">About</a>
-      <a href="https://app.quarri.ai/signup" class="nav-login">Sign in</a>
-      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Start free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="book-a-demo.html">Request a demo <span class="arw" aria-hidden="true">&rarr;</span></a></span>
+      <a href="https://app.quarri.ai/login" class="nav-login">Sign in</a>
+      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Try Quarri free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="book-a-demo.html">Book a call <span class="arw" aria-hidden="true">&rarr;</span></a></span>
     </nav>
   </div>
 </header>
 
 <main id="main">
 <!-- HERO -->
-<section class="hero-full">
-  <div class="hf-bg" style="background-image:url('images/opt/pexels-nc-farm-bureau-mark-12278572.webp')" aria-hidden="true"></div>
+<section class="tm-hero">
   <div class="container">
-    <span class="label reveal">// Finance &amp; Strategy</span>
-    <h1 class="display reveal d1">AI built around how a <span class="coral">finance team works.</span></h1>
-    <p class="lead reveal d2">For the people who have to close the month, explain the margin and answer the board. Built on the documents and legacy systems you already have, so the number you report is the number you can trace.</p>
-    <div class="op-spine reveal d3" aria-label="The working cycle"><span class="sp">Capture</span><span class="ssep">&rarr;</span><span class="sp">Reconcile</span><span class="ssep">&rarr;</span><span class="sp">Close</span><span class="ssep">&rarr;</span><span class="sp">Report</span><span class="ssep">&rarr;</span><span class="sp">Forecast</span></div>
-    <div class="hero-cta reveal d3">
-      <a href="book-a-demo.html" class="btn btn-primary">Request a demo <span class="arw">&rarr;</span></a>
-      <a href="#process" class="btn btn-ghost">Your cycle <span class="arw">&rarr;</span></a>
-    </div>
+    <div><span class="label">// Finance &amp; Strategy</span><h1 class="display">AI built around how a <span class="coral">finance team works.</span></h1><p class="lead">For finance directors, controllers, analysts and strategy teams. Every number you report traces back to its source.</p>
+      <p class="nomig"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 14h18v6H3zM6 17h3"/><path class="f" d="M7 8h10v4H7z"/></svg><span><b>No ERP migration.</b> Quarri sits on top of the systems you have.</span></p>
+      <div class="qs-btns"><a href="book-a-demo.html" class="btn btn-primary">Book a call <span class="arw">&rarr;</span></a><a href="#pack" class="btn btn-ghost">The reporting pack</a></div></div>
+    <div class="qs-box"><div class="qs is1 is2 is3" data-t="300,900,1700" role="img" aria-label="Revenue, margin and cash for the month, with actuals running ahead of budget"><div class="qs-win qs-soft" style="inset:9% 7%;padding:1.6em 1.8em;display:flex;flex-direction:column"><div class="qs-ttl">November at a glance</div><div class="gl"><div class="qs-fade f1 d0"><span class="qs-mut">Revenue</span><b>$4.2M</b></div><div class="qs-fade f1 d1"><span class="qs-mut">Gross margin</span><b>22.8%</b></div><div class="qs-fade f1 d2"><span class="qs-mut">Cash</span><b>$1.1M</b></div></div>
+<svg class="gl-c qs-fade f2" viewBox="0 0 600 190" preserveAspectRatio="none" aria-hidden="true"><path class="g" d="M0 40H600M0 95H600M0 150H600"/><path class="b" d="M0 140C120 130 180 118 300 100S480 62 600 48"/><path class="a" d="M0 148C90 150 130 112 210 110S330 118 400 78S520 66 600 24"/></svg>
+<div class="gl-k qs-fade f3"><span><i></i>Actual</span><span><i class="bu"></i>Budget</span></div></div><div class="qs-tag qs-fade f3" style="right:4%;top:43%">Revenue ahead of budget</div></div></div>
   </div>
 </section>
 
-<!-- WHO -->
-<div class="trust">
+<section id="pack" class="bordered bg-white">
   <div class="container">
-    <span class="label reveal">// Built for</span>
-    <div class="who-grid reveal d1">
-      <div class="who-cell"><span class="who-n">01</span><span class="who-t">Finance directors and controllers</span></div>
-      <div class="who-cell"><span class="who-n">02</span><span class="who-t">FP&amp;A and commercial analysts</span></div>
-      <div class="who-cell"><span class="who-n">03</span><span class="who-t">CFOs of owner-managed groups</span></div>
-      <div class="who-cell"><span class="who-n">04</span><span class="who-t">Strategy and corporate development</span></div>
-    </div>
-  </div>
-</div>
-
-<!-- STATS -->
-<section class="on-dark">
-  <div class="container">
-    <div class="section-intro">
-      <span class="label reveal">// From live deployments</span>
-      <h2 class="reveal d1">Real numbers from <span class="coral">real operations.</span></h2>
-    </div>
-    <div class="stats reveal d2">
-      <div class="stat"><div class="num">Six figures</div><div class="lbl">Of proven procurement saving, evidenced line by line</div></div>
-      <div class="stat"><div class="num">$126</div><div class="lbl">Variance between a rebuilt dashboard and the platform total, on +$26M</div></div>
-      <div class="stat"><div class="num">4 in 10</div><div class="lbl">Purchase orders arriving on or before their promised date</div></div>
-      <div class="stat"><div class="num">0</div><div class="lbl">Arithmetic failures across 267 independent checks</div></div>
-    </div>
-    <p class="lead reveal d3" style="margin-top:38px;font-size:14px;max-width:70ch">Every figure traces to a working paper. Where a number is unproven, we say so.</p>
+    <div class="section-intro" style="margin-bottom:0"><span class="label reveal">// The reporting pack</span><h2 class="reveal d1">Management accounts, <span class="coral">ready every morning.</span></h2></div>
+    <p class="lead reveal d2 t-lead">Profit and loss, balance sheet and cash flow for each company and the group. Open any figure to see the ledger lines behind it.</p>
+    <div class="qs-box"><div class="qs pk is1 is2 is3 is4" data-t="300,900,2200,3300" role="img" aria-label="A profit and loss statement against budget, with the freight line opened to show the ledger lines behind it"><div class="pk-w"><div class="pk-top"><b>Management accounts</b><span class="on">Profit and loss</span><span>Balance sheet</span><span>Cash flow</span><i>Group</i></div>
+<div class="pl h"><span>November, $000</span><span>Actual</span><span>Budget</span><span>Variance</span></div><div class="pl g qs-fade f1 d0"><span>Revenue</span></div><div class="pl qs-fade f1 d1"><span>Softwood</span><span>1,842</span><span>1,790</span><span>+52</span></div><div class="pl qs-fade f1 d2"><span>Hardwood</span><span>1,316</span><span>1,295</span><span>+21</span></div><div class="pl w qs-fade f1 d3"><span>Panels</span><span>1,042</span><span>1,075</span><span>&minus;33</span></div><div class="pl t qs-fade f1 d4"><span>Total revenue</span><span>4,200</span><span>4,160</span><span>+40</span></div><div class="pl g qs-fade f1 d4"><span>Cost of sales</span></div><div class="pl w qs-fade f2 d0"><span>Material</span><span>2,778</span><span>2,705</span><span>+73</span></div><div class="pl w pick qs-fade f2 d1"><span>Freight</span><span>312</span><span>288</span><span>+24</span></div><div class="pl qs-fade f2 d2"><span>Labour</span><span>152</span><span>158</span><span>&minus;6</span></div><div class="pl t qs-fade f2 d3"><span>Gross profit</span><span>958</span><span>1,009</span><span>&minus;51</span></div><div class="pl qs-fade f2 d4"><span>Overheads</span><span>571</span><span>590</span><span>&minus;19</span></div><div class="pl t qs-fade f2 d4"><span>Operating profit</span><span>387</span><span>419</span><span>&minus;32</span></div></div>
+<div class="pk-d qs-fade f3"><span class="qs-mut">Ledger lines</span><div class="qs-ttl">Freight</div><div class="lg qs-fade f3 d0"><span class="qs-mut">3 Nov</span><span>Bill 7731</span><span>8,240</span></div><div class="lg qs-fade f3 d1"><span class="qs-mut">9 Nov</span><span>Bill 7748</span><span>11,960</span></div><div class="lg qs-fade f3 d2"><span class="qs-mut">16 Nov</span><span>Bill 7790</span><span>9,105</span></div><div class="lg qs-fade f3 d3"><span class="qs-mut">24 Nov</span><span>Bill 7823</span><span>14,320</span></div><div class="lg qs-fade f3 d4"><span class="qs-mut">30 Nov</span><span>Accrual, 6 loads</span><span>7,800</span></div><div class="lg m qs-fade f4"><span></span><span>and 31 more</span><span>260,575</span></div><div class="lg s qs-fade f4"><span></span><span>On the statement</span><span>312,000</span></div><div class="tie qs-fade f4 d2"><span class="ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4.500 12.500 5 5 10-11"/></svg></span>Ties to the ledger</div></div></div></div>
+    <div class="t3"><div><div class="qs-box"><div class="qs is1 is2 is3 is4" data-t="300,800,1300,1800" role="img" aria-label="A margin bridge from October to November"><div class="qs-win qs-soft" style="inset:9% 7%;padding:1.4em 1.6em;display:flex;flex-direction:column"><div class="qs-ttl">Gross margin</div><div style="flex:1;display:flex;gap:5%;margin-top:.6em"><div class="qs-fade f1" style="flex:1;display:flex;flex-direction:column"><div style="flex:1;position:relative"><u style="position:absolute;left:0;right:0;bottom:0%;height:72%;background:#dcdad3"></u><span style="position:absolute;left:-1em;right:-1em;bottom:74%;text-align:center;white-space:nowrap">24.0%</span></div><span class="qs-mut" style="text-align:center;margin-top:.5em;white-space:nowrap">Oct</span></div><div class="qs-fade f2" style="flex:1;display:flex;flex-direction:column"><div style="flex:1;position:relative"><u style="position:absolute;left:0;right:0;bottom:72%;height:10%;background:#b9b4a6"></u><span style="position:absolute;left:-1em;right:-1em;bottom:84%;text-align:center;white-space:nowrap">+0.8</span></div><span class="qs-mut" style="text-align:center;margin-top:.5em;white-space:nowrap">Price</span></div><div class="qs-fade f3" style="flex:1;display:flex;flex-direction:column"><div style="flex:1;position:relative"><u style="position:absolute;left:0;right:0;bottom:62%;height:20%;background:#da7756"></u><span style="position:absolute;left:-1em;right:-1em;bottom:84%;text-align:center;white-space:nowrap">&minus;1.6</span></div><span class="qs-mut" style="text-align:center;margin-top:.5em;white-space:nowrap">Mix</span></div><div class="qs-fade f4" style="flex:1;display:flex;flex-direction:column"><div style="flex:1;position:relative"><u style="position:absolute;left:0;right:0;bottom:57%;height:5%;background:#da7756"></u><span style="position:absolute;left:-1em;right:-1em;bottom:64%;text-align:center;white-space:nowrap">&minus;0.4</span></div><span class="qs-mut" style="text-align:center;margin-top:.5em;white-space:nowrap">Freight</span></div><div class="qs-fade f4" style="flex:1;display:flex;flex-direction:column"><div style="flex:1;position:relative"><u style="position:absolute;left:0;right:0;bottom:0%;height:57%;background:#dcdad3"></u><span style="position:absolute;left:-1em;right:-1em;bottom:59%;text-align:center;white-space:nowrap">22.8%</span></div><span class="qs-mut" style="text-align:center;margin-top:.5em;white-space:nowrap">Nov</span></div></div></div></div></div><h3>See why margin moved</h3><p>Price, mix and freight split out, by customer, product and branch.</p></div><div><div class="qs-box"><div class="qs is1 is2" data-t="300,1200" role="img" aria-label="A revenue forecast with its range, against budget"><div class="qs-win qs-soft" style="inset:9% 7%;padding:1.4em 1.6em;display:flex;flex-direction:column"><div class="qs-ttl">Revenue, next six months</div>
+<svg class="gl-c qs-fade f1" viewBox="0 0 400 190" preserveAspectRatio="none" aria-hidden="true"><path class="g" d="M0 40H400M0 95H400M0 150H400"/><path d="M190 96C250 84 320 70 400 34L400 96C330 102 260 106 190 96Z" fill="rgba(218,119,86,.14)"/><path class="b" d="M0 136C100 118 200 108 400 74"/><path d="M0 142C40 138 70 112 110 116S160 100 190 96" stroke="#6b675d" stroke-width="2"/><path class="a" d="M190 96C250 92 320 88 400 64"/></svg>
+<div class="gl-k qs-fade f2"><span><i></i>Forecast</span><span><i class="bu"></i>Budget</span></div></div></div></div><h3>Forecast against budget</h3><p>Revenue and margin forecast by branch and product, against your budget.</p></div><div><div class="qs-box"><div class="qs is1 is2 is3 is4" data-t="300,900,1500,2300" role="img" aria-label="Net margin for four accounts, one of them almost nothing"><div class="qs-win qs-soft" style="inset:14% 8% 20%;padding:1.5em 1.7em"><div class="qs-ttl">Profit after all costs</div><div class="qs-ln qs-fade f1 d0"><span style="width:7em">Account A</span><div style="flex:1"><em style="display:block;--v:78%"></em></div><b style="font-weight:400">18%</b></div><div class="qs-ln qs-fade f1 d2"><span style="width:7em">Account B</span><div style="flex:1"><em style="display:block;--v:60%"></em></div><b style="font-weight:400">14%</b></div><div class="qs-ln qs-fade f3 hot"><span style="width:7em">Account C</span><div style="flex:1"><em style="display:block;--v:12%"></em></div><b style="font-weight:400">2%</b></div></div><div class="qs-tag qs-fade f4" style="right:5%;bottom:13%">High freight cost</div></div></div><h3>Profit by customer</h3><p>What you make on each customer after freight, handling and order costs.</p></div></div>
   </div>
 </section>
 
-<!-- THE PROCESS -->
-<section id="process">
+<section id="connected" class="bordered">
   <div class="container">
-    <div class="section-intro">
-      <span class="label reveal">// Your working cycle</span>
-      <h2 class="reveal d1">Four phases, from the document <span class="coral">to the board pack.</span></h2>
-      <p class="lead reveal d2">Finance in an industrial business is mostly the work of proving things. Here is where that work breaks down, and what changes when the proving happens once rather than every month.</p>
-    </div>
-  </div>
-  <div class="phase-track"><div class="pt-in"><a href="#phase-1"><span class="n">01</span>Capture &amp; Reconcile</a><a href="#phase-2"><span class="n">02</span>Close &amp; Control</a><a href="#phase-3"><span class="n">03</span>Margin &amp; Mix</a><a href="#phase-4"><span class="n">04</span>Cash &amp; Forecast</a></div></div>
-  <div class="container">
-    <div class="modrow reveal" id="phase-1" style="border-top:0">
-      <div class="mr-copy">
-        <div class="wf-stage"><span class="num">01</span></div>
-        <div class="mr-name"><h3>Capture &amp; Reconcile</h3></div>
-        <p class="stage-line">Invoice &middot; ticket &middot; GRN &middot; ledger</p>
-        <p>Most of the evidence finance needs arrives as paper or PDF, and somebody keys it. The systems it has to agree with were never designed to talk to each other, so the reconciliation is done by eye, on volume, once a month. What that method finds is the differences big enough to notice, which is not the same as the differences that matter.</p>
-        <div class="ph-opt">
-          <div class="ph-callout">
-            <span class="ph-opt-l">// Automated reconciliation</span>
-            <p class="ph-opt-line">Quarri reads the documents as they arrive and matches them to the ledger line by line, so a difference is found by the process rather than by somebody being thorough that week.</p>
-          </div>
-          <ul class="mr-list"><li>Invoices, tickets and GRNs read, not retyped</li><li>Purchase, receipt and invoice matched per line</li><li>Differences surfaced rather than absorbed</li><li>Every figure traceable back to its document</li></ul>
-          <div class="ph-caps"><span>Document capture</span><span>Systems reconciliation</span><span>Audit trail</span></div>
-        </div>
-      </div>
-      <div class="mr-vis">
-        <figure class="mr-photo"><img src="images/opt/forestry-vertical-page-2.webp" width="1200" height="800" loading="lazy" decoding="async" alt="Stickered lumber stacked in a shed, the stock a finance ledger has to value"></figure>
-        <div class="wf-panel">
-          <div class="pt"><span>// Documents &middot; structured</span><em>paper in</em></div>
-          <svg viewBox="0 0 360 130" aria-hidden="true">
-  <rect x="4" y="14" width="86" height="104" rx="5" fill="rgba(255,255,255,.05)" stroke="rgba(255,255,255,.16)"/>
-  <text x="14" y="32" class="mono-s">SCANNED PDF</text>
-  <path d="M14 46h60M14 56h44M14 66h66M14 76h38M14 86h58M14 96h30" stroke="rgba(255,255,255,.22)" stroke-width="3" stroke-linecap="round"/>
-  <path d="M100 66h30" stroke="#35a05f" stroke-width="1.3" stroke-dasharray="3 4"/>
-  <path d="m128 62 6 4-6 4" fill="none" stroke="#35a05f" stroke-width="1.3" stroke-linecap="round"/>
-  <rect x="144" y="14" width="212" height="104" rx="5" fill="rgba(53,160,95,.07)" stroke="rgba(53,160,95,.26)"/>
-  <text x="154" y="32" class="mono-g">STRUCTURED</text>
-  <line x1="154" y1="40" x2="346" y2="40" stroke="rgba(255,255,255,.14)"/>
-  <text x="154" y="55" class="mono-w">REFERENCE</text><text x="218" y="55" class="mono-w">TYPE</text><text x="300" y="55" class="mono-w">VALUE</text><text x="154" y="72" class="mono-s">INV-88214</text><text x="218" y="72" class="mono-s">PURCHASE</text><text x="300" y="72" class="mono-g">$41,905</text><text x="154" y="89" class="mono-s">GRN-4412</text><text x="218" y="89" class="mono-s">RECEIPT</text><text x="300" y="89" class="mono-g">$41,905</text><text x="154" y="106" class="mono-s">INV-88219</text><text x="218" y="106" class="mono-s">PURCHASE</text><text x="300" y="106" class="mono-g">$18,240</text>
-</svg>
-          <p class="cap">Documents read off the page and matched to the ledger, so the audit trail is a by-product of the process rather than a separate job.</p>
-        </div>
-      </div>
-    </div>
-    <div class="modrow flip reveal" id="phase-2" style="border-top:1px solid var(--rule)">
-      <div class="mr-copy">
-        <div class="wf-stage"><span class="num">02</span></div>
-        <div class="mr-name"><h3>Close &amp; Control</h3></div>
-        <p class="stage-line">Accrue &middot; reconcile &middot; post &middot; close</p>
-        <p>The close runs on a workbook that a small number of people understand, and the rules inside it live in cells rather than anywhere documented. It works, until the person who built it is away, or the business changes shape, or somebody asks why a number moved. Then the answer takes days to assemble and rests on the same workbook nobody can check.</p>
-        <div class="ph-opt">
-          <div class="ph-callout">
-            <span class="ph-opt-l">// AI-powered document extraction</span>
-            <p class="ph-opt-line">Quarri drafts the accrual from live data and holds the rules where your team can read and edit them, so the close stops depending on one workbook and one person.</p>
-          </div>
-          <ul class="mr-list"><li>Accruals drafted from live data each cycle</li><li>Rate tables and mappings held openly, not in cells</li><li>Unmatched items aged in view, never absorbed</li><li>Postings written back as a file finance can use</li></ul>
-          <div class="ph-caps"><span>Accrual automation</span><span>Rules you can edit</span><span>Close controls</span></div>
-        </div>
-      </div>
-      <div class="mr-vis">
-        <figure class="mr-photo"><img src="images/opt/logs-and-bars.webp" width="1200" height="800" loading="lazy" decoding="async" alt="Debarked logs loaded on a trailer, the movements a month-end accrual has to capture"></figure>
-        <div class="wf-panel">
-          <div class="pt"><span>// Accrual against invoice</span><em>gap $0.01</em></div>
-          <svg viewBox="0 0 360 130" aria-hidden="true">
-  <rect x="6" y="34" width="100" height="56" rx="6" fill="rgba(255,255,255,.06)" stroke="rgba(255,255,255,.16)"/>
-  <text x="18" y="55" class="mono-s">ACCRUED</text>
-  <text x="18" y="76" class="mono-w" style="font-size:11px">+$750k</text><rect x="130" y="34" width="100" height="56" rx="6" fill="rgba(255,255,255,.06)" stroke="rgba(255,255,255,.16)"/>
-  <text x="142" y="55" class="mono-s">INVOICED</text>
-  <text x="142" y="76" class="mono-w" style="font-size:11px">+$670k</text><rect x="254" y="34" width="100" height="56" rx="6" fill="rgba(53,160,95,.1)" stroke="rgba(53,160,95,.3)"/>
-  <text x="266" y="55" class="mono-s">CREDIT</text>
-  <text x="266" y="76" class="mono-g" style="font-size:11px">+$80k</text><path d="M108 62h20" stroke="rgba(255,255,255,.32)" stroke-width="1.2"/><path d="m124 58 6 4-6 4" fill="none" stroke="rgba(255,255,255,.32)" stroke-width="1.2"/><path d="M232 62h20" stroke="rgba(255,255,255,.32)" stroke-width="1.2"/><path d="m248 58 6 4-6 4" fill="none" stroke="rgba(255,255,255,.32)" stroke-width="1.2"/>
-  <line x1="6" y1="108" x2="354" y2="108" stroke="rgba(255,255,255,.1)" stroke-dasharray="2 5"/>
-  <text x="6" y="124" class="mono-s">MATCHED AT THE LEVEL THAT ACTUALLY JOINS</text>
-</svg>
-          <p class="cap">One release cycle reconciled at document level, surfacing an over-accrual credit that a monthly comparison would have netted away.</p>
-        </div>
-      </div>
-    </div>
-    <div class="modrow reveal" id="phase-3" style="border-top:1px solid var(--rule)">
-      <div class="mr-copy">
-        <div class="wf-stage"><span class="num">03</span></div>
-        <div class="mr-name"><h3>Margin &amp; Mix</h3></div>
-        <p class="stage-line">Product &middot; customer &middot; branch &middot; mix</p>
-        <p>Group margin is a number everybody has and nobody can act on. Underneath it sit customers bought at one price and served at another, products that lost money quietly for a year, and internal transfers that make a branch look like a business. Reported monthly and in aggregate, a mix problem and a rate problem look identical.</p>
-        <div class="ph-opt">
-          <div class="ph-callout">
-            <span class="ph-opt-l">// Margin intelligence</span>
-            <p class="ph-opt-line">Quarri decomposes margin into customer, product and rate effects, so a compression you can fix is told apart from one you merely have to explain.</p>
-          </div>
-          <ul class="mr-list"><li>Margin split by customer, product, branch and rate</li><li>Internal transfers excluded from trading margin</li><li>Duplicate customer identities merged before reporting</li><li>Retention and cohort movement measured, not assumed</li></ul>
-          <div class="ph-caps"><span>Margin by customer</span><span>Margin by product</span><span>Mix decomposition</span></div>
-        </div>
-      </div>
-      <div class="mr-vis">
-        <figure class="mr-photo"><img src="images/opt/pexels-tiger-lily-4483608.webp" width="1200" height="800" loading="lazy" decoding="async" alt="Aisles of pallet racking, the inventory a margin analysis has to account for"></figure>
-        <div class="wf-panel">
-          <div class="pt"><span>// Margin bridge</span><em>mix, not rate</em></div>
-          <svg viewBox="0 0 360 130" aria-hidden="true"><text x="6" y="21" class="mono-s">CUSTOMER MIX</text>
-  <rect x="6" y="26" width="250" height="9" rx="3" fill="rgba(255,255,255,.1)"/>
-  <rect x="6" y="26" width="118" height="9" rx="3" fill="#c0392b" opacity=".85"/>
-  <text x="266" y="34" class="mono-r">47%</text><text x="6" y="51" class="mono-s">PRODUCT MIX</text>
-  <rect x="6" y="56" width="250" height="9" rx="3" fill="rgba(255,255,255,.1)"/>
-  <rect x="6" y="56" width="78" height="9" rx="3" fill="#35a05f" opacity=".85"/>
-  <text x="266" y="64" class="mono-g">31%</text><text x="6" y="81" class="mono-s">RATE</text>
-  <rect x="6" y="86" width="250" height="9" rx="3" fill="rgba(255,255,255,.1)"/>
-  <rect x="6" y="86" width="55" height="9" rx="3" fill="#35a05f" opacity=".85"/>
-  <text x="266" y="94" class="mono-g">22%</text><text x="6" y="114" class="mono-s">A COMPRESSION YOU CAN FIX, TOLD APART FROM ONE YOU EXPLAIN</text></svg>
-          <p class="cap">At one manufacturer, inter-branch transfers had turned a healthy lifetime margin into a reported loss until they were separated out.</p>
-        </div>
-      </div>
-    </div>
-    <div class="modrow flip reveal" id="phase-4" style="border-top:1px solid var(--rule)">
-      <div class="mr-copy">
-        <div class="wf-stage"><span class="num">04</span></div>
-        <div class="mr-name"><h3>Cash &amp; Forecast</h3></div>
-        <p class="stage-line">AR &middot; AP &middot; cash &middot; forecast</p>
-        <p>Cash is the number the board asks about and the one assembled last. Receivables age in one system, commitments to suppliers in another, and the stock in between was bought with money you can no longer use. Each is knowable; together they are a week of work, which is why the forecast is usually a shape rather than a position.</p>
-        <div class="ph-opt">
-          <div class="ph-callout">
-            <span class="ph-opt-l">// Dynamic forecasting</span>
-            <p class="ph-opt-line">Quarri holds receivables, commitments and stock value in one place, so a cash position is read rather than rebuilt.</p>
-          </div>
-          <ul class="mr-list"><li>Receivables aged by customer and by limit</li><li>Credit exposure flagged against agreed terms</li><li>Cash tied up in stock, valued per SKU</li><li>Board-ready views exported, not rebuilt</li></ul>
-          <div class="ph-caps"><span>Receivables ageing</span><span>Committed spend</span><span>Cash forecasting</span></div>
-        </div>
-      </div>
-      <div class="mr-vis">
-        <figure class="mr-photo"><img src="images/opt/stacked-logs-wide.webp" width="1200" height="800" loading="lazy" decoding="async" alt="A roadside deck of cut logs, working capital sitting on the ground"></figure>
-        <div class="wf-panel">
-          <div class="pt"><span>// Receivables against terms</span><em>1 breach</em></div>
-          <svg viewBox="0 0 360 130" aria-hidden="true"><line x1="8" y1="42" x2="352" y2="42" stroke="rgba(255,255,255,.35)" stroke-dasharray="4 5"/>
-  <text x="10" y="36" class="mono-s">AGREED TERMS</text><rect x="42" y="30" width="34" height="74" rx="3" fill="#35a05f" opacity=".75"/>
-  <text x="42" y="118" class="mono-s">CURRENT</text><rect x="118" y="54" width="34" height="50" rx="3" fill="#35a05f" opacity=".75"/>
-  <text x="118" y="118" class="mono-s">30 DAY</text><rect x="194" y="72" width="34" height="32" rx="3" fill="#35a05f" opacity=".75"/>
-  <text x="194" y="118" class="mono-s">60 DAY</text><rect x="270" y="46" width="34" height="58" rx="3" fill="#c0392b" opacity=".9"/>
-  <text x="270" y="118" class="mono-s">90 DAY+</text><text x="266" y="39" class="mono-r">FLAG</text></svg>
-          <p class="cap">One account was carrying open receivables at more than four times its agreed limit, visible only once exposure was read against terms rather than in total.</p>
-        </div>
-      </div>
-    </div>
+    <div class="section-intro" style="margin-bottom:0"><span class="label reveal">// Connected</span><h2 class="reveal d1">Your systems, <span class="coral">talking to each other.</span></h2></div>
+    <ul class="sy"><li><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5.5" rx="8" ry="3"/><path d="M4 5.5v13c0 1.7 3.6 3 8 3s8-1.3 8-3v-13M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg><span>ERP</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v16H3zM3 9.300h18M3 14.600h18M9 4v16M15 4v16"/></svg><span>Accounting</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="6.5"/><circle cx="12" cy="12" r="1.6"/><path d="M12 5.5V2M12 22v-3.5M5.5 12H2M22 12h-3.5M7.4 7.4 5 5M19 19l-2.4-2.4M16.600 7.400 19 5M5 19l2.400-2.400"/></svg><span>Mill system</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 2.500h10l4 4v15H5zM15 2.500v4h4M8.500 11.500h7M8.500 15.500h7"/></svg><span>Documents</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17.500a4.200 4.200 0 1 1 .6-8.400 5.500 5.500 0 0 1 10.600 1.700 3.400 3.400 0 0 1-.6 6.700zM9 20.500l-.7 1.500M13 20.500l-.7 1.500M17 20.500l-.7 1.500"/></svg><span>Outside data</span></li></ul>
+    <div class="t3"><div><div class="qs-box"><div class="qs is1 is2 is3" data-t="300,1000,1800" role="img" aria-label="Four invoices compared between the ERP and the accounts, with one missing"><div class="qs-win qs-soft" style="inset:9% 7%;padding:1.3em 1.5em"><div class="ag h"><span></span><span>ERP</span><span>Accounts</span><span></span></div><div class="ag qs-fade f1"><span>INV 20417</span><span>$11,960</span><span>$11,960</span><span><span class="ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4.500 12.500 5 5 10-11"/></svg></span></span></div><div class="ag qs-fade f1"><span>INV 20418</span><span>$9,610</span><span>$9,610</span><span><span class="ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4.500 12.500 5 5 10-11"/></svg></span></span></div><div class="ag qs-fade f2 bad"><span>INV 20419</span><span>$18,420</span><span>None</span><span></span></div><div class="ag qs-fade f2"><span>INV 20420</span><span>$7,205</span><span>$7,205</span><span><span class="ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4.500 12.500 5 5 10-11"/></svg></span></span></div></div><div class="qs-tag qs-fade f3" style="right:4%;bottom:5%">Missing invoice</div></div></div><h3>Checked against each other</h3><p>ERP, accounting and the paperwork are compared every day. A missing invoice or a wrong rate is found that day.</p></div><div><div class="qs-box"><div class="qs is1 is2 is3 is4" data-t="300,900,1500,2100" role="img" aria-label="A ledger line with customer, product, load and rep added from other systems"><div class="qs-win qs-soft" style="inset:9% 7%;padding:1.4em 1.6em"><div class="qs-ttl qs-fade f1">Ledger line, $8,415</div><div class="en qs-fade f2"><span>Customer</span><span>Account C</span><span class="qs-mut">ERP</span></div><div class="en qs-fade f3"><span>Product</span><span>2x6 SPF</span><span class="qs-mut">ERP</span></div><div class="en qs-fade f4"><span>Load</span><span>40.2 t</span><span class="qs-mut">Scale</span></div><div class="en qs-fade f4"><span>Rep</span><span>Rep 3</span><span class="qs-mut">CRM</span></div></div></div></div><h3>See the detail behind each line</h3><p>Each ledger line is linked to its customer, product, load and rep, so you can analyse margin below the account total.</p></div><div><div class="qs-box"><div class="qs is1 is2 is3" data-t="300,1000,1700" role="img" aria-label="Your selling price plotted against the market price"><div class="qs-win qs-soft" style="inset:9% 7%;padding:1.4em 1.6em;display:flex;flex-direction:column"><div class="qs-ttl">Your price and the market</div>
+<svg class="gl-c qs-fade f1" viewBox="0 0 400 190" preserveAspectRatio="none" aria-hidden="true"><path class="g" d="M0 40H400M0 95H400M0 150H400"/><path class="b" d="M0 58C60 50 110 64 160 92S240 156 290 150S360 102 400 84"/><path class="a" d="M0 72C60 64 110 70 160 82S240 110 290 108S360 88 400 74"/></svg>
+<div class="gl-k qs-fade f2"><span><i></i>Your price</span><span><i class="bu"></i>Market</span></div></div><div class="qs-tag qs-fade f3" style="right:4%;bottom:5%">Above market</div></div></div><h3>Set beside the market</h3><p>Lumber prices, harvest statistics and weather sit next to your own numbers, so you can tell your own pricing from a market move.</p></div></div>
   </div>
 </section>
 
-<!-- AI NATIVE, THE ARGUMENT -->
-<section class="bg-white bordered" id="ai-native">
+<section id="process" class="bordered bg-white">
   <div class="container">
-    <div class="section-intro">
-      <span class="label reveal">// Why it can do this at all</span>
-      <h2 class="reveal d1">AI at the foundation. <span class="coral">Not retrofitted.</span></h2>
-      <p class="lead reveal d2">Most software for this chain was built as a form. Quarri was built as a model of your operation.</p>
-    </div>
-    <div class="ai-compare reveal d2">
-      <div class="aic rigid">
-        <span class="aic-t">A fixed platform</span>
-        <ul>
-          <li>Their fields, your words mapped in</li>
-          <li>Exceptions become change requests</li>
-          <li>Paper is a keying job</li>
-          <li>Every run costs a model call</li>
-          <li>New questions join the queue</li>
-          <li>Reports you wait to receive</li>
-          <li>Scale by hiring around the gaps</li>
-        </ul>
-      </div>
-      <div class="aic native">
-        <span class="aic-t">Quarri</span>
-        <ul>
-          <li>Your words, from day one</li>
-          <li>Exceptions become rules you edit</li>
-          <li>Paper read at volume, deterministically</li>
-          <li>100x cheaper per execution</li>
-          <li>Questions asked in plain English</li>
-          <li>Dashboards and scripts you build yourself</li>
-          <li>Scale by pointing it wider</li>
-        </ul>
-      </div>
-    </div>
+    <div class="section-intro" style="margin-bottom:0"><span class="label reveal">// Your month</span><h2 class="reveal d1">How a month runs <span class="coral">on Quarri.</span></h2></div>
+    <ol class="stk"><li class="sk" style="--i:0"><div class="sk-h"><span>Every day</span><b>Capture</b><i>1 of 4</i></div><div class="sk-b"><div class="dk-c"><h3>Documents read and matched daily</h3><p>Invoices, tickets and receipts are read as they arrive and matched to the ledger line by line. Every figure links back to its page.</p><a class="qv-more" href="deployment-month-end-reconciliation.html">Month-end reconciliation <span class="arw">&rarr;</span></a></div><div class="qs-box"><div class="qs is1 is2 is3" data-t="300,1300,2600" role="img" aria-label="A handwritten delivery note read into fields, with one sent to a person to check"><div class="qs-page" style="left:7%;top:13%;width:33%"><svg viewBox="0 0 120 150" aria-hidden="true"><path d="M8 12c8-9 10 8 18 0s9 7 17-1 8 6 14 1M8 36c10-7 14 6 24 0s18 5 30-1M8 56c7-6 9 6 17 0s12 5 18-1M60 56c8-6 12 5 20 0s12 4 20 0M8 78c12-7 16 6 28 0s14 5 24-1 12 5 20 0M8 98c8-6 10 6 20 0M50 98c8-5 10 5 18 0"/><path d="M8 126c6-16 10 10 16-4s8 12 14-2 10 8 22 0" stroke="#da7756"/></svg><div class="qs-scan"></div></div><div class="qs-win qs-soft" style="left:48%;right:7%;top:20%;padding:1.2em .9em .6em"><div class="qs-tb"><div class="qs-fade f2 d0" style="grid-template-columns:1fr auto"><span class="qs-mut">Supplier</span><span>Supplier A</span></div><div class="qs-fade f2 d2" style="grid-template-columns:1fr auto"><span class="qs-mut">Grade</span><span>Kraft liner</span></div><div class="qs-fade f3 d0" style="grid-template-columns:1fr auto"><span class="qs-mut">Weight</span><span>18.4 t</span></div><div class="qs-fade f3 d2" style="grid-template-columns:1fr auto"><span class="qs-mut">Check</span><span class="qs-cor">Ask a person</span></div></div></div></div></div></div></li><li class="sk" style="--i:1"><div class="sk-h"><span>Every night</span><b>Post</b><i>2 of 4</i></div><div class="sk-b"><div class="dk-c"><h3>Invoices posted overnight</h3><p>Invoices and credit notes go from your ERP into your accounting system overnight, with customer, terms and class filled in. Anything unclear is held for you to check.</p></div><div class="qs-box"><div class="qs is1 is2" data-t="300,1200" role="img" aria-label="Invoices and credit notes posted to the accounts overnight, with one held for review"><div class="qs-win qs-soft" style="inset:10% 8%;padding:1.5em 1.7em"><div class="qs-ttl">Posted to accounts, 5:40 am</div><div class="po qs-fade f1 d0"><span>INV 20417</span><span class="qs-mut">Account A</span><span><span class="ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4.500 12.500 5 5 10-11"/></svg></span>Posted</span></div><div class="po qs-fade f1 d1"><span>INV 20418</span><span class="qs-mut">Account D</span><span><span class="ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4.500 12.500 5 5 10-11"/></svg></span>Posted</span></div><div class="po qs-fade f1 d2"><span>CRN 1182</span><span class="qs-mut">Account B</span><span><span class="ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4.500 12.500 5 5 10-11"/></svg></span>Posted</span></div><div class="po qs-fade f2 d0 bad"><span>INV 20419</span><span class="qs-mut">New customer</span><span>Yours to check</span></div><div class="po qs-fade f2 d1"><span>INV 20420</span><span class="qs-mut">Account C</span><span><span class="ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4.500 12.500 5 5 10-11"/></svg></span>Posted</span></div></div></div></div></div></li><li class="sk" style="--i:2"><div class="sk-h"><span>Every week</span><b>Cash</b><i>3 of 4</i></div><div class="sk-b"><div class="dk-c"><h3>Check receivables against credit limits</h3><p>Receivables are aged by customer and set against the limit you agreed, beside what&rsquo;s tied up in stock.</p></div><div class="qs-box"><div class="qs is1 is2 is3 is4" data-t="300,900,1500,2300" role="img" aria-label="Four accounts&rsquo; receivables against their credit limits"><div class="qs-win qs-soft" style="inset:14% 9% 20%;padding:1.5em 1.7em"><div class="qs-ttl">Receivables against limit</div><div class="qs-ln qs-fade f1 d0"><span style="width:7em">Account A</span><div style="flex:1"><em style="display:block;--v:44%"></em></div><b style="font-weight:400">62%</b></div><div class="qs-ln qs-fade f3 hot"><span style="width:7em">Account B</span><div style="flex:1"><em style="display:block;--v:96%"></em></div><b style="font-weight:400">134%</b></div><div class="qs-ln qs-fade f2 d0"><span style="width:7em">Account C</span><div style="flex:1"><em style="display:block;--v:56%"></em></div><b style="font-weight:400">78%</b></div><div class="qs-ln qs-fade f2 d2"><span style="width:7em">Account D</span><div style="flex:1"><em style="display:block;--v:28%"></em></div><b style="font-weight:400">40%</b></div></div><div class="qs-tag qs-fade f4" style="right:5%;bottom:13%">Over the agreed limit</div></div></div></div></li><li class="sk" style="--i:3"><div class="sk-h"><span>Month end</span><b>Close</b><i>4 of 4</i></div><div class="sk-b"><div class="dk-c"><h3>Clear the exceptions and close the month</h3><p>Stock is valued, accruals are drafted and the differences are listed. You clear what&rsquo;s left and lock the month, and the journal posts to your accounting system.</p><a class="qv-more" href="deployment-month-end-reconciliation.html">Month-end reconciliation <span class="arw">&rarr;</span></a></div><div class="qs-box"><div class="qs is1 is2 is3 is4" data-t="300,1100,2100,2900" role="img" aria-label="A month-end checklist with two items to clear, then lock and post"><div class="qs-win qs-soft" style="inset:10% 8%;padding:1.5em 1.7em"><div class="qs-ttl">November close</div><div class="po two qs-fade f1"><span>Stock valued by branch</span><span><span class="ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4.500 12.500 5 5 10-11"/></svg></span>Agrees</span></div><div class="po two qs-fade f1"><span>Accruals drafted</span><span><span class="ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4.500 12.500 5 5 10-11"/></svg></span>214 loads</span></div><div class="po two qs-fade f2 bad"><span>Receipts after the cut-off</span><span>2 to clear</span></div><div class="po two qs-fade f2"><span>Roll-forward</span><span><span class="ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4.500 12.500 5 5 10-11"/></svg></span>Agrees</span></div><div class="cl"><span class="qs-fade f3">Lock the month</span><span class="qs-fade f4">Post the journal</span></div></div></div></div></div></li></ol>
+    <p class="qs-ill">Illustrative data.</p>
   </div>
 </section>
 
-<!-- ANALYTICS -->
-<section class="on-dark" id="analytics">
-  <div class="container">
-    <div class="an-grid">
-      <div class="an-copy reveal">
-        <span class="label">// Across the whole cycle</span>
-        <h2>Ask it in plain English. <span class="coral">Answer the board in minutes.</span></h2>
-        <p class="lead">Because the ledger, the documents behind it and the operational data all sit in one governed layer, a question can cross the whole business instead of stopping at a system boundary. The questions worth asking are usually the ones nobody could previously afford to ask.</p>
-        <ul class="an-list"><li>Any question across the cycle, in plain English</li><li>Numbers computed, so the answer matches the ledger</li><li>Board packs and dashboards your team builds itself</li><li>Alerts when a margin slips or an account breaches terms</li></ul>
-        <div class="ph-caps an-caps"><span>Natural language queries</span><span>Board-ready exports</span><span>Alerts on exception</span></div>
-      </div>
-      <div class="an-vis reveal d1">
-        <div class="wf-panel">
-          <div class="pt"><span>// Margin by customer</span><em>one question</em></div>
-          <svg viewBox="0 0 360 130" aria-hidden="true"><rect x="4" y="8" width="352" height="26" rx="5" fill="rgba(255,255,255,.06)" stroke="rgba(255,255,255,.20)"/><text x="14" y="25" class="mono-w">&ldquo;Which customers did we lose margin on this year?&rdquo;</text><line x1="6" y1="46" x2="354" y2="46" stroke="rgba(255,255,255,.14)"/><g class="dr-up" style="animation-delay:0.15s"><text x="6" y="68" class="mono-s">ACCT 4120</text><rect x="150" y="60" width="32" height="10" rx="2" fill="#c0392b" class="dr-bar" style="animation-delay:0.20s"/><text x="190" y="69" class="mono-r">&minus;2.4 pts</text></g><g class="dr-up" style="animation-delay:0.27s"><text x="6" y="88" class="mono-s">ACCT 2088</text><rect x="150" y="80" width="96" height="10" rx="2" fill="#2d8a4e" class="dr-bar" style="animation-delay:0.32s"/><text x="254" y="89" class="mono-g">+1.1 pts</text></g><g class="dr-up" style="animation-delay:0.39s"><text x="6" y="108" class="mono-s">ACCT 3310</text><rect x="150" y="100" width="150" height="10" rx="2" fill="#2d8a4e" class="dr-bar" style="animation-delay:0.44s"/><text x="308" y="109" class="mono-g">+4.6 pts</text></g><text x="6" y="126" class="mono-s">ONE QUESTION, SPANNING DOCUMENT THROUGH LEDGER</text></svg>
-          <p class="cap">Margin movement by account, computed from the same documents the audit trail rests on.</p>
-        </div>
-      </div>
-    </div>
-  </div>
+<section class="on-dark tm-st">
+  <div class="container"><div class="qv-stats four"><div><b>$300K</b><span>Over-accrual flagged in the first month</span></div><div><b>+$750k</b><span>Of accruals settled against real invoices in one cycle</span></div><div><b>3+ days</b><span>Of manual matching saved each month</span></div><div><b>Six figures</b><span>Of purchasing savings proven</span></div></div></div>
 </section>
 
-<!-- PROOF -->
 <section class="bordered bg-white">
   <div class="container">
-    <div class="section-intro">
-      <span class="label reveal">// In practice</span>
-      <h2 class="reveal d1">A lumber and millwork manufacturer</h2>
-    </div>
-    <div class="ex-grid reveal d2">
-      <div class="ex"><span class="who">// Before</span><p style="font-size:15.5px">Group margin was reported monthly from a workbook nobody outside finance could check. Purchasing ran across a long tail of suppliers with no like-for-like comparison, and the same customer appeared under several spellings.</p></div>
-      <div class="ex"><span class="who">// With Quarri</span><p style="font-size:15.5px">Quarri matched purchase, receipt and invoice line by line, tracing a <b>unit-of-measure error</b> that had inflated purchase spend for years and surfacing a <b>six-figure procurement saving</b>. Separating inter-branch transfers from trading activity turned a reported loss back into a healthy lifetime margin. The rebuilt reporting was checked against the platform total and agreed to <b>$126 on over $26M</b>, with <b>zero arithmetic failures across 267 independent checks</b>. <a href="case-studies/input-costs-and-receivables.html">Read the case study</a>.</p></div>
-    </div>
+    <div class="section-intro" style="margin-bottom:0"><span class="label reveal">// Also built</span><h2 class="reveal d1">Other apps <span class="coral">for finance teams.</span></h2></div>
+    <div class="al"><div><h3>Group accounts</h3><p>Each company and the group, with intercompany trading taken out.</p></div><div><h3>Collections</h3><p>Who owes what, who owns the account, and what they still have on order.</p></div><div><h3>Cost to serve</h3><p>Freight, handling and order costs charged to the customers who cause them.</p></div></div>
   </div>
 </section>
 
-<!-- ON THE ROADMAP -->
-<section>
+<section class="bordered bg-white">
   <div class="container">
-    <div class="soon-block reveal">
-      <div>
-        <span class="sb-tag">Coming soon</span>
-        <h3>Agents that close and chase.</h3>
-        <p>Everything above works out the answer and hands it to you. The next step is letting it act. An agent that drafts the accrual when the cycle opens, flags the items that will not tie before you go looking, and chases the invoice that has quietly gone past terms. You approve a decision instead of assembling one.</p>
-        <ul><li>Accruals drafted the day the cycle opens</li><li>Items that will not tie flagged before you look</li><li>Every action proposed for approval, never taken quietly</li></ul>
-      </div>
-      <div class="sb-vis">
-        <div class="wf-panel">
-          <div class="pt"><span>// In design</span><em>not yet deployed</em></div>
-          <svg viewBox="0 0 360 130" aria-hidden="true"><text x="6" y="12" class="mono-s">THIS WEEK</text><text x="96" y="12" class="mono-s">MON</text><text x="274" y="12" class="mono-s">FRI</text><line x1="6" y1="18" x2="354" y2="18" stroke="rgba(255,255,255,.14)"/><g class="dr-up" style="animation-delay:0.10s"><text x="6" y="39" class="mono-s">CLOSE</text><rect x="96" y="30" width="200" height="12" rx="2" fill="rgba(255,255,255,.05)"/><rect x="116" y="30" width="60" height="12" rx="2" fill="none" stroke="rgba(255,255,255,.30)" stroke-dasharray="2 3"/><rect x="116" y="30" width="88" height="12" rx="2" fill="#c0392b" class="dr-bar" style="animation-delay:0.16s"/></g><g class="dr-up" style="animation-delay:0.20s"><text x="6" y="60" class="mono-s">ACCRUAL</text><rect x="96" y="51" width="200" height="12" rx="2" fill="rgba(255,255,255,.05)"/><rect x="188" y="51" width="40" height="12" rx="2" fill="none" stroke="rgba(255,255,255,.30)" stroke-dasharray="2 3"/><rect x="128" y="51" width="40" height="12" rx="2" fill="#2d8a4e" class="dr-bar" style="animation-delay:0.26s"/></g><g class="dr-up" style="animation-delay:0.30s"><text x="6" y="81" class="mono-s">AR CHASE</text><rect x="96" y="72" width="200" height="12" rx="2" fill="rgba(255,255,255,.05)"/><rect x="120" y="72" width="28" height="12" rx="2" fill="none" stroke="rgba(255,255,255,.30)" stroke-dasharray="2 3"/><rect x="228" y="72" width="28" height="12" rx="2" fill="#2d8a4e" class="dr-bar" style="animation-delay:0.36s"/></g><g class="dr-up" style="animation-delay:0.40s"><text x="6" y="102" class="mono-s">REPORT</text><rect x="96" y="93" width="200" height="12" rx="2" fill="rgba(255,255,255,.05)"/><rect x="100" y="93" width="20" height="12" rx="2" fill="#2d8a4e" class="dr-bar" style="animation-delay:0.46s"/></g><text x="6" y="124" class="mono-s">DASHED IS WHERE IT SAT &middot; SOLID IS WHAT THE AGENT PROPOSES</text></svg>
-          <p class="cap">A design sketch rather than a screenshot. Not deployed today, and every action would come to you for approval.</p>
-        </div>
-      </div>
-    </div>
+    <article class="qs-row alt" style="margin-top:0">
+      <div class="qs-copy"><span class="label">// Ask it anything</span><h3 style="margin-top:14px">Questions it answers</h3><ul class="tl-q"><li>Why did margin fall in November?</li><li>Which accounts are over their limit?</li><li>What is still unmatched from last month?</li><li>How much cash is tied up in old stock?</li></ul></div>
+      <div class="qs-box"><div class="qs is1 is2 is3" data-t="300,2100,2700" role="img" aria-label="The value of stock more than a year old"><div class="qs-win qs-soft" style="left:8%;top:10%;padding:.95em 1.2em;font-size:1.06em"><span class="qs-type t1">How much cash is tied up in old stock?</span></div><div class="qs-win qs-soft" style="left:8%;right:8%;top:30%;bottom:12%;padding:1.5em 1.7em"><div class="qs-ttl">Stock over a year old</div><div class="qs-ln qs-fade f2 d0"><span style="width:7.500em">Softwood</span><div style="flex:1"><em style="display:block;--v:70%"></em></div><b style="font-weight:400">$410k</b></div><div class="qs-ln qs-fade f3 hot"><span style="width:7.500em">Hardwood</span><div style="flex:1"><em style="display:block;--v:84%"></em></div><b style="font-weight:400">$495k</b></div><div class="qs-ln qs-fade f2 d2"><span style="width:7.500em">Plywood</span><div style="flex:1"><em style="display:block;--v:30%"></em></div><b style="font-weight:400">$175k</b></div></div></div></div>
+    </article>
   </div>
 </section>
 
-<!-- ADJACENT LINKS -->
-<section>
+<section class="bordered">
   <div class="container">
-    <div class="section-intro" style="margin-bottom:clamp(24px,3vw,40px)">
-      <span class="label reveal">// Where to next</span>
-      <h2 class="reveal d1">The rest of <span class="coral">the picture.</span></h2>
-    </div>
-    <div class="xlinks reveal d1">
-      <a href="operations-teams.html" class="xlink" style="background-image:url(images/opt/pexels-mandiri-abadi-396768996-14805033-sm.webp)">
-        <div class="xin"><span class="xd">// The other side of the house</span><h3>Operations</h3><span class="xgo">Explore &rarr;</span></div>
-      </a>
-      <a href="how-it-works.html" class="xlink" style="background-image:url(images/opt/forestry-vertical-page-1-sm.webp)">
-        <div class="xin"><span class="xd">// Under the hood</span><h3>How it works</h3><span class="xgo">Explore &rarr;</span></div>
-      </a>
-    </div>
+    <article class="qs-row" style="margin-top:0">
+      <div class="qs-copy"><span class="label">// In practice</span><h3 style="margin-top:14px">Automated <span style="white-space:nowrap">month-end</span> matching</h3><p>Quarri matches more than 100 files every cycle for a forestry group&rsquo;s finance team. This saves them three days a month, and the first month flagged $300K of over-accrual.</p>
+        <div class="qs-btns" style="margin-top:28px"><a href="case-studies/stumpage-reconciliation.html" class="btn btn-primary">Read the case study <span class="arw">&rarr;</span></a></div></div>
+      <div class="tl-ph" role="img" aria-label="Bundles of paper records" style="background-image:url('images/opt/bundled-paper-records.webp')"></div>
+    </article>
   </div>
 </section>
 
-<!-- CTA -->
-<!-- READING:START, generated by _sync_corpus.py, do not hand-edit -->
-<section class="bordered reading-for">
+<section class="bordered bg-white">
   <div class="container">
-    <span class="label">// Reading for finance and strategy</span>
-    <div class="hub-grid" style="margin-top:22px"><a class="hub-card" href="insights/data-platform-data-warehouse-or-new-erp.html" data-aud="Finance and strategy"><span class="hc-t">Does a forest products business need a data platform, a data warehouse or a new ERP?</span><span class="hc-d">It depends where your wrong numbers come from: bad entry points to the ERP, short history to a warehouse, disagreeing systems to a platform.</span></a><a class="hub-card" href="insights/should-you-replace-your-erp-or-put-a-data-layer-over-it.html" data-aud="Finance and strategy"><span class="hc-t">Should you replace your ERP or put a data layer over it?</span><span class="hc-d">Replace it when it can&#x27;t be supported or can&#x27;t record the business. If replacement is coming, a data layer built first can carry the history across.</span></a><a class="hub-card" href="insights/why-do-reports-from-different-systems-never-agree.html" data-aud="Finance and strategy"><span class="hc-t">Why do reports from different systems never agree?</span><span class="hc-d">Different definitions, different moments, or an error. A re-run test separates timing from the rest, including figures for closed months that keep moving.</span></a><a class="hub-card" href="insights/what-does-ai-do-in-a-forest-products-back-office.html" data-aud="Finance and strategy"><span class="hc-t">What does AI do in a forest products company&#x27;s back office?</span><span class="hc-d">The generic uses are payables and knowledge search. The timber-specific one is matching loads, rates and settlements to what was booked.</span></a><a class="hub-card" href="insights/can-ai-be-trusted-with-timber-numbers.html" data-aud="Finance and strategy"><span class="hc-t">Can AI be trusted with timber numbers?</span><span class="hc-d">Not as a system, only answer by answer. Trust a figure when it comes with the records behind it and a check that every record was counted.</span></a><a class="hub-card" href="insights/can-you-ask-your-erp-questions-in-plain-english.html" data-aud="Finance and strategy"><span class="hc-t">Can you ask your ERP questions in plain English?</span><span class="hc-d">Yes. AI writes the query much better than it did. Whether the answer is right depends on written definitions of what your ERP&#x27;s fields mean, and a test.</span></a></div>
-    <a class="hub-more" href="insights.html">All insights &rarr;</a>
+    <div class="section-intro" style="margin-bottom:0"><span class="label reveal">// By operation</span><h2 class="reveal d1">Who we <span class="coral">work with.</span></h2></div>
+    <div class="vcs fourup"><a href="forest-management.html" class="vc"><div class="vp" role="img" aria-label="Dense stand of tall conifers" style="background-image:url('images/opt/forestry-vertical-page-1.webp')"><h3>Forest Management</h3></div></a><a href="sawmills.html" class="vc"><div class="vp" role="img" aria-label="Packs of sawn lumber in a mill yard" style="background-image:url('images/opt/oak-packs-grade-tag.webp')"><h3>Sawmills</h3></div></a><a href="wood-products.html" class="vc"><div class="vp" role="img" aria-label="Operator running a CNC milling machine" style="background-image:url('images/opt/pexels-mandiri-abadi-396768996-14805033.webp')"><h3>Wood Products</h3></div></a><a href="pulp-paper-packaging.html" class="vc"><div class="vp" role="img" aria-label="Rolls of kraft paper" style="background-image:url('images/opt/kraft-paper-rolls.webp')"><h3>Pulp, Paper &amp; Packaging</h3></div></a></div>
   </div>
 </section>
-<!-- READING:END -->
 
-<section class="on-dark cta cta-forest" style="background-image:url('images/opt/pexels-nc-farm-bureau-mark-12278574.webp')">
+<section class="bordered bg-white">
+  <div class="container">
+    <div class="section-intro" style="margin-bottom:0"><span class="label reveal">// Reading</span><h2 class="reveal d1">For finance <span class="coral">teams.</span></h2></div>
+    <div class="qv-list rd" style="margin-top:34px"><a href="insights/data-platform-data-warehouse-or-new-erp.html"><span>Does a forest products business need a data platform, a data warehouse or a new ERP?</span><span class="arw">&rarr;</span></a><a href="insights/should-you-replace-your-erp-or-put-a-data-layer-over-it.html"><span>Should you replace your ERP or put a data layer over it?</span><span class="arw">&rarr;</span></a><a href="insights/why-do-reports-from-different-systems-never-agree.html"><span>Why do reports from different systems never agree?</span><span class="arw">&rarr;</span></a><a href="insights/what-does-ai-do-in-a-forest-products-back-office.html"><span>What does AI do in a forest products company&#x27;s back office?</span><span class="arw">&rarr;</span></a><a href="insights/can-ai-be-trusted-with-timber-numbers.html"><span>Can AI be trusted with timber numbers?</span><span class="arw">&rarr;</span></a><a href="insights/can-you-ask-your-erp-questions-in-plain-english.html"><span>Can you ask your ERP questions in plain English?</span><span class="arw">&rarr;</span></a></div>
+  </div>
+</section>
+
+<section class="on-dark cta cta-forest" style="background-image:url('images/opt/conifer-canopy-texture.webp')">
   <div class="container">
     <h2 class="display reveal">See it on <span class="coral">your own data.</span></h2>
-    <p class="lead reveal d1">Live in two weeks, on the systems you already run.</p>
+    <p class="lead reveal d1">Quarri live on your ERP within 30 days.</p>
     <div class="hero-cta reveal d2">
-      <a href="book-a-demo.html" class="btn btn-primary">Request a demo <span class="arw">&rarr;</span></a>
+      <a href="book-a-demo.html" class="btn btn-primary">Book a call <span class="arw">&rarr;</span></a>
       <a href="how-it-works.html" class="btn btn-ghost">How it works <span class="arw">&rarr;</span></a>
     </div>
   </div>
@@ -514,7 +291,7 @@
       <div>
         <h4>Platform</h4>
         <ul>
-          <li><a href="index.html#platform">Quarri Platform</a></li>
+          <li><a href="platform.html">Quarri Platform</a></li>
           <li><a href="how-it-works.html">How We Work</a></li>
           <li><a href="security.html">Security</a></li>
           <li><a href="pricing.html">Pricing</a></li>
@@ -538,10 +315,12 @@
           <li><a href="case-studies.html">Case studies</a></li>
           <li><a href="insights.html">Insights</a></li>
           <li><a href="faq.html">FAQ</a></li>
-          <li><a href="book-a-demo.html">Request a demo</a></li>
-          <li><a href="https://app.quarri.ai/signup">Start free</a></li>
+          <li><a href="support.html">Support</a></li>
+          <li><a href="book-a-demo.html">Book a call</a></li>
+          <li><a href="https://app.quarri.ai/signup">Try Quarri free</a></li>
           <li><a href="privacy.html">Privacy</a></li>
           <li><a href="terms.html">Terms</a></li>
+          <li><a href="free-tier-terms.html">Free tier terms</a></li>
           <li><a href="https://www.linkedin.com/company/quarri" rel="me noopener" target="_blank">LinkedIn</a></li>
         </ul>
       </div>
@@ -599,7 +378,8 @@
   }
 })();
 </script>
-<script src="assets/consent.js?v=153" defer></script>
-<script src="assets/blueprint.js?v=153" defer></script>
+<script src="assets/scenes.js?v=245" defer></script>
+<script src="assets/consent.js?v=245" defer></script>
+<script src="assets/blueprint.js?v=245" defer></script>
 </body>
 </html>

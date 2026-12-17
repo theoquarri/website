@@ -28,7 +28,7 @@
   /* Text */
   --ink:        #111111;
   --ink-2:      #555555;
-  --ink-3:      #888888;
+  --ink-3:      #696969;
   --on-dark:    #b0aea5;
 
   /* Lines */
@@ -50,9 +50,9 @@
   --font:  'Archivo', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --mono:  'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace;
 
-  --t-display: clamp(40px, 5.4vw, 76px);
+  --t-display: clamp(38px, 4.2vw, 60px);   /* page titles; only the homepage headline is bigger (Theo, 15 Dec 2026) */
   --t-h1:      clamp(34px, 4.4vw, 60px);
-  --t-h2:      clamp(28px, 3.2vw, 44px);
+  --t-h2:      clamp(32px, 3.5vw, 50px);
   --t-h3:      clamp(18px, 1.6vw, 22px);
   --t-lead:    clamp(17px, 1.35vw, 20px);
   --t-body:    16px;
@@ -71,8 +71,8 @@
 
   /* Drafting ink. --bp on light surfaces, --bp-d on dark, --bpo is how far
      a corner mark overruns its box. */
-  --bp:   rgba(17,17,17,.34);
-  --bp-d: rgba(255,255,255,.34);
+  --bp:   rgba(17,17,17,.13);
+  --bp-d: rgba(255,255,255,.17);
   --bpo:  6px;
   /* One label spec for every mono drafting label, keyed to footer h4. */
   --bp-lab: 11px;
@@ -238,7 +238,7 @@ h4{ font-weight:500 }
 .nav-links .nav-pair:hover a:hover, .nav-links .nav-pair a:focus-visible{ background:var(--ink); color:var(--white) }
 
 /* ---------- Reveal ---------- */
-.reveal{ opacity:0; transform:translateY(20px); transition:opacity .8s var(--ease), transform .8s var(--ease) }
+:where(html.js) .reveal{ opacity:0; transform:translateY(20px); transition:opacity .8s var(--ease), transform .8s var(--ease) }
 .reveal.in{ opacity:1; transform:none }
 .d1{ transition-delay:.08s } .d2{ transition-delay:.16s } .d3{ transition-delay:.24s } .d4{ transition-delay:.32s }
 @media (prefers-reduced-motion: reduce){
@@ -287,3 +287,43 @@ footer ul a:hover{ color:var(--white) }
 /* Inline SVG rects carry their own corner radius as attributes, which CSS
    radius rules cannot reach. */
 svg rect{ rx:0; ry:0 }
+
+/* slide between pages. assets/slide.js decides the direction; browsers without view transitions just load the page */
+@media (prefers-reduced-motion:no-preference){
+  @view-transition{navigation:auto}
+  .nav{view-transition-name:site-nav}
+  ::view-transition-group(site-nav){z-index:10}
+  ::view-transition-old(root),::view-transition-new(root){animation-duration:.55s;animation-timing-function:cubic-bezier(.22,.8,.24,1);animation-fill-mode:both;mix-blend-mode:normal}
+  ::view-transition-old(root){animation-name:pgOutL}
+  ::view-transition-new(root){animation-name:pgInR}
+  html:active-view-transition-type(back)::view-transition-old(root){animation-name:pgOutR}
+  html:active-view-transition-type(back)::view-transition-new(root){animation-name:pgInL}
+}
+@keyframes pgOutL{to{transform:translateX(-100%)}}
+@keyframes pgInR{from{transform:translateX(100%)}}
+@keyframes pgOutR{to{transform:translateX(100%)}}
+@keyframes pgInL{from{transform:translateX(-100%)}}
+
+.hero-split .display{font-size:clamp(40px, 5.4vw, 76px)}
+.cta h2.display, .band-xl .bx h2{font-size:var(--t-h2)!important}
+
+/* ---- PHONES (Opus visual test, 15 Dec 2026) ---- */
+p{ text-wrap:pretty }
+@media (max-width:1080px){
+  html:has(.nav.open){ overflow:hidden }
+  .nav-toggle{ width:44px; height:44px; margin-right:-11px; display:grid; place-items:center; line-height:1 }
+  .nav.open .nav-toggle{ font-size:0 }
+  .nav.open .nav-toggle::before{ content:"\2715"; font-size:21px }
+  .nav.open .nav-links{ gap:0; font-size:17px; padding:6px var(--gutter) 28px; align-items:stretch; max-height:calc(100dvh - 70px) }
+  .nav-links > a, .nav-links .nav-group > a{ min-height:50px; padding:0 !important; display:flex; align-items:center; border-bottom:1px solid var(--rule) }
+  .nav-links > a, .nav-links .nav-group > a{ font-size:17px !important } .nav-links .nav-group{ width:100% } .nav-links .nav-group > a::after{ margin-right:5px }
+  .nav-pop a{ min-height:50px }
+  .nav-links .nav-pair{ display:grid; grid-template-columns:1fr 1fr; margin-top:22px; width:100% }
+  .nav-links .nav-pair a{ height:50px; font-size:16px; min-width:0 }
+}
+@media (max-width:760px){
+  .btn{ min-height:48px; font-size:16px }
+  .ck-prefs{ display:inline-block; padding:12px 0 } .fb-social{ width:44px; height:44px }
+  .footer-top{ grid-template-columns:1fr 1fr; gap:30px 24px } .footer-top > div:first-child, .footer-top > div:last-child{ grid-column:1 / -1 }
+  .footer-top > div:last-child ul{ display:block; columns:2; column-gap:24px } footer li{ break-inside:avoid } footer li a{ display:inline-block; padding:5px 0 }
+}

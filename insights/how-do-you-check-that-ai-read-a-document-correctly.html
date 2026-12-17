@@ -35,8 +35,9 @@
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap"></noscript>
-<link rel="stylesheet" href="../styles.css?v=153">
-<link rel="stylesheet" href="../components.css?v=153">
+<link rel="stylesheet" href="../styles.css?v=245">
+<link rel="stylesheet" href="../components.css?v=245">
+<meta name="quarri-modified" content="2026-12-17">
 <meta name="quarri-corpus" content="article">
 <meta name="quarri-section" content="Documents and paperwork">
 <meta name="quarri-section-url" content="https://quarri.ai/insights/documents-and-paperwork.html">
@@ -46,6 +47,7 @@
 <meta name="quarri-hero" content="https://quarri.ai/images/opt/lumber-packs-grade-marks.webp">
 <meta name="quarri-hero-alt" content="Stacked lumber packs marked with red chalk numbers and tags">
 <link rel="preload" as="image" href="../images/opt/lumber-packs-grade-marks.webp" fetchpriority="high">
+<script src="../assets/slide.js?v=245"></script>
 
 <script type="application/ld+json" id="quarri-schema">
 {
@@ -155,7 +157,8 @@
       "breadcrumb": {
         "@id": "https://quarri.ai/insights/how-do-you-check-that-ai-read-a-document-correctly.html#breadcrumb"
       },
-      "datePublished": "2026-09-28"
+      "datePublished": "2026-09-28",
+      "dateModified": "2026-12-17"
     },
     {
       "@type": "Person",
@@ -211,8 +214,8 @@
       <div class="nav-group">
         <a href="../how-it-works.html" tabindex="0" data-t="open" onclick="if(innerWidth<=1080){event.preventDefault();this.parentNode.classList.toggle(this.dataset.t)}">How it works</a>
         <div class="nav-pop">
-          <a class="np-ic" href="../index.html#platform"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
-          <a class="np-ic" href="../how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">A layer, not a migration</span></a>
+          <a class="np-ic" href="../platform.html"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
+          <a class="np-ic" href="../how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">From first connection to training</span></a>
         </div>
       </div>
       <div class="nav-group">
@@ -239,15 +242,15 @@
         </div>
       </div>
       <a href="../about.html">About</a>
-      <a href="https://app.quarri.ai/signup" class="nav-login">Sign in</a>
-      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Start free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="../book-a-demo.html">Request a demo <span class="arw" aria-hidden="true">&rarr;</span></a></span>
+      <a href="https://app.quarri.ai/login" class="nav-login">Sign in</a>
+      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Try Quarri free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="../book-a-demo.html">Book a call <span class="arw" aria-hidden="true">&rarr;</span></a></span>
     </nav>
   </div>
 </header>
 
 <div role="img" aria-label="Stacked lumber packs marked with red chalk numbers and tags" class="art-hero" style="background-image:url('../images/opt/lumber-packs-grade-marks.webp')">
   <div class="in">
-    <span class="meta">Documents and paperwork &middot; 28 Sep 2026</span>
+    <span class="meta">Documents and paperwork &middot; 28 Sep 2026 &middot; Updated Dec 2026</span>
     <h1>How do you check that AI read a document correctly?</h1>
     <p class="byline">Theo Leslie &middot; 4 min read</p>
   </div>
@@ -257,8 +260,8 @@
   <a class="art-back" href="documents-and-paperwork.html">&larr; Documents and paperwork</a>
 
   <p class="standfirst">Mostly with checks that don't depend on a person spotting the error. First, the document's own arithmetic: net against gross less tare, lines times rates against the total. Second, a match to another record: the ticket against the load in the scale system, the settlement against the contract. Third, where a person does review, show each extracted value next to the part of the image it came from, so they check the source rather than the answer. Fourth, audit the checks themselves now and then, by planting known errors and counting how many are caught.</p>
-  <h2>What the usual answer says</h2>
-  <p>The usual advice is to use confidence scores, send low-confidence fields to a person, add validation rules and spot-check against the original. All sensible. It treats human review as the safety net. The evidence says the net has holes, and that how the review is set up decides how big they are.</p>
+  <h2>Confidence scores, rules and spot checks</h2>
+  <p>The usual advice is to use confidence scores, send low-confidence fields to a person, add validation rules and spot-check against the original. That advice relies on human review to catch what the tool misses. The evidence says reviewers miss errors too, and that how the review is set up decides how many.</p>
   <figure class="art-fig">
   <svg viewBox="0 0 720 340" role="img" aria-label="Four layers of checks on an extracted settlement statement, as a narrowing funnel: arithmetic, record match, grounded review and a planted-error audit, each with the kind of error it catches">
     <defs><marker id="ah-074" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#888888"/></marker><marker id="ahc-074" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#da7756"/></marker></defs>
@@ -295,7 +298,7 @@
   <p>The authors conclude that success depends on the algorithm and equally on "who reviews AI outputs and how review processes are structured". The participants were a crowd doing an annotation task, and trained clerks reviewing their own suppliers' documents may do better. Our inference is that the direction holds: a reviewer looking at a clean extracted figure is inclined to accept it.</p>
   <h2>Why confidence thresholds are not enough</h2>
   <p>Confidence scores decide which fields a person sees, so they deserve their own check. ConfBench, <a href="https://arxiv.org/abs/2608.01792" target="_blank" rel="noopener">published in August 2026</a> by Priyashree Roy and colleagues at Amazon Web Services, which sells document extraction, tested confidence estimates on 1,346 degraded document variants and more than 70,000 field-level evaluations. It found calibration "varies widely across models, from near-perfect to severely overconfident". With an overconfident model, the wrong fields never reach review at all. The paper also finds a remedy: "per-model post-hoc correction rescales these absolute confidence values for threshold-based routing". So a threshold can be made to work, but it has to be set for the model in use. We would recalibrate on a sample of your own documents whenever the tool's model changes.</p>
-  <h2>Checks that don't need anyone to notice</h2>
+  <h2>Automatic checks on a document</h2>
   <p><strong>Arithmetic.</strong> Many timber documents carry figures that must agree. Net weight equals gross less tare. Lines times rates sum to the total. Deductions match the contract terms. A field that breaks the arithmetic is flagged whatever the confidence score says.</p>
   <p><strong>Record matches.</strong> The document should agree with something else the business holds. A ticket matches a load at the scale. A settlement's tonnage matches the tickets it covers. An invoice matches a purchase order and a receipt. A document with no match goes to a queue, not the ledger.</p>
   <p>These two catch many wrong numbers without relying on anyone's attention, though not a wrong figure that happens to fit, which is what the next two layers are for.</p>
@@ -303,8 +306,8 @@
   <p>When a person does review, change what they look at. Instead of a table of extracted values, show each value beside the crop of the page it was read from. Research on extraction is moving this way. STNet, <a href="https://arxiv.org/abs/2409.19573" target="_blank" rel="noopener">published in 2024</a> by Shuhang Liu and colleagues, is designed to "deliver precise answers with relevant vision grounding", pointing to the region of the image behind each answer. Whatever tool is used, the principle is to make the source the first thing the reviewer sees.</p>
   <p>Keep review light. Beck's finding suggests that piling corrections onto reviewers reduces care. Send them only what the mechanical checks couldn't settle.</p>
   <h2>Audit the checks</h2>
-  <p>We suggest a regular audit, quarterly for most volumes. Take a sample of documents that passed every check, including review, and plant known errors in a copy: a changed weight, a swapped product code, a missing line. Run them through the same process and count what gets caught. That rate is the real measure of the checking, and it will show whether reviewers are reading or approving.</p>
-  <h2>When it doesn't apply</h2>
+  <p>We suggest a regular audit, quarterly for most volumes. Take a sample of documents that passed every check, including review, and plant known errors in a copy: a changed weight, a swapped product code, a missing line. Run them through the same process and count what gets caught. That rate measures how good the checking is, and shows whether reviewers are reading or just approving.</p>
+  <h2>Documents that need a full read</h2>
   <p>Documents with no internal arithmetic and nothing to match against, such as the special conditions in a contract, rely on careful reading, and the reviewer should read the original, not the summary. Very low volumes may be checked in full by a person, which makes planted errors less necessary. And where extraction feeds only a search index, not the ledger, a lighter process is reasonable.</p>
   <p><a href="../operations-teams.html">Quarri for operations teams</a> is built for the people running the crews, the lines and the yard.</p>
 
@@ -334,8 +337,8 @@
 <section class="on-dark cta cta-forest" style="background-image:url('../images/opt/pexels-nc-farm-bureau-mark-12278574.webp')">
   <div class="container">
     <h2 class="display reveal">See it on <span class="coral">your own data.</span></h2>
-    <p class="lead reveal d1">Live in two weeks, on the systems you already run.</p>
-    <div class="hero-cta reveal d2"><a href="../book-a-demo.html" class="btn btn-primary">Request a demo <span class="arw">&rarr;</span></a></div>
+    <p class="lead reveal d1">Quarri live on your ERP within 30 days.</p>
+    <div class="hero-cta reveal d2"><a href="../book-a-demo.html" class="btn btn-primary">Book a call <span class="arw">&rarr;</span></a></div>
   </div>
 </section>
 
@@ -349,9 +352,10 @@
       <div>
         <h4>Platform</h4>
         <ul>
-          <li><a href="../index.html#platform">Modules</a></li>
+          <li><a href="../platform.html">Quarri Platform</a></li>
           <li><a href="../how-it-works.html">How We Work</a></li>
           <li><a href="../security.html">Security</a></li>
+          <li><a href="../pricing.html">Pricing</a></li>
         </ul>
       </div>
       <div>
@@ -360,17 +364,24 @@
           <li><a href="../forest-management.html">Forest Management</a></li>
           <li><a href="../sawmills.html">Sawmills</a></li>
           <li><a href="../wood-products.html">Wood Products</a></li>
+          <li><a href="../pulp-paper-packaging.html">Pulp, Paper &amp; Packaging</a></li>
+          <li><a href="../finance-and-strategy-teams.html">Finance &amp; Strategy</a></li>
+          <li><a href="../operations-teams.html">Operations</a></li>
         </ul>
       </div>
       <div>
         <h4>Company</h4>
         <ul>
           <li><a href="../about.html">About</a></li>
+          <li><a href="../case-studies.html">Case studies</a></li>
           <li><a href="../insights.html">Insights</a></li>
-          <li><a href="../pricing.html">Pricing</a></li>
           <li><a href="../faq.html">FAQ</a></li>
-          <li><a href="../book-a-demo.html">Request a demo</a></li>
-          <li><a href="https://app.quarri.ai/signup">Start free</a></li>
+          <li><a href="../support.html">Support</a></li>
+          <li><a href="../book-a-demo.html">Book a call</a></li>
+          <li><a href="https://app.quarri.ai/signup">Try Quarri free</a></li>
+          <li><a href="../privacy.html">Privacy</a></li>
+          <li><a href="../terms.html">Terms</a></li>
+          <li><a href="../free-tier-terms.html">Free tier terms</a></li>
           <li><a href="https://www.linkedin.com/company/quarri" rel="me noopener" target="_blank">LinkedIn</a></li>
         </ul>
       </div>
@@ -393,7 +404,7 @@
   } else { els.forEach(function(e){e.classList.add('in')}); }
 })();
 </script>
-<script src="../assets/consent.js?v=153" defer></script>
-<script src="../assets/blueprint.js?v=153" defer></script>
+<script src="../assets/consent.js?v=245" defer></script>
+<script src="../assets/blueprint.js?v=245" defer></script>
 </body>
 </html>

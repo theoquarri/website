@@ -35,8 +35,9 @@
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap"></noscript>
-<link rel="stylesheet" href="../styles.css?v=153">
-<link rel="stylesheet" href="../components.css?v=153">
+<link rel="stylesheet" href="../styles.css?v=245">
+<link rel="stylesheet" href="../components.css?v=245">
+<meta name="quarri-modified" content="2026-12-17">
 <meta name="quarri-corpus" content="article">
 <meta name="quarri-section" content="Software and systems">
 <meta name="quarri-section-url" content="https://quarri.ai/insights/software-and-systems.html">
@@ -46,6 +47,7 @@
 <meta name="quarri-hero" content="https://quarri.ai/images/opt/log-piles-mill.webp">
 <meta name="quarri-hero-alt" content="Large log piles in front of sawmill buildings under a blue sky">
 <link rel="preload" as="image" href="../images/opt/log-piles-mill.webp" fetchpriority="high">
+<script src="../assets/slide.js?v=245"></script>
 
 <script type="application/ld+json" id="quarri-schema">
 {
@@ -155,7 +157,8 @@
       "breadcrumb": {
         "@id": "https://quarri.ai/insights/what-can-sawmill-optimisation-software-do-and-what-cant-it.html#breadcrumb"
       },
-      "datePublished": "2026-09-28"
+      "datePublished": "2026-09-28",
+      "dateModified": "2026-12-17"
     },
     {
       "@type": "Person",
@@ -211,8 +214,8 @@
       <div class="nav-group">
         <a href="../how-it-works.html" tabindex="0" data-t="open" onclick="if(innerWidth<=1080){event.preventDefault();this.parentNode.classList.toggle(this.dataset.t)}">How it works</a>
         <div class="nav-pop">
-          <a class="np-ic" href="../index.html#platform"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
-          <a class="np-ic" href="../how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">A layer, not a migration</span></a>
+          <a class="np-ic" href="../platform.html"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
+          <a class="np-ic" href="../how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">From first connection to training</span></a>
         </div>
       </div>
       <div class="nav-group">
@@ -239,15 +242,15 @@
         </div>
       </div>
       <a href="../about.html">About</a>
-      <a href="https://app.quarri.ai/signup" class="nav-login">Sign in</a>
-      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Start free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="../book-a-demo.html">Request a demo <span class="arw" aria-hidden="true">&rarr;</span></a></span>
+      <a href="https://app.quarri.ai/login" class="nav-login">Sign in</a>
+      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Try Quarri free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="../book-a-demo.html">Book a call <span class="arw" aria-hidden="true">&rarr;</span></a></span>
     </nav>
   </div>
 </header>
 
 <div role="img" aria-label="Large log piles in front of sawmill buildings under a blue sky" class="art-hero" style="background-image:url('../images/opt/log-piles-mill.webp')">
   <div class="in">
-    <span class="meta">Software and systems &middot; 28 Sep 2026</span>
+    <span class="meta">Software and systems &middot; 28 Sep 2026 &middot; Updated Dec 2026</span>
     <h1>What can sawmill optimisation software do, and what can&#x27;t it?</h1>
     <p class="byline">Theo Leslie &middot; 4 min read</p>
   </div>
@@ -256,9 +259,9 @@
 <article class="article">
   <a class="art-back" href="software-and-systems.html">&larr; Software and systems</a>
 
-  <p class="standfirst">It finds the highest-value way to cut each log, or each stem, from its scanned shape and a set of rules: product dimensions, grades, lengths and a price for each. It does this faster and more consistently than a person. What it cannot do is judge its own inputs. It works within the limits of its scanner and saws, and it doesn't know whether the prices in its file still match what the products sell for. That second limit is the one a mill can check from its own records.</p>
-  <h2>What the usual answer says</h2>
-  <p>The explanations that answer this question describe scanning and algorithms at each stage of the mill, and cite gains in recovery and value per log. The better ones already separate machine optimisation, which decides each cut, from planning against the order book, which decides what to cut today. What they don't cover is the price file both depend on, or how to check it against what the products actually sold for.</p>
+  <p class="standfirst">It finds the highest-value way to cut each log, or each stem, from its scanned shape and a set of rules: product dimensions, grades, lengths and a price for each. It does this faster and more consistently than a person. It cannot judge its own inputs. It works within the limits of its scanner and saws, and it doesn't know whether the prices in its file still match what the products sell for. That second limit is the one a mill can check from its own records.</p>
+  <h2>How optimisation software is described</h2>
+  <p>Most explanations describe scanning and algorithms at each stage of the mill, and cite gains in recovery and value per log. The better ones already separate machine optimisation, which decides each cut, from planning against the order book, which decides what to cut today. They don't cover the price file both depend on, or how to check it against what the products sold for.</p>
   <figure class="art-fig">
   <svg viewBox="0 0 720 300" role="img" aria-label="The price-file check: the optimiser's value per product and the average invoiced price per product sit in different systems; compare them each period, and where the gap is large, update the file or set a demand limit">
     <defs><marker id="ah-048" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#888888"/></marker></defs>
@@ -291,27 +294,27 @@
   </svg>
   <figcaption>The optimiser cuts to the prices in its file, and it cannot tell whether they still match what the products sell for. The check sets the two side by side, product by product, each period. Diagram: Quarri.</figcaption>
 </figure>
-  <h2>Optimisers trade volume for value, as instructed</h2>
+  <h2>How optimisers trade volume for value</h2>
   <p>The clearest field comparison comes from bucking in the forest, and the logic carries to the mill. A 2018 study by Eric Labelle and Linus Huß, <a href="https://www.silvafennica.fi/article/9947" target="_blank" rel="noopener">in Silva Fennica</a>, compared manual bucking by a harvester operator with the harvester computer's optimised suggestions in a spruce stand. Product recovery "differed by 4% in undamaged trees" in favour of manual bucking. Yet "the revenue of trees subjected to optimized bucking were up to 4% higher (in average 3%)" per cubic metre. In our reading, the optimiser gave up volume to earn value because that is what its price matrix rewarded.</p>
   <p>That is the design. A 2025 open-source optimiser, BuckR, published <a href="https://doi.org/10.3390/f16050780" target="_blank" rel="noopener">in Forests</a> by Caroline Bennemann and colleagues, lists what such a tool needs: it "requires tree data and product specifications with prices as the inputs". Change the prices and the same log is cut differently.</p>
-  <h2>Each log is not the order book</h2>
-  <p>An optimiser decides one log at a time. A mill sells orders, and orders mix products and dates. Cristian Palma and colleagues, <a href="https://doi.org/10.3390/math12193029" target="_blank" rel="noopener">in Mathematics in 2024</a>, read here from the abstract, compared planning models that break customer orders into product totals with one that keeps each order whole. In a sawmill case study, the whole-order model "reduces costs by approximately 6% by enabling early order completion". It is a modelled saving in one case, and it comes from planning, which sits above the optimiser.</p>
+  <h2>Cutting to the order book</h2>
+  <p>An optimiser decides one log at a time. A mill sells orders, and orders mix products and dates. Cristian Palma and colleagues, <a href="https://doi.org/10.3390/math12193029" target="_blank" rel="noopener">in Mathematics in 2024</a>, read here from the abstract, compared planning models that break customer orders into product totals with one that keeps each order whole. In a sawmill case study, the whole-order model "reduces costs by approximately 6% by enabling early order completion". It is a modelled saving in one case, and it comes from planning, a step before the optimiser.</p>
   <p>Scheduling against the order book is a different calculation from cutting each log, and it can be done fast. From Quarri's own work with a sawmill: a production scheduler re-solves an order book in about a second, and lands within 1 to 1.6% of the best possible schedule found by exhaustive search. The schedule and the optimiser need to agree on what the mill is trying to make.</p>
   <h2>Where the data goes wrong</h2>
   <p>Many mills update price files routinely, and vendors offer tools for it. The question is whether anyone checks the result. Ask when the price file was last changed, by whom, and against what. If lumber prices for one width have fallen since it was set, the optimiser keeps favouring that width. If a grade no longer sells at its premium, the optimiser keeps chasing it.</p>
-  <p>The other gap is feedback. The optimiser records what it predicted each cut was worth, and sales records what each product actually sold for. The two sit in different systems, so the comparison has to be built.</p>
+  <p>The other gap is feedback. The optimiser records what it predicted each cut was worth, and sales records what each product actually sold for. The two are in different systems, so someone has to build the comparison.</p>
   <h2>How to check it</h2>
   <p>Give the price file an owner and a date, and keep a history of every change. Then, each period, compare the value the optimiser assigned to each product with the average invoiced price for that product. Where the gap is large, the file needs updating, or the product needs a demand limit rather than a price.</p>
   <p>Where open orders matter more than value per log, feed order quantities into the optimiser as limits or adjusted prices, rather than relying on list prices alone.</p>
-  <h2>When it doesn't apply</h2>
-  <p>Mills cutting to a fixed contract at fixed prices have less to check, though grade mix and by-product prices still move. Mills whose optimiser vendor updates price files from market data have part of this covered, though the check against invoiced prices still matters. The physical limits, such as scanner accuracy and sawline tolerances, are a separate subject, and title 22 covers how well grading scanners do. And the 2018 study was one stand with one harvester, so its 3% shows the direction of the trade, not its size elsewhere.</p>
+  <h2>Mills with fixed prices or updated price files</h2>
+  <p>Mills cutting to a fixed contract at fixed prices have less to check, though grade mix and by-product prices still move. Mills whose optimiser vendor updates price files from market data have part of this covered, though the check against invoiced prices still matters. The physical limits, such as scanner accuracy and sawline tolerances, are a separate subject, and our article on <a href="how-does-ai-lumber-grading-work.html">AI lumber grading</a> covers how well grading scanners do. And the 2018 study was one stand with one harvester, so its 3% shows the direction of the trade, not its size elsewhere.</p>
   <p><a href="../sawmills.html">Quarri for sawmills</a> is built around how a sawmill runs, from log intake to shipped order.</p>
 
   <aside class="art-related"><h2>Related reading</h2><ul><li><a href="../insights/can-ai-schedule-a-sawmill-against-open-orders.html">Can AI schedule a sawmill against open orders?</a></li><li><a href="../insights/why-does-sawmill-accounting-software-rarely-match-the-mill.html">Why does sawmill accounting software rarely match the mill?</a></li><li><a href="../insights/difference-between-ai-on-the-saw-and-ai-in-the-office.html">What is the difference between AI on the saw and AI in the office?</a></li></ul></aside>
 
   <div class="art-sources">
     <h2>Sources</h2>
-    <ol><li>Labelle and Huß, "Creation of value through a harvester on-board bucking optimization system operated in a spruce stand", Silva Fennica 52(3), 13 August 2018: <a href="https://www.silvafennica.fi/article/9947" target="_blank" rel="noopener">silvafennica.fi</a></li><li>Bennemann, Lussier and Labelle, "An Open-Source Tree Bucking Optimizer Based on Dynamic Programming", Forests 16(5), 780, 6 May 2025: <a href="https://doi.org/10.3390/f16050780" target="_blank" rel="noopener">doi.org</a></li><li>Palma, Vergara and Muñoz-Herrera, "Explicit Modeling of Multi-Product Customer Orders in a Multi-Period Production Planning Model", Mathematics 12(19), 3029, 27 September 2024: <a href="https://doi.org/10.3390/math12193029" target="_blank" rel="noopener">doi.org</a></li><li>Quarri evidence ledger, E21 (proven)</li></ol>
+    <ol><li>Labelle and Huß, "Creation of value through a harvester on-board bucking optimization system operated in a spruce stand", Silva Fennica 52(3), 13 August 2018: <a href="https://www.silvafennica.fi/article/9947" target="_blank" rel="noopener">silvafennica.fi</a></li><li>Bennemann, Lussier and Labelle, "An Open-Source Tree Bucking Optimizer Based on Dynamic Programming", Forests 16(5), 780, 6 May 2025: <a href="https://doi.org/10.3390/f16050780" target="_blank" rel="noopener">doi.org</a></li><li>Palma, Vergara and Muñoz-Herrera, "Explicit Modeling of Multi-Product Customer Orders in a Multi-Period Production Planning Model", Mathematics 12(19), 3029, 27 September 2024: <a href="https://doi.org/10.3390/math12193029" target="_blank" rel="noopener">doi.org</a></li></ol>
   </div>
 
   <p class="art-about">Quarri is an AI-native data platform for the timber supply chain. It connects buying, production, sales and inventory for forest management, sawmill, wood products and pulp, paper and packaging operators.</p>
@@ -333,8 +336,8 @@
 <section class="on-dark cta cta-forest" style="background-image:url('../images/opt/pexels-nc-farm-bureau-mark-12278574.webp')">
   <div class="container">
     <h2 class="display reveal">See it on <span class="coral">your own data.</span></h2>
-    <p class="lead reveal d1">Live in two weeks, on the systems you already run.</p>
-    <div class="hero-cta reveal d2"><a href="../book-a-demo.html" class="btn btn-primary">Request a demo <span class="arw">&rarr;</span></a></div>
+    <p class="lead reveal d1">Quarri live on your ERP within 30 days.</p>
+    <div class="hero-cta reveal d2"><a href="../book-a-demo.html" class="btn btn-primary">Book a call <span class="arw">&rarr;</span></a></div>
   </div>
 </section>
 
@@ -348,9 +351,10 @@
       <div>
         <h4>Platform</h4>
         <ul>
-          <li><a href="../index.html#platform">Modules</a></li>
+          <li><a href="../platform.html">Quarri Platform</a></li>
           <li><a href="../how-it-works.html">How We Work</a></li>
           <li><a href="../security.html">Security</a></li>
+          <li><a href="../pricing.html">Pricing</a></li>
         </ul>
       </div>
       <div>
@@ -359,17 +363,24 @@
           <li><a href="../forest-management.html">Forest Management</a></li>
           <li><a href="../sawmills.html">Sawmills</a></li>
           <li><a href="../wood-products.html">Wood Products</a></li>
+          <li><a href="../pulp-paper-packaging.html">Pulp, Paper &amp; Packaging</a></li>
+          <li><a href="../finance-and-strategy-teams.html">Finance &amp; Strategy</a></li>
+          <li><a href="../operations-teams.html">Operations</a></li>
         </ul>
       </div>
       <div>
         <h4>Company</h4>
         <ul>
           <li><a href="../about.html">About</a></li>
+          <li><a href="../case-studies.html">Case studies</a></li>
           <li><a href="../insights.html">Insights</a></li>
-          <li><a href="../pricing.html">Pricing</a></li>
           <li><a href="../faq.html">FAQ</a></li>
-          <li><a href="../book-a-demo.html">Request a demo</a></li>
-          <li><a href="https://app.quarri.ai/signup">Start free</a></li>
+          <li><a href="../support.html">Support</a></li>
+          <li><a href="../book-a-demo.html">Book a call</a></li>
+          <li><a href="https://app.quarri.ai/signup">Try Quarri free</a></li>
+          <li><a href="../privacy.html">Privacy</a></li>
+          <li><a href="../terms.html">Terms</a></li>
+          <li><a href="../free-tier-terms.html">Free tier terms</a></li>
           <li><a href="https://www.linkedin.com/company/quarri" rel="me noopener" target="_blank">LinkedIn</a></li>
         </ul>
       </div>
@@ -392,7 +403,7 @@
   } else { els.forEach(function(e){e.classList.add('in')}); }
 })();
 </script>
-<script src="../assets/consent.js?v=153" defer></script>
-<script src="../assets/blueprint.js?v=153" defer></script>
+<script src="../assets/consent.js?v=245" defer></script>
+<script src="../assets/blueprint.js?v=245" defer></script>
 </body>
 </html>

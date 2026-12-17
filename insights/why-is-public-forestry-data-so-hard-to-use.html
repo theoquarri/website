@@ -35,8 +35,9 @@
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap"></noscript>
-<link rel="stylesheet" href="../styles.css?v=153">
-<link rel="stylesheet" href="../components.css?v=153">
+<link rel="stylesheet" href="../styles.css?v=245">
+<link rel="stylesheet" href="../components.css?v=245">
+<meta name="quarri-modified" content="2026-12-17">
 <meta name="quarri-corpus" content="article">
 <meta name="quarri-section" content="Public timber and lumber data">
 <meta name="quarri-section-url" content="https://quarri.ai/insights/public-timber-and-lumber-data.html">
@@ -46,6 +47,7 @@
 <meta name="quarri-hero" content="https://quarri.ai/images/opt/conifer-forest-clearing-aerial.webp">
 <meta name="quarri-hero-alt" content="Aerial view of dense conifer forest with a clearing">
 <link rel="preload" as="image" href="../images/opt/conifer-forest-clearing-aerial.webp" fetchpriority="high">
+<script src="../assets/slide.js?v=245"></script>
 
 <script type="application/ld+json" id="quarri-schema">
 {
@@ -155,7 +157,8 @@
       "breadcrumb": {
         "@id": "https://quarri.ai/insights/why-is-public-forestry-data-so-hard-to-use.html#breadcrumb"
       },
-      "datePublished": "2026-09-28"
+      "datePublished": "2026-09-28",
+      "dateModified": "2026-12-17"
     },
     {
       "@type": "Person",
@@ -211,8 +214,8 @@
       <div class="nav-group">
         <a href="../how-it-works.html" tabindex="0" data-t="open" onclick="if(innerWidth<=1080){event.preventDefault();this.parentNode.classList.toggle(this.dataset.t)}">How it works</a>
         <div class="nav-pop">
-          <a class="np-ic" href="../index.html#platform"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
-          <a class="np-ic" href="../how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">A layer, not a migration</span></a>
+          <a class="np-ic" href="../platform.html"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
+          <a class="np-ic" href="../how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">From first connection to training</span></a>
         </div>
       </div>
       <div class="nav-group">
@@ -239,15 +242,15 @@
         </div>
       </div>
       <a href="../about.html">About</a>
-      <a href="https://app.quarri.ai/signup" class="nav-login">Sign in</a>
-      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Start free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="../book-a-demo.html">Request a demo <span class="arw" aria-hidden="true">&rarr;</span></a></span>
+      <a href="https://app.quarri.ai/login" class="nav-login">Sign in</a>
+      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Try Quarri free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="../book-a-demo.html">Book a call <span class="arw" aria-hidden="true">&rarr;</span></a></span>
     </nav>
   </div>
 </header>
 
 <div role="img" aria-label="Aerial view of dense conifer forest with a clearing" class="art-hero" style="background-image:url('../images/opt/conifer-forest-clearing-aerial.webp')">
   <div class="in">
-    <span class="meta">Public timber and lumber data &middot; 28 Sep 2026</span>
+    <span class="meta">Public timber and lumber data &middot; 28 Sep 2026 &middot; Updated Dec 2026</span>
     <h1>Why is public forestry data so hard to use?</h1>
     <p class="byline">Theo Leslie &middot; 5 min read</p>
   </div>
@@ -257,8 +260,8 @@
   <a class="art-back" href="public-timber-and-lumber-data.html">&larr; Public timber and lumber data</a>
 
   <p class="standfirst">Mostly because it is built to answer a different question from the one an operator asks. The main national forest inventory we look at here is designed to estimate whole populations: the timber volume, growth and removals of a region. To win access to private land and protect the owners who grant it, it deliberately blurs where its plots are. Most plot coordinates are moved within half a mile, the rest up to a mile, and some private plots are swapped with similar ones in the same county. Each plot is remeasured every 5 to 10 years. Below county scale the data are designed not to locate anything. At county scale, the inventory's own published sampling errors for growth and removals are often wide.</p>
-  <h2>What the usual answer says</h2>
-  <p>The usual answer is about formats and access. A <a href="https://www.frontiersin.org/journals/forests-and-global-change/articles/10.3389/ffgc.2024.1329812/full" target="_blank" rel="noopener">2024 paper</a> by Vega-Gorgojo and colleagues puts it well. Governments, they write, "typically employ disparate data formats (sometimes proprietary ones) and published datasets are commonly disconnected from other sources, including previous versions of such datasets." Using one inventory's raw files, they note, "requires a suitable computing environment with a Microsoft Access license, non-trivial database skills, and good knowledge of the schema and ID codes". That is real. It suggests better portals would fix the problem, and for the inventory's plots, much of the difficulty is deliberate.</p>
+  <h2>Formats, licences and database skills</h2>
+  <p>Most explanations are about formats and access. A <a href="https://www.frontiersin.org/journals/forests-and-global-change/articles/10.3389/ffgc.2024.1329812/full" target="_blank" rel="noopener">2024 paper</a> by Vega-Gorgojo and colleagues puts it well. Governments, they write, "typically employ disparate data formats (sometimes proprietary ones) and published datasets are commonly disconnected from other sources, including previous versions of such datasets." Using one inventory's raw files, they note, "requires a suitable computing environment with a Microsoft Access license, non-trivial database skills, and good knowledge of the schema and ID codes". Better portals would fix some of that, but for the inventory's plots, much of the difficulty is deliberate.</p>
   <figure class="art-fig">
   <svg viewBox="0 0 720 300" role="img" aria-label="Median county sampling errors at the 68% confidence level in the 2019 county estimates: 24% for net volume across 1,672 counties, 34% for annual growth across 1,542, and 62% for annual removals across 1,324, 859 of which had errors of 50% or more">
     <defs><marker id="ah-116" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#888888"/></marker><marker id="ac-116" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#da7756"/></marker></defs>
@@ -285,7 +288,7 @@
   </svg>
   <figcaption>At county scale, a removals estimate is a direction, not a number. Aggregating counties into a supply area narrows the error. Diagram: Quarri.</figcaption>
 </figure>
-  <h2>Blurred on purpose</h2>
+  <h2>Why plot locations are altered</h2>
   <p>The inventory's <a href="https://research.fs.usda.gov/programs/fia/sds" target="_blank" rel="noopener">spatial data services page</a>, last updated in August 2025, explains why. Plots are located by GPS, and ownership maps are public, so publishing exact plot locations would be "tantamount to revealing the owner's name and thus violating the law". The policy ensures that "data for any plot cannot be linked with certainty to the participating private landowner".</p>
   <p>So the coordinates are altered. The "fuzzing" procedure relocates most plot coordinates "within one-half mile of their actual coordinates, with the remainder relocated up to 1 mile". That means "the actual plot location is generally masked within a 500-acre area". On private forest land, some plots are also swapped with similar plots in the same county, "for a total swapping of between 0 and 25 percent". The stated aim is to keep the "ecological signal" while introducing "enough uncertainty to decouple the plot-landowner relationship". Known locations could also tempt people to alter conditions on the plot, harming "the integrity of data that are collected the next time the plot is measured (in 5 to 10 years)".</p>
   <p>Access to the true locations is by agreement, and the page warns that approval "will take several months and may not be approved". At the time of writing it also says: "Due to the recent reduction of the federal workforce, we cannot process requests for confidential information at this time."</p>
@@ -297,9 +300,9 @@
   <p>Other public series have their own limits, such as late releases and unpublished estimates. Eurostat's <a href="https://ec.europa.eu/eurostat/cache/metadata/en/for_rpt_esms.htm" target="_blank" rel="noopener">forestry metadata</a>, for example, warns of delays of "up to 4 months late for wood products". Each is manageable once it is known.</p>
   <h2>Using it at the right scale</h2>
   <p>Use inventory estimates for supply areas large enough that the published error is acceptable, and quote the error with the figure. Keep the release each figure came from, since later releases revise earlier ones. For a single tract, public data adds context the tract's own records can't: whether the surrounding area is being cut faster than it grows, within an error you can state.</p>
-  <h2>Where AI helps</h2>
+  <h2>Pulling tables with their sampling error</h2>
   <p>AI helps with the mechanics: pulling tables, reading method notes, keeping each figure with its sampling error and release date, and aggregating counties until the error falls below a threshold you set. It shouldn't be pointed at recovering true plot locations, because the fuzzing and swapping exist to keep the inventory within the law that protects its landowners.</p>
-  <h2>When it doesn't apply</h2>
+  <h2>Analysts with access to the confidential data</h2>
   <p>Analysts with an approved agreement for the confidential data can work at finer scales, when such requests are being processed. Other countries' inventories follow their own rules, which we haven't checked here. For regional supply analysis, the public data is already at about the right scale.</p>
   <p><a href="../forest-management.html">Quarri for forest management</a> is built around how a forest operation runs, from the cruise to the settled account.</p>
 
@@ -329,8 +332,8 @@
 <section class="on-dark cta cta-forest" style="background-image:url('../images/opt/pexels-nc-farm-bureau-mark-12278574.webp')">
   <div class="container">
     <h2 class="display reveal">See it on <span class="coral">your own data.</span></h2>
-    <p class="lead reveal d1">Live in two weeks, on the systems you already run.</p>
-    <div class="hero-cta reveal d2"><a href="../book-a-demo.html" class="btn btn-primary">Request a demo <span class="arw">&rarr;</span></a></div>
+    <p class="lead reveal d1">Quarri live on your ERP within 30 days.</p>
+    <div class="hero-cta reveal d2"><a href="../book-a-demo.html" class="btn btn-primary">Book a call <span class="arw">&rarr;</span></a></div>
   </div>
 </section>
 
@@ -344,9 +347,10 @@
       <div>
         <h4>Platform</h4>
         <ul>
-          <li><a href="../index.html#platform">Modules</a></li>
+          <li><a href="../platform.html">Quarri Platform</a></li>
           <li><a href="../how-it-works.html">How We Work</a></li>
           <li><a href="../security.html">Security</a></li>
+          <li><a href="../pricing.html">Pricing</a></li>
         </ul>
       </div>
       <div>
@@ -355,17 +359,24 @@
           <li><a href="../forest-management.html">Forest Management</a></li>
           <li><a href="../sawmills.html">Sawmills</a></li>
           <li><a href="../wood-products.html">Wood Products</a></li>
+          <li><a href="../pulp-paper-packaging.html">Pulp, Paper &amp; Packaging</a></li>
+          <li><a href="../finance-and-strategy-teams.html">Finance &amp; Strategy</a></li>
+          <li><a href="../operations-teams.html">Operations</a></li>
         </ul>
       </div>
       <div>
         <h4>Company</h4>
         <ul>
           <li><a href="../about.html">About</a></li>
+          <li><a href="../case-studies.html">Case studies</a></li>
           <li><a href="../insights.html">Insights</a></li>
-          <li><a href="../pricing.html">Pricing</a></li>
           <li><a href="../faq.html">FAQ</a></li>
-          <li><a href="../book-a-demo.html">Request a demo</a></li>
-          <li><a href="https://app.quarri.ai/signup">Start free</a></li>
+          <li><a href="../support.html">Support</a></li>
+          <li><a href="../book-a-demo.html">Book a call</a></li>
+          <li><a href="https://app.quarri.ai/signup">Try Quarri free</a></li>
+          <li><a href="../privacy.html">Privacy</a></li>
+          <li><a href="../terms.html">Terms</a></li>
+          <li><a href="../free-tier-terms.html">Free tier terms</a></li>
           <li><a href="https://www.linkedin.com/company/quarri" rel="me noopener" target="_blank">LinkedIn</a></li>
         </ul>
       </div>
@@ -388,7 +399,7 @@
   } else { els.forEach(function(e){e.classList.add('in')}); }
 })();
 </script>
-<script src="../assets/consent.js?v=153" defer></script>
-<script src="../assets/blueprint.js?v=153" defer></script>
+<script src="../assets/consent.js?v=245" defer></script>
+<script src="../assets/blueprint.js?v=245" defer></script>
 </body>
 </html>

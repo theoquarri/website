@@ -35,8 +35,9 @@
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap"></noscript>
-<link rel="stylesheet" href="../styles.css?v=153">
-<link rel="stylesheet" href="../components.css?v=153">
+<link rel="stylesheet" href="../styles.css?v=245">
+<link rel="stylesheet" href="../components.css?v=245">
+<meta name="quarri-modified" content="2026-12-17">
 <meta name="quarri-corpus" content="article">
 <meta name="quarri-section" content="The case for a timber data platform">
 <meta name="quarri-section-url" content="https://quarri.ai/insights/the-case-for-a-timber-data-platform.html">
@@ -46,6 +47,7 @@
 <meta name="quarri-hero" content="https://quarri.ai/images/opt/server-room-aisle.webp">
 <meta name="quarri-hero-alt" content="An aisle of server racks in a data centre">
 <link rel="preload" as="image" href="../images/opt/server-room-aisle.webp" fetchpriority="high">
+<script src="../assets/slide.js?v=245"></script>
 
 <script type="application/ld+json" id="quarri-schema">
 {
@@ -155,7 +157,8 @@
       "breadcrumb": {
         "@id": "https://quarri.ai/insights/what-is-a-semantic-layer-and-why-does-ai-need-one.html#breadcrumb"
       },
-      "datePublished": "2026-09-28"
+      "datePublished": "2026-09-28",
+      "dateModified": "2026-12-17"
     },
     {
       "@type": "Person",
@@ -211,8 +214,8 @@
       <div class="nav-group">
         <a href="../how-it-works.html" tabindex="0" data-t="open" onclick="if(innerWidth<=1080){event.preventDefault();this.parentNode.classList.toggle(this.dataset.t)}">How it works</a>
         <div class="nav-pop">
-          <a class="np-ic" href="../index.html#platform"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
-          <a class="np-ic" href="../how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">A layer, not a migration</span></a>
+          <a class="np-ic" href="../platform.html"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
+          <a class="np-ic" href="../how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">From first connection to training</span></a>
         </div>
       </div>
       <div class="nav-group">
@@ -239,15 +242,15 @@
         </div>
       </div>
       <a href="../about.html">About</a>
-      <a href="https://app.quarri.ai/signup" class="nav-login">Sign in</a>
-      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Start free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="../book-a-demo.html">Request a demo <span class="arw" aria-hidden="true">&rarr;</span></a></span>
+      <a href="https://app.quarri.ai/login" class="nav-login">Sign in</a>
+      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Try Quarri free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="../book-a-demo.html">Book a call <span class="arw" aria-hidden="true">&rarr;</span></a></span>
     </nav>
   </div>
 </header>
 
 <div role="img" aria-label="An aisle of server racks in a data centre" class="art-hero" style="background-image:url('../images/opt/server-room-aisle.webp')">
   <div class="in">
-    <span class="meta">The case for a timber data platform &middot; 28 Sep 2026</span>
+    <span class="meta">The case for a timber data platform &middot; 28 Sep 2026 &middot; Updated Dec 2026</span>
     <h1>What is a semantic layer, and why does AI need one?</h1>
     <p class="byline">Theo Leslie &middot; 4 min read</p>
   </div>
@@ -257,8 +260,8 @@
   <a class="art-back" href="the-case-for-a-timber-data-platform.html">&larr; The case for a timber data platform</a>
 
   <p class="standfirst">A semantic layer is a written model of what a business's data means. It records which metrics exist, how each is calculated, which tables and joins it uses, and what every term refers to. AI needs one because without it a model guesses those meanings from column names, and a guessed meaning produces a number that looks right. A 2026 benchmark by dbt Labs, which sells a semantic layer, concludes that the main change is in how AI fails. Plausible wrong answers become errors, and questions outside the model cannot be asked until someone models them.</p>
-  <h2>What the usual answer says</h2>
-  <p>The explainers that rank for this question describe a translator. An <a href="https://mitsloan.mit.edu/ideas-made-to-matter/why-a-semantic-layer-pivotal-to-your-ai-strategy" target="_blank" rel="noopener">August 2026 MIT Sloan article</a> reports research by Barbara Wixom and colleagues at MIT's Center for Information Systems Research. It defines a semantic layer as "a system of technologies and techniques that creates and maintains a consistent, unified representation of data from different sources". It warns that without one, AI "can produce answers that are technically plausible but also incomplete, misleading, or wrong".</p>
+  <h2>The usual definition</h2>
+  <p>Most explainers describe a semantic layer as a translator. An <a href="https://mitsloan.mit.edu/ideas-made-to-matter/why-a-semantic-layer-pivotal-to-your-ai-strategy" target="_blank" rel="noopener">August 2026 MIT Sloan article</a> reports research by Barbara Wixom and colleagues at MIT's Center for Information Systems Research. It defines a semantic layer as "a system of technologies and techniques that creates and maintains a consistent, unified representation of data from different sources". It warns that without one, AI "can produce answers that are technically plausible but also incomplete, misleading, or wrong".</p>
   <figure class="art-fig">
   <svg viewBox="0 0 720 330" role="img" aria-label="Accuracy table: on in-scope questions the semantic layer beat direct SQL for both models, but on out-of-scope questions it answered 0%">
     <g font-family="Archivo, sans-serif">
@@ -296,7 +299,7 @@
   <p>A semantic layer writes each of these down once: the formula, the tables it draws on, the unit, the filters. When an AI assistant is asked for margin by customer, it picks the defined metric rather than building its own from whatever columns look relevant. If the question needs a metric nobody has defined, it says so.</p>
   <h2>Where to start</h2>
   <p>Start with the handful of metrics that decisions actually rest on, and define them before connecting any AI tool. Write each definition in words first, then as a formula tied to named tables. Test it on questions finance has already answered, and keep the list of questions the layer refuses. That list is the backlog: each refusal names a metric the business uses and has never written down.</p>
-  <h2>When it doesn't apply</h2>
+  <h2>When you can do without one</h2>
   <p>dbt Labs' own recommendation is "Text-to-SQL for ad hoc analyses and smaller datasets", and a semantic layer "for enterprise use where accuracy is critical and datasets are large, complex, or messy". A timber business with a few systems may count as small by that standard. If so, well-labelled tables and a written definitions file may give much of the benefit without a semantic-layer product. Exploratory questions, where nobody yet knows which measure matters, sit outside any semantic layer by design. And a semantic layer is only as correct as its definitions. If a formula is wrong, every answer that uses it is wrong the same way.</p>
   <p><a href="../how-it-works.html">How Quarri works</a> explains the platform as a layer over existing systems, not a migration.</p>
 
@@ -326,8 +329,8 @@
 <section class="on-dark cta cta-forest" style="background-image:url('../images/opt/pexels-nc-farm-bureau-mark-12278574.webp')">
   <div class="container">
     <h2 class="display reveal">See it on <span class="coral">your own data.</span></h2>
-    <p class="lead reveal d1">Live in two weeks, on the systems you already run.</p>
-    <div class="hero-cta reveal d2"><a href="../book-a-demo.html" class="btn btn-primary">Request a demo <span class="arw">&rarr;</span></a></div>
+    <p class="lead reveal d1">Quarri live on your ERP within 30 days.</p>
+    <div class="hero-cta reveal d2"><a href="../book-a-demo.html" class="btn btn-primary">Book a call <span class="arw">&rarr;</span></a></div>
   </div>
 </section>
 
@@ -341,9 +344,10 @@
       <div>
         <h4>Platform</h4>
         <ul>
-          <li><a href="../index.html#platform">Modules</a></li>
+          <li><a href="../platform.html">Quarri Platform</a></li>
           <li><a href="../how-it-works.html">How We Work</a></li>
           <li><a href="../security.html">Security</a></li>
+          <li><a href="../pricing.html">Pricing</a></li>
         </ul>
       </div>
       <div>
@@ -352,17 +356,24 @@
           <li><a href="../forest-management.html">Forest Management</a></li>
           <li><a href="../sawmills.html">Sawmills</a></li>
           <li><a href="../wood-products.html">Wood Products</a></li>
+          <li><a href="../pulp-paper-packaging.html">Pulp, Paper &amp; Packaging</a></li>
+          <li><a href="../finance-and-strategy-teams.html">Finance &amp; Strategy</a></li>
+          <li><a href="../operations-teams.html">Operations</a></li>
         </ul>
       </div>
       <div>
         <h4>Company</h4>
         <ul>
           <li><a href="../about.html">About</a></li>
+          <li><a href="../case-studies.html">Case studies</a></li>
           <li><a href="../insights.html">Insights</a></li>
-          <li><a href="../pricing.html">Pricing</a></li>
           <li><a href="../faq.html">FAQ</a></li>
-          <li><a href="../book-a-demo.html">Request a demo</a></li>
-          <li><a href="https://app.quarri.ai/signup">Start free</a></li>
+          <li><a href="../support.html">Support</a></li>
+          <li><a href="../book-a-demo.html">Book a call</a></li>
+          <li><a href="https://app.quarri.ai/signup">Try Quarri free</a></li>
+          <li><a href="../privacy.html">Privacy</a></li>
+          <li><a href="../terms.html">Terms</a></li>
+          <li><a href="../free-tier-terms.html">Free tier terms</a></li>
           <li><a href="https://www.linkedin.com/company/quarri" rel="me noopener" target="_blank">LinkedIn</a></li>
         </ul>
       </div>
@@ -385,7 +396,7 @@
   } else { els.forEach(function(e){e.classList.add('in')}); }
 })();
 </script>
-<script src="../assets/consent.js?v=153" defer></script>
-<script src="../assets/blueprint.js?v=153" defer></script>
+<script src="../assets/consent.js?v=245" defer></script>
+<script src="../assets/blueprint.js?v=245" defer></script>
 </body>
 </html>

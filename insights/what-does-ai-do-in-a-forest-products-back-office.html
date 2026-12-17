@@ -35,8 +35,9 @@
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap"></noscript>
-<link rel="stylesheet" href="../styles.css?v=153">
-<link rel="stylesheet" href="../components.css?v=153">
+<link rel="stylesheet" href="../styles.css?v=245">
+<link rel="stylesheet" href="../components.css?v=245">
+<meta name="quarri-modified" content="2026-12-17">
 <meta name="quarri-corpus" content="article">
 <meta name="quarri-section" content="AI in forestry and lumber">
 <meta name="quarri-section-url" content="https://quarri.ai/insights/ai-in-forestry-and-lumber.html">
@@ -46,6 +47,7 @@
 <meta name="quarri-hero" content="https://quarri.ai/images/opt/larch-patch-aerial.webp">
 <meta name="quarri-hero-alt" content="Aerial view of a patch of golden larch inside dark evergreen forest">
 <link rel="preload" as="image" href="../images/opt/larch-patch-aerial.webp" fetchpriority="high">
+<script src="../assets/slide.js?v=245"></script>
 
 <script type="application/ld+json" id="quarri-schema">
 {
@@ -155,7 +157,8 @@
       "breadcrumb": {
         "@id": "https://quarri.ai/insights/what-does-ai-do-in-a-forest-products-back-office.html#breadcrumb"
       },
-      "datePublished": "2026-09-28"
+      "datePublished": "2026-09-28",
+      "dateModified": "2026-12-17"
     },
     {
       "@type": "Person",
@@ -211,8 +214,8 @@
       <div class="nav-group">
         <a href="../how-it-works.html" tabindex="0" data-t="open" onclick="if(innerWidth<=1080){event.preventDefault();this.parentNode.classList.toggle(this.dataset.t)}">How it works</a>
         <div class="nav-pop">
-          <a class="np-ic" href="../index.html#platform"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
-          <a class="np-ic" href="../how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">A layer, not a migration</span></a>
+          <a class="np-ic" href="../platform.html"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
+          <a class="np-ic" href="../how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">From first connection to training</span></a>
         </div>
       </div>
       <div class="nav-group">
@@ -239,15 +242,15 @@
         </div>
       </div>
       <a href="../about.html">About</a>
-      <a href="https://app.quarri.ai/signup" class="nav-login">Sign in</a>
-      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Start free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="../book-a-demo.html">Request a demo <span class="arw" aria-hidden="true">&rarr;</span></a></span>
+      <a href="https://app.quarri.ai/login" class="nav-login">Sign in</a>
+      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Try Quarri free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="../book-a-demo.html">Book a call <span class="arw" aria-hidden="true">&rarr;</span></a></span>
     </nav>
   </div>
 </header>
 
 <div role="img" aria-label="Aerial view of a patch of golden larch inside dark evergreen forest" class="art-hero" style="background-image:url('../images/opt/larch-patch-aerial.webp')">
   <div class="in">
-    <span class="meta">AI in forestry and lumber &middot; 28 Sep 2026</span>
+    <span class="meta">AI in forestry and lumber &middot; 28 Sep 2026 &middot; Updated Dec 2026</span>
     <h1>What does AI do in a forest products company&#x27;s back office?</h1>
     <p class="byline">Theo Leslie &middot; 4 min read</p>
   </div>
@@ -257,8 +260,8 @@
   <a class="art-back" href="ai-in-forestry-and-lumber.html">&larr; AI in forestry and lumber</a>
 
   <p class="standfirst">In most finance teams AI does two generic jobs: answering questions from company documents, and automating the handling of supplier invoices. A forest products back office has a third job, built around records a generic finance tool isn't designed for. They include scale tickets, haul rates, stumpage and levy schedules, settlement statements, and deductions for defect and trim. Matching those records to what was booked is where we would expect AI to find the larger amounts. No published source yet measures the return on that work, so this piece sets out why, and how to test it.</p>
-  <h2>What the usual answer says</h2>
-  <p>The top results for this question are generic workflow products and an article on office AI tools: writing assistants, image generators, step-by-step automation of approvals. That is a common place to start, and none of it is specific to timber.</p>
+  <h2>General office AI tools</h2>
+  <p>Most articles on back-office AI cover generic workflow products and office tools: writing assistants, image generators, step-by-step automation of approvals. That is a common place to start, and none of it is specific to timber.</p>
   <figure class="art-fig">
   <svg viewBox="0 0 720 250" role="img" aria-label="Gartner surveys: 2025 finance AI uses, knowledge management 49%, payables automation 37%, anomaly detection 34%; 2026, 45% of finance AI investments lean towards productivity, and 20% of projects towards decision quality">
     <g font-family="Archivo, sans-serif">
@@ -290,15 +293,15 @@
 </figure>
   <h2>What finance teams use AI for</h2>
   <p>Gartner surveyed 183 finance leaders in May and June 2025. As <a href="https://ctmfile.com/story/finance-ai-adoption-holds-steady-as-treasurers-weigh-next-steps" target="_blank" rel="noopener">reported by CTMfile</a> in November, it found 59% using AI in the finance function, against 58% in 2024 and 37% in 2023. The most common uses were knowledge management at 49%, payables automation at 37%, and anomaly detection at 34%. CTMfile adds that, according to the report, 91% of respondents initially see low or moderate benefits. <a href="https://www.cfo.com/news/cfo-optimism-around-ai-rises-as-adoption-levels-off-gartner-/805868/" target="_blank" rel="noopener">CFO.com's account</a> of the same survey says 16% of respondents had no AI plans for the coming year. Gartner's own release could not be opened, so these figures come from the two trade reports.</p>
-  <p>A newer Gartner survey, of 204 finance leaders in March 2026, <a href="https://www.marketscale.com/industries/business-services/gartner-ai-platforms-market-hits-64b-in-2026-but-45-of-cfos-are-spending-it-on-the-wrong-outcomes" target="_blank" rel="noopener">reported by MarketScale</a>, found that "Forty-five percent of finance AI investments lean toward productivity" and "Only 20% of projects lean toward decision quality". The report files "automated reconciliations, invoice processing, or report generation" under productivity. On that split, matching work sits with the efficiency uses, even where it finds money.</p>
-  <h2>Where timber records sit</h2>
+  <p>A newer Gartner survey, of 204 finance leaders in March 2026, <a href="https://www.marketscale.com/industries/business-services/gartner-ai-platforms-market-hits-64b-in-2026-but-45-of-cfos-are-spending-it-on-the-wrong-outcomes" target="_blank" rel="noopener">reported by MarketScale</a>, found that "Forty-five percent of finance AI investments lean toward productivity" and "Only 20% of projects lean toward decision quality". The report files "automated reconciliations, invoice processing, or report generation" under productivity. On that split, matching work counts as efficiency, even where it finds money.</p>
+  <h2>Which records a timber back office checks</h2>
   <p>Payables tools match the documents a purchase creates. Microsoft's documentation for its ERP describes <a href="https://learn.microsoft.com/en-us/dynamics365/finance/accounts-payable/accounts-payable-invoice-matching" target="_blank" rel="noopener">invoice matching</a> as "the process of matching vendor invoice, purchase order, and product receipt information". A log or chip settlement adds records that are not part of that match: the scale ticket, the contract's rate table and the deduction schedule, which often sit in other systems or on paper. Where they do, a check that needs all of them stays manual even after payables has been automated.</p>
   <p>Anomaly detection, the third use in Gartner's list, is the generic version of this work. The timber version is specific. Does every load on the scale appear on a settlement? Does every settlement line use the contract's rate? Does the accrual match what was later invoiced?</p>
   <h2>How to test the return</h2>
   <p>Because nobody has published the return on this work, a business has to measure its own. Take one month of settlements. Check every line's rate against the contract, every load against the scale record, and every accrual against the invoice that followed. Count the exceptions and add up their value. That total, set against the time the check took, is the case for automating it or not. Repeat it for a second month before deciding, because one month can be unusual.</p>
   <h2>Where to start</h2>
   <p>List the matches your back office depends on: loads to settlements, settlements to contract rates, accruals to invoices, haul to loads. For each, estimate how often it is checked by hand and how large the amounts are. Data readiness will also set the order. Where the records aren't yet digital or joined, the generic uses may be the practical first step, and the matching comes once the data is ready. Where they are, start where the amounts are largest and the checks least complete, and measure the result in money found or protected as well as hours saved.</p>
-  <h2>When it doesn't apply</h2>
+  <h2>Back offices with little to match</h2>
   <p>A forest products business that trades wood without handling scale records or settlements, such as a broker working from supplier invoices, has fewer timber-specific matches, and payables automation may be most of what it needs. A very small operation where one person checks every settlement by hand may find the checks are already complete. And where tickets and settlements are still on paper, reading them comes first.</p>
   <p><a href="../finance-and-strategy-teams.html">Quarri for finance and strategy teams</a> is built for the people who close the month, explain the margin and answer the board.</p>
 
@@ -328,8 +331,8 @@
 <section class="on-dark cta cta-forest" style="background-image:url('../images/opt/pexels-nc-farm-bureau-mark-12278574.webp')">
   <div class="container">
     <h2 class="display reveal">See it on <span class="coral">your own data.</span></h2>
-    <p class="lead reveal d1">Live in two weeks, on the systems you already run.</p>
-    <div class="hero-cta reveal d2"><a href="../book-a-demo.html" class="btn btn-primary">Request a demo <span class="arw">&rarr;</span></a></div>
+    <p class="lead reveal d1">Quarri live on your ERP within 30 days.</p>
+    <div class="hero-cta reveal d2"><a href="../book-a-demo.html" class="btn btn-primary">Book a call <span class="arw">&rarr;</span></a></div>
   </div>
 </section>
 
@@ -343,9 +346,10 @@
       <div>
         <h4>Platform</h4>
         <ul>
-          <li><a href="../index.html#platform">Modules</a></li>
+          <li><a href="../platform.html">Quarri Platform</a></li>
           <li><a href="../how-it-works.html">How We Work</a></li>
           <li><a href="../security.html">Security</a></li>
+          <li><a href="../pricing.html">Pricing</a></li>
         </ul>
       </div>
       <div>
@@ -354,17 +358,24 @@
           <li><a href="../forest-management.html">Forest Management</a></li>
           <li><a href="../sawmills.html">Sawmills</a></li>
           <li><a href="../wood-products.html">Wood Products</a></li>
+          <li><a href="../pulp-paper-packaging.html">Pulp, Paper &amp; Packaging</a></li>
+          <li><a href="../finance-and-strategy-teams.html">Finance &amp; Strategy</a></li>
+          <li><a href="../operations-teams.html">Operations</a></li>
         </ul>
       </div>
       <div>
         <h4>Company</h4>
         <ul>
           <li><a href="../about.html">About</a></li>
+          <li><a href="../case-studies.html">Case studies</a></li>
           <li><a href="../insights.html">Insights</a></li>
-          <li><a href="../pricing.html">Pricing</a></li>
           <li><a href="../faq.html">FAQ</a></li>
-          <li><a href="../book-a-demo.html">Request a demo</a></li>
-          <li><a href="https://app.quarri.ai/signup">Start free</a></li>
+          <li><a href="../support.html">Support</a></li>
+          <li><a href="../book-a-demo.html">Book a call</a></li>
+          <li><a href="https://app.quarri.ai/signup">Try Quarri free</a></li>
+          <li><a href="../privacy.html">Privacy</a></li>
+          <li><a href="../terms.html">Terms</a></li>
+          <li><a href="../free-tier-terms.html">Free tier terms</a></li>
           <li><a href="https://www.linkedin.com/company/quarri" rel="me noopener" target="_blank">LinkedIn</a></li>
         </ul>
       </div>
@@ -387,7 +398,7 @@
   } else { els.forEach(function(e){e.classList.add('in')}); }
 })();
 </script>
-<script src="../assets/consent.js?v=153" defer></script>
-<script src="../assets/blueprint.js?v=153" defer></script>
+<script src="../assets/consent.js?v=245" defer></script>
+<script src="../assets/blueprint.js?v=245" defer></script>
 </body>
 </html>

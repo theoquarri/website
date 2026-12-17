@@ -35,8 +35,9 @@
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap"></noscript>
-<link rel="stylesheet" href="../styles.css?v=153">
-<link rel="stylesheet" href="../components.css?v=153">
+<link rel="stylesheet" href="../styles.css?v=245">
+<link rel="stylesheet" href="../components.css?v=245">
+<meta name="quarri-modified" content="2026-12-17">
 <meta name="quarri-corpus" content="article">
 <meta name="quarri-section" content="Software and systems">
 <meta name="quarri-section-url" content="https://quarri.ai/insights/software-and-systems.html">
@@ -46,6 +47,7 @@
 <meta name="quarri-hero" content="https://quarri.ai/images/opt/lumber-packs-timber-shed.webp">
 <meta name="quarri-hero-alt" content="Banded lumber packs under a timber-framed shed">
 <link rel="preload" as="image" href="../images/opt/lumber-packs-timber-shed.webp" fetchpriority="high">
+<script src="../assets/slide.js?v=245"></script>
 
 <script type="application/ld+json" id="quarri-schema">
 {
@@ -155,7 +157,8 @@
       "breadcrumb": {
         "@id": "https://quarri.ai/insights/what-does-lumber-yard-erp-software-need-to-handle.html#breadcrumb"
       },
-      "datePublished": "2026-09-28"
+      "datePublished": "2026-09-28",
+      "dateModified": "2026-12-17"
     },
     {
       "@type": "Person",
@@ -211,8 +214,8 @@
       <div class="nav-group">
         <a href="../how-it-works.html" tabindex="0" data-t="open" onclick="if(innerWidth<=1080){event.preventDefault();this.parentNode.classList.toggle(this.dataset.t)}">How it works</a>
         <div class="nav-pop">
-          <a class="np-ic" href="../index.html#platform"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
-          <a class="np-ic" href="../how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">A layer, not a migration</span></a>
+          <a class="np-ic" href="../platform.html"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
+          <a class="np-ic" href="../how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">From first connection to training</span></a>
         </div>
       </div>
       <div class="nav-group">
@@ -239,15 +242,15 @@
         </div>
       </div>
       <a href="../about.html">About</a>
-      <a href="https://app.quarri.ai/signup" class="nav-login">Sign in</a>
-      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Start free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="../book-a-demo.html">Request a demo <span class="arw" aria-hidden="true">&rarr;</span></a></span>
+      <a href="https://app.quarri.ai/login" class="nav-login">Sign in</a>
+      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Try Quarri free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="../book-a-demo.html">Book a call <span class="arw" aria-hidden="true">&rarr;</span></a></span>
     </nav>
   </div>
 </header>
 
 <div role="img" aria-label="Banded lumber packs under a timber-framed shed" class="art-hero" style="background-image:url('../images/opt/lumber-packs-timber-shed.webp')">
   <div class="in">
-    <span class="meta">Software and systems &middot; 28 Sep 2026</span>
+    <span class="meta">Software and systems &middot; 28 Sep 2026 &middot; Updated Dec 2026</span>
     <h1>What does lumber yard ERP software need to handle?</h1>
     <p class="byline">Theo Leslie &middot; 4 min read</p>
   </div>
@@ -257,8 +260,8 @@
   <a class="art-back" href="software-and-systems.html">&larr; Software and systems</a>
 
   <p class="standfirst">Units of measure, stored in the right place. A yard buys by the thousand board feet, stocks by the unit or the piece, and sells by the piece, the lineal foot or the board foot. Every lumber ERP on a shortlist says it handles this. The difference that matters is where the conversions live. If they are held once on each item, from its dimensions, every module agrees. If they are keyed on each transaction, they drift. Inventory value and margin drift with them. A buyer can test for that in a demo, and an existing yard can test for it in its own transaction history.</p>
-  <h2>What the usual answer says</h2>
-  <p>The vendor guides that rank for this question already name units as the hard part. <a href="https://rdb-solutions.com/how-to-choose-erp-software-for-your-lumber-business/" target="_blank" rel="noopener">One ERP vendor's guide</a> says that "Lumber items can be purchased in one unit, stocked in another, and sold in a third". It warns that "If your ERP cannot convert between those three unit types cleanly and in real time, every transaction introduces error". Others add random-length tallies and pricing by the thousand board feet. That is the right list. What the guides don't say is how to tell whether a system does it well, or how to find out whether yours has been doing it badly.</p>
+  <h2>Units, tallies and pricing</h2>
+  <p>Vendor guides already name units as the hard part. <a href="https://rdb-solutions.com/how-to-choose-erp-software-for-your-lumber-business/" target="_blank" rel="noopener">One ERP vendor's guide</a> says that "Lumber items can be purchased in one unit, stocked in another, and sold in a third". It warns that "If your ERP cannot convert between those three unit types cleanly and in real time, every transaction introduces error". Others add random-length tallies and pricing by the thousand board feet. That is the right list. The guides don't say how to tell whether a system handles units well, or how to find out whether yours has been doing it badly.</p>
   <figure class="art-fig">
   <svg viewBox="0 0 720 340" role="img" aria-label="Illustrative scatter of one item&#x27;s receipts and sales over a year, each plotted by the board feet per piece it implies, against the item record&#x27;s figure, with the out-of-line transactions flagged">
     <defs><marker id="ah-050" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#888888"/></marker><marker id="ahc-050" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#da7756"/></marker></defs>
@@ -315,13 +318,13 @@
 </figure>
   <h2>What the sales rules add</h2>
   <p>In at least one large market the law adds a requirement. That country's national model rules for the method of sale, in their <a href="https://www.nist.gov/system/files/documents/2025/12/23/2026_HB130-IV_B_Method-of-Sale-20251215.pdf" target="_blank" rel="noopener">2026 edition</a>, require softwood lumber at retail to be represented by "the number of pieces", by width and thickness, and by "either the length of individual pieces or the lineal footage". Nominal sizes are allowed only if "the term 'nominal' or 'nom' is also used" and the actual sizes are shown "either by means of a table or label". An undated <a href="https://awc.org/codes-and-standards/weights-and-measurement/" target="_blank" rel="noopener">trade body's guidance</a> says the rules had been adopted by "about 46" of that country's states at its last count. Other markets have their own rules. For the system, the point is that nominal and actual dimensions both have to be on the item, because the label, the invoice and the board-foot figure all come from them. The rules note that a dry "2 × 4" is surfaced to "1 1/2 in × 3 1/2 in (38 mm × 89 mm)", so its actual cross-section is about 66% of the nominal one. They also define a representation as "any advertisement, offering, invoice, or the like", which puts the invoice an ERP prints within scope. A system that computes board feet from one set of dimensions and prints labels from the other will disagree with itself by a third.</p>
-  <h2>Where the conversions should live</h2>
+  <h2>Store conversions on the item</h2>
   <p>An ERP that handles units well stores four things per item. The first is one stocking unit, with every other unit derived from it. The second is nominal and actual dimensions, green and dry where both apply. The third is length, and for random-length stock the tally itself: how many pieces at each length, as well as the total. The fourth is a price unit held separately from the stock unit, so a price per thousand board feet is never applied to a count of pieces.</p>
   <p>In our view, the failure to watch for is a conversion factor stored on each transaction instead of on the item. One receipt is keyed in board feet and the next in pieces, each with its own factor, and nothing forces them to agree.</p>
   <h2>A check on your own data</h2>
   <p>This is where data work helps most. For each item, take every receipt and sale over a year and compute the conversion each one implies: board feet per piece, pieces per bundle, price per unit against price per thousand. Compare each with the item record. Transactions whose implied conversion is out of line are the ones to look at first. A cluster of them on one item, one supplier or one clerk may point to a single cause. An AI tool can read supplier invoices and tally sheets whose units differ from the yard's into the same form, so the check covers purchases as well as sales.</p>
-  <h2>When it doesn't apply</h2>
-  <p>Yards selling mainly sheet goods, packaged products and hardware by the each have fewer conversions to manage. Wholesale yards selling only by the thousand board feet face retail labelling rules less directly, though conversions still matter for costing. And the difference between shortlisted systems may lie elsewhere, in commodity pricing, contractor credit or dispatch, once units are handled on the item.</p>
+  <h2>Yards with few unit conversions</h2>
+  <p>Yards selling mainly sheet goods, packaged products and hardware by the each have fewer conversions to manage. Wholesale yards selling only by the thousand board feet face retail labelling rules less directly, though conversions still matter for costing. Shortlisted systems may also differ more in commodity pricing, contractor credit or dispatch, once units are handled on the item.</p>
   <p><a href="../wood-products.html">Quarri for wood products</a> is built around how a wood products plant runs, where the order book meets real capacity.</p>
 
   <aside class="art-related"><h2>Related reading</h2><ul><li><a href="../insights/how-do-unit-of-measure-errors-corrupt-spend-data.html">How do unit-of-measure errors corrupt spend data?</a></li><li><a href="../insights/what-is-the-difference-between-an-erp-a-wms-and-a-data-platform.html">What is the difference between an ERP, a WMS and a data platform?</a></li><li><a href="../insights/what-can-ai-do-for-a-lumber-yards-pricing-and-stock.html">What can AI do for a lumber yard&#x27;s pricing and stock?</a></li></ul></aside>
@@ -350,8 +353,8 @@
 <section class="on-dark cta cta-forest" style="background-image:url('../images/opt/pexels-nc-farm-bureau-mark-12278574.webp')">
   <div class="container">
     <h2 class="display reveal">See it on <span class="coral">your own data.</span></h2>
-    <p class="lead reveal d1">Live in two weeks, on the systems you already run.</p>
-    <div class="hero-cta reveal d2"><a href="../book-a-demo.html" class="btn btn-primary">Request a demo <span class="arw">&rarr;</span></a></div>
+    <p class="lead reveal d1">Quarri live on your ERP within 30 days.</p>
+    <div class="hero-cta reveal d2"><a href="../book-a-demo.html" class="btn btn-primary">Book a call <span class="arw">&rarr;</span></a></div>
   </div>
 </section>
 
@@ -365,9 +368,10 @@
       <div>
         <h4>Platform</h4>
         <ul>
-          <li><a href="../index.html#platform">Modules</a></li>
+          <li><a href="../platform.html">Quarri Platform</a></li>
           <li><a href="../how-it-works.html">How We Work</a></li>
           <li><a href="../security.html">Security</a></li>
+          <li><a href="../pricing.html">Pricing</a></li>
         </ul>
       </div>
       <div>
@@ -376,17 +380,24 @@
           <li><a href="../forest-management.html">Forest Management</a></li>
           <li><a href="../sawmills.html">Sawmills</a></li>
           <li><a href="../wood-products.html">Wood Products</a></li>
+          <li><a href="../pulp-paper-packaging.html">Pulp, Paper &amp; Packaging</a></li>
+          <li><a href="../finance-and-strategy-teams.html">Finance &amp; Strategy</a></li>
+          <li><a href="../operations-teams.html">Operations</a></li>
         </ul>
       </div>
       <div>
         <h4>Company</h4>
         <ul>
           <li><a href="../about.html">About</a></li>
+          <li><a href="../case-studies.html">Case studies</a></li>
           <li><a href="../insights.html">Insights</a></li>
-          <li><a href="../pricing.html">Pricing</a></li>
           <li><a href="../faq.html">FAQ</a></li>
-          <li><a href="../book-a-demo.html">Request a demo</a></li>
-          <li><a href="https://app.quarri.ai/signup">Start free</a></li>
+          <li><a href="../support.html">Support</a></li>
+          <li><a href="../book-a-demo.html">Book a call</a></li>
+          <li><a href="https://app.quarri.ai/signup">Try Quarri free</a></li>
+          <li><a href="../privacy.html">Privacy</a></li>
+          <li><a href="../terms.html">Terms</a></li>
+          <li><a href="../free-tier-terms.html">Free tier terms</a></li>
           <li><a href="https://www.linkedin.com/company/quarri" rel="me noopener" target="_blank">LinkedIn</a></li>
         </ul>
       </div>
@@ -409,7 +420,7 @@
   } else { els.forEach(function(e){e.classList.add('in')}); }
 })();
 </script>
-<script src="../assets/consent.js?v=153" defer></script>
-<script src="../assets/blueprint.js?v=153" defer></script>
+<script src="../assets/consent.js?v=245" defer></script>
+<script src="../assets/blueprint.js?v=245" defer></script>
 </body>
 </html>

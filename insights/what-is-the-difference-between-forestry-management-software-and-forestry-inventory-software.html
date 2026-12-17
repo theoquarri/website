@@ -35,8 +35,9 @@
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap"></noscript>
-<link rel="stylesheet" href="../styles.css?v=153">
-<link rel="stylesheet" href="../components.css?v=153">
+<link rel="stylesheet" href="../styles.css?v=245">
+<link rel="stylesheet" href="../components.css?v=245">
+<meta name="quarri-modified" content="2026-12-17">
 <meta name="quarri-corpus" content="article">
 <meta name="quarri-section" content="Software and systems">
 <meta name="quarri-section-url" content="https://quarri.ai/insights/software-and-systems.html">
@@ -46,6 +47,7 @@
 <meta name="quarri-hero" content="https://quarri.ai/images/opt/server-room-aisle.webp">
 <meta name="quarri-hero-alt" content="An aisle of server racks in a data centre">
 <link rel="preload" as="image" href="../images/opt/server-room-aisle.webp" fetchpriority="high">
+<script src="../assets/slide.js?v=245"></script>
 
 <script type="application/ld+json" id="quarri-schema">
 {
@@ -155,7 +157,8 @@
       "breadcrumb": {
         "@id": "https://quarri.ai/insights/what-is-the-difference-between-forestry-management-software-and-forestry-inventory-software.html#breadcrumb"
       },
-      "datePublished": "2026-09-28"
+      "datePublished": "2026-09-28",
+      "dateModified": "2026-12-17"
     },
     {
       "@type": "Person",
@@ -211,8 +214,8 @@
       <div class="nav-group">
         <a href="../how-it-works.html" tabindex="0" data-t="open" onclick="if(innerWidth<=1080){event.preventDefault();this.parentNode.classList.toggle(this.dataset.t)}">How it works</a>
         <div class="nav-pop">
-          <a class="np-ic" href="../index.html#platform"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
-          <a class="np-ic" href="../how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">A layer, not a migration</span></a>
+          <a class="np-ic" href="../platform.html"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
+          <a class="np-ic" href="../how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">From first connection to training</span></a>
         </div>
       </div>
       <div class="nav-group">
@@ -239,15 +242,15 @@
         </div>
       </div>
       <a href="../about.html">About</a>
-      <a href="https://app.quarri.ai/signup" class="nav-login">Sign in</a>
-      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Start free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="../book-a-demo.html">Request a demo <span class="arw" aria-hidden="true">&rarr;</span></a></span>
+      <a href="https://app.quarri.ai/login" class="nav-login">Sign in</a>
+      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Try Quarri free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="../book-a-demo.html">Book a call <span class="arw" aria-hidden="true">&rarr;</span></a></span>
     </nav>
   </div>
 </header>
 
 <div role="img" aria-label="An aisle of server racks in a data centre" class="art-hero" style="background-image:url('../images/opt/server-room-aisle.webp')">
   <div class="in">
-    <span class="meta">Software and systems &middot; 28 Sep 2026</span>
+    <span class="meta">Software and systems &middot; 28 Sep 2026 &middot; Updated Dec 2026</span>
     <h1>What is the difference between forestry management software and forestry inventory software?</h1>
     <p class="byline">Theo Leslie &middot; 4 min read</p>
   </div>
@@ -257,8 +260,8 @@
   <a class="art-back" href="software-and-systems.html">&larr; Software and systems</a>
 
   <p class="standfirst">Inventory software estimates what is on the ground. It compiles cruise and plot data, and increasingly LiDAR and satellite data, into figures such as volume, basal area and stems per hectare, for a stand at a date. Management software records what the business does about it: plans, treatments, harvests, contracts, loads and costs. The deeper difference is the kind of number each holds. Inventory figures are estimates, each with a date and an error. Management figures are records of things that happened. The risk is at the handoff, if a management system stores an estimate as a plain number.</p>
-  <h2>What the usual answer says</h2>
-  <p>The pages that rank for this question compare features and users. <a href="https://arbostar.com/education-hub/best-tree-inventory-software-2026" target="_blank" rel="noopener">One vendor's roundup</a> says of inventory platforms: "What they generally do not do is run a business." Management platforms, it says, "treat the tree inventory as one module inside a full operating system", so that a field inspection becomes a quote. The page is written for tree-care companies, and forestry buyers meet the same split. That is accurate as far as it goes. It says nothing about what kind of number moves from one to the other.</p>
+  <h2>How vendors separate the two</h2>
+  <p>Most comparisons cover features and users. <a href="https://arbostar.com/education-hub/best-tree-inventory-software-2026" target="_blank" rel="noopener">One vendor's roundup</a> says of inventory platforms: "What they generally do not do is run a business." Management platforms, it says, "treat the tree inventory as one module inside a full operating system", so that a field inspection becomes a quote. The page is written for tree-care companies, and forestry buyers meet the same split. That is accurate, but it doesn't say what kind of number moves from one to the other.</p>
   <figure class="art-fig">
   <svg viewBox="0 0 720 340" role="img" aria-label="Inventory software holds dated estimates with an error; management software holds records with a date and a value; the date and error are dropped at the handoff between them">
     <defs><marker id="ah-045" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#888888"/></marker><marker id="ahc-045" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#da7756"/></marker></defs>
@@ -298,15 +301,15 @@
 </figure>
   <h2>Inventory figures are dated estimates</h2>
   <p>Two 2024 papers, read from their abstracts, describe the inventory number. Christopher Mulverhill and colleagues, writing <a href="https://academic.oup.com/forestry/article/98/2/253/7691193" target="_blank" rel="noopener">in Forestry</a>, worked on a LiDAR-based inventory of about 690,000 hectares. Such inventories, they write, "represent a static point in time, and the dynamic nature of forests, coupled with increasing disturbance and uncertain future conditions, generates a need for the continuous updating of forest inventories". The satellite models they built to update it had relative errors from 11.47% for canopy cover to 31.82% for stem volume, measured against the LiDAR inventory itself.</p>
-  <p>At stand level, the check that matters is against the scale. A <a href="https://doi.org/10.3390/f16050784" target="_blank" rel="noopener">2025 study</a> that compared inventories of several stands with logs scaled at the mill found field cruise estimates between −16% and 6% of scaled volume. None of this is new to a forester. What matters here is whether the software that plans harvests and prices sales can see it.</p>
-  <h2>How much precision is worth depends on the decision</h2>
+  <p>At stand level, the check that matters is against the scale. A <a href="https://doi.org/10.3390/f16050784" target="_blank" rel="noopener">2025 study</a> that compared inventories of several stands with logs scaled at the mill found field cruise estimates between −16% and 6% of scaled volume. None of this is new to a forester. Check whether the software that plans harvests and prices sales can read it.</p>
+  <h2>When a more precise inventory is worth paying for</h2>
   <p>Olha Nahorna and colleagues, <a href="https://cdnsciencepub.com/doi/10.1139/cjfr-2023-0218" target="_blank" rel="noopener">in a 2024 forest research journal paper</a>, asked what better inventory is worth. They open with the stakes: "Errors in forest inventory data can lead to sub-optimal management decisions and dramatic economic losses." They compared four LiDAR-based inventory approaches against a reference dataset from a harvester with precise positioning. "For a wide range of the trade-offs" between income and risk, higher-quality inventory performed best. But "if only one of the extreme objectives was desired, less precise inventory approaches were sufficient to produce high-quality solutions".</p>
   <p>The value of an inventory figure, in other words, is set by the decision it feeds, and that decision is made in the management system.</p>
   <h2>What to check at the handoff</h2>
   <p>Mature planning systems keep the cruise year and inventory type with each stand, because growth models need them. Smaller or assembled stacks may not, and the error rarely travels at all. So check your own: does the stand record in the management system hold the measurement date, the method (cruise, LiDAR model, satellite update, growth projection) and an expected error? If not, add them. Then set a rule for each decision type: how old, and how uncertain, a figure may be before it needs refreshing. A harvest schedule several years out may accept an older projection. Pricing a sale next month may not, and a rule written down once saves the argument each time.</p>
   <p>The method field matters as much as the date. A volume from a recent cruise, one from a LiDAR model and one grown forward from a ten-year-old plot can look identical in a stand record, and each deserves different trust.</p>
   <p>The same link works in reverse. When a harvest is scaled, the management system holds a measured volume for ground the inventory only estimated. Joined back to the inventory record by stand and date, that becomes a running comparison of estimate against scale.</p>
-  <h2>When it doesn't apply</h2>
+  <h2>When one system holds both</h2>
   <p>A single system that holds both inventory and operations, and shows each figure's date and error where decisions are made, avoids the handoff. Small woodlands with one recent cruise have little to track. And for rough planning, where the decision would not change within the error, the extra fields add little.</p>
   <p><a href="../forest-management.html">Quarri for forest management</a> is built around how a forest operation runs, from the cruise to the settled account.</p>
 
@@ -336,8 +339,8 @@
 <section class="on-dark cta cta-forest" style="background-image:url('../images/opt/pexels-nc-farm-bureau-mark-12278574.webp')">
   <div class="container">
     <h2 class="display reveal">See it on <span class="coral">your own data.</span></h2>
-    <p class="lead reveal d1">Live in two weeks, on the systems you already run.</p>
-    <div class="hero-cta reveal d2"><a href="../book-a-demo.html" class="btn btn-primary">Request a demo <span class="arw">&rarr;</span></a></div>
+    <p class="lead reveal d1">Quarri live on your ERP within 30 days.</p>
+    <div class="hero-cta reveal d2"><a href="../book-a-demo.html" class="btn btn-primary">Book a call <span class="arw">&rarr;</span></a></div>
   </div>
 </section>
 
@@ -351,9 +354,10 @@
       <div>
         <h4>Platform</h4>
         <ul>
-          <li><a href="../index.html#platform">Modules</a></li>
+          <li><a href="../platform.html">Quarri Platform</a></li>
           <li><a href="../how-it-works.html">How We Work</a></li>
           <li><a href="../security.html">Security</a></li>
+          <li><a href="../pricing.html">Pricing</a></li>
         </ul>
       </div>
       <div>
@@ -362,17 +366,24 @@
           <li><a href="../forest-management.html">Forest Management</a></li>
           <li><a href="../sawmills.html">Sawmills</a></li>
           <li><a href="../wood-products.html">Wood Products</a></li>
+          <li><a href="../pulp-paper-packaging.html">Pulp, Paper &amp; Packaging</a></li>
+          <li><a href="../finance-and-strategy-teams.html">Finance &amp; Strategy</a></li>
+          <li><a href="../operations-teams.html">Operations</a></li>
         </ul>
       </div>
       <div>
         <h4>Company</h4>
         <ul>
           <li><a href="../about.html">About</a></li>
+          <li><a href="../case-studies.html">Case studies</a></li>
           <li><a href="../insights.html">Insights</a></li>
-          <li><a href="../pricing.html">Pricing</a></li>
           <li><a href="../faq.html">FAQ</a></li>
-          <li><a href="../book-a-demo.html">Request a demo</a></li>
-          <li><a href="https://app.quarri.ai/signup">Start free</a></li>
+          <li><a href="../support.html">Support</a></li>
+          <li><a href="../book-a-demo.html">Book a call</a></li>
+          <li><a href="https://app.quarri.ai/signup">Try Quarri free</a></li>
+          <li><a href="../privacy.html">Privacy</a></li>
+          <li><a href="../terms.html">Terms</a></li>
+          <li><a href="../free-tier-terms.html">Free tier terms</a></li>
           <li><a href="https://www.linkedin.com/company/quarri" rel="me noopener" target="_blank">LinkedIn</a></li>
         </ul>
       </div>
@@ -395,7 +406,7 @@
   } else { els.forEach(function(e){e.classList.add('in')}); }
 })();
 </script>
-<script src="../assets/consent.js?v=153" defer></script>
-<script src="../assets/blueprint.js?v=153" defer></script>
+<script src="../assets/consent.js?v=245" defer></script>
+<script src="../assets/blueprint.js?v=245" defer></script>
 </body>
 </html>

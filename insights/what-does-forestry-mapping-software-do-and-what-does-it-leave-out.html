@@ -35,8 +35,9 @@
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap"></noscript>
-<link rel="stylesheet" href="../styles.css?v=153">
-<link rel="stylesheet" href="../components.css?v=153">
+<link rel="stylesheet" href="../styles.css?v=245">
+<link rel="stylesheet" href="../components.css?v=245">
+<meta name="quarri-modified" content="2026-12-17">
 <meta name="quarri-corpus" content="article">
 <meta name="quarri-section" content="Maps and GIS">
 <meta name="quarri-section-url" content="https://quarri.ai/insights/maps-and-gis.html">
@@ -46,6 +47,7 @@
 <meta name="quarri-hero" content="https://quarri.ai/images/opt/server-hardware-close.webp">
 <meta name="quarri-hero-alt" content="Close view of server hardware with green status lights">
 <link rel="preload" as="image" href="../images/opt/server-hardware-close.webp" fetchpriority="high">
+<script src="../assets/slide.js?v=245"></script>
 
 <script type="application/ld+json" id="quarri-schema">
 {
@@ -155,7 +157,8 @@
       "breadcrumb": {
         "@id": "https://quarri.ai/insights/what-does-forestry-mapping-software-do-and-what-does-it-leave-out.html#breadcrumb"
       },
-      "datePublished": "2026-09-28"
+      "datePublished": "2026-09-28",
+      "dateModified": "2026-12-17"
     },
     {
       "@type": "Person",
@@ -211,8 +214,8 @@
       <div class="nav-group">
         <a href="../how-it-works.html" tabindex="0" data-t="open" onclick="if(innerWidth<=1080){event.preventDefault();this.parentNode.classList.toggle(this.dataset.t)}">How it works</a>
         <div class="nav-pop">
-          <a class="np-ic" href="../index.html#platform"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
-          <a class="np-ic" href="../how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">A layer, not a migration</span></a>
+          <a class="np-ic" href="../platform.html"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
+          <a class="np-ic" href="../how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">From first connection to training</span></a>
         </div>
       </div>
       <div class="nav-group">
@@ -239,15 +242,15 @@
         </div>
       </div>
       <a href="../about.html">About</a>
-      <a href="https://app.quarri.ai/signup" class="nav-login">Sign in</a>
-      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Start free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="../book-a-demo.html">Request a demo <span class="arw" aria-hidden="true">&rarr;</span></a></span>
+      <a href="https://app.quarri.ai/login" class="nav-login">Sign in</a>
+      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Try Quarri free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="../book-a-demo.html">Book a call <span class="arw" aria-hidden="true">&rarr;</span></a></span>
     </nav>
   </div>
 </header>
 
 <div role="img" aria-label="Close view of server hardware with green status lights" class="art-hero" style="background-image:url('../images/opt/server-hardware-close.webp')">
   <div class="in">
-    <span class="meta">Maps and GIS &middot; 28 Sep 2026</span>
+    <span class="meta">Maps and GIS &middot; 28 Sep 2026 &middot; Updated Dec 2026</span>
     <h1>What does forestry mapping software do, and what does it leave out?</h1>
     <p class="byline">Theo Leslie &middot; 4 min read</p>
   </div>
@@ -257,8 +260,8 @@
   <a class="art-back" href="maps-and-gis.html">&larr; Maps and GIS</a>
 
   <p class="standfirst">Forestry mapping software records where things are: stand boundaries, roads, streams, harvest areas, plots and protected zones. It overlays imagery, collects points and lines from phones and GPS units in the field, and prints the maps crews work from. Some of it can also store how accurately each line was captured, but only if someone sets that up, and the accuracy is rarely carried through to the reports built on the map. Boundaries digitised from imagery or inherited from old surveys usually carry no such record at all. A map looks equally certain everywhere, and so do the per-hectare figures computed from it.</p>
-  <h2>What the usual answer says</h2>
-  <p>The pages that answer this question list features: stand maps, layers, offline field collection, task tracking. Where they mention limits, they mean usability, such as rough terrain, weather and poor signal in the woods. The less visible limit is that a polygon drawn from a weak signal looks exactly like one drawn by a surveyor, unless the software was set up to say otherwise.</p>
+  <h2>Features that mapping software lists</h2>
+  <p>Most descriptions list features: stand maps, layers, offline field collection, task tracking. Where they mention limits, they mean usability, such as rough terrain, weather and poor signal in the woods. They rarely mention that a polygon drawn from a weak signal looks exactly like one drawn by a surveyor, unless the software was set up to say otherwise.</p>
   <figure class="art-fig">
   <svg viewBox="0 0 720 320" role="img" aria-label="Two hypothetical square stands of 2 and 20 hectares, each drawn 5 metres too far out on every side, gain about 15% and about 4.5% in area, set beside a cruise volume error range of −16% to 6%">
     <defs><marker id="ah-039" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#888888"/></marker><marker id="ac-039" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#da7756"/></marker></defs>
@@ -291,7 +294,7 @@
   <figcaption>The same 5-metre boundary error adds about 4.5% to a 20 hectare stand and about 15% to a 2 hectare one. On small stands that is as large as cruise error. Diagram: Quarri.</figcaption>
 </figure>
   <h2>Accuracy is recorded only if someone asks for it</h2>
-  <p>Esri's documentation for ArcGIS Field Maps shows how it works in one widely used product. "If you include GPS metadata fields in your feature layer, Field Maps can write GPS metadata to the respective fields when editing features," <a href="https://doc.arcgis.com/en/field-maps/12.0/prepare-maps/high-accuracy-data-collection.htm" target="_blank" rel="noopener">it says</a>, and "GPS metadata is populated on point, line, and polygon layers". It also notes that with a device's internal GPS, "not all metadata fields are populated". The capability exists. Whether a business's stand layer uses it is a setting someone has to choose, and it says nothing about lines drawn on screen.</p>
+  <p>Esri's documentation for ArcGIS Field Maps shows how it works in one widely used product. "If you include GPS metadata fields in your feature layer, Field Maps can write GPS metadata to the respective fields when editing features," <a href="https://doc.arcgis.com/en/field-maps/12.0/prepare-maps/high-accuracy-data-collection.htm" target="_blank" rel="noopener">it says</a>, and "GPS metadata is populated on point, line, and polygon layers". It also notes that with a device's internal GPS, "not all metadata fields are populated". The capability exists. Whether a business's stand layer uses it is a setting someone has to choose, and it doesn't apply to lines drawn on screen.</p>
   <h2>How accurate a boundary captured under canopy is</h2>
   <p>Two recent studies measured it. Thomas Purfürst, a forest operations researcher, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8838512/" target="_blank" rel="noopener">tested ten smartphones and a geodetic receiver</a> at 15 sites under forest canopy, published in Sensors in 2022. The best phone reached a DRMS of 4.56 metres. He also warned that "the accuracy varies greatly between smartphones, even between identical or quasi-identical tested smartphones".</p>
   <p>Taeyoon Lee and colleagues <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10016660/" target="_blank" rel="noopener">tested three receivers at 26 control points</a> at a forest GPS test site, published in PLOS ONE in 2023. The average horizontal error at each point ranged from 2.28 to 9.77 metres. They report that "The effect of the size of nearby trees on horizontal position error could not be generalized; however, the location of nearby trees on horizontal position error could". Error depends on the trees around each point.</p>
@@ -299,11 +302,11 @@
   <p>Area is where boundary error turns into money. As a hypothetical, suppose every side of a square stand is drawn 5 metres too far out, a systematic error rather than the random scatter the studies measured. On a 20 hectare stand that adds about 4.5% to the area. On a 2 hectare stand it adds about 15%. Random errors partly cancel around a boundary. Consistent ones do not, such as a line walked along the inside of a fence. Every per-hectare figure divides by that area, and the report never shows it.</p>
   <p>Set against other errors, this is often small. A <a href="https://doi.org/10.3390/f16050784" target="_blank" rel="noopener">2025 study in Forests</a>, which checked inventories against logs scaled at the mill, found cruise volume estimates between −16% and 6% of scaled volume. On a large, compact stand, boundary error is minor beside that. On small, irregular or high-value stands, it can matter as much.</p>
   <h2>What else it leaves out</h2>
-  <p>Time and attribute age are data-model questions. A layer that isn't set up to keep history loses the old boundary when a stand is re-delineated, and figures from past years then divide by the wrong area. An attribute such as stocking needs an "as of" date, or nothing on the map says it is out of date. The loads, contracts and payments tied to each stand live elsewhere, and joining them is covered in our piece on why maps and numbers sit in different systems.</p>
+  <p>Time and attribute age are data-model questions. A layer that isn't set up to keep history loses the old boundary when a stand is re-delineated, and figures from past years then divide by the wrong area. An attribute such as stocking needs an "as of" date, or nothing on the map says it is out of date. The loads, contracts and payments tied to each stand are held elsewhere, and our piece on <a href="why-do-forest-operations-keep-maps-and-numbers-in-different-systems.html">why maps and numbers are in different systems</a> covers how to join them.</p>
   <h2>What to record with each line</h2>
   <p>For every boundary, store how it was captured (survey, receiver, phone, digitised from imagery), the date and an expected accuracy in metres. Then compare each small or high-value stand's mapped area with an independent one, such as a deed or an earlier survey, and flag those that differ by more than a set share.</p>
   <p>Quarri's own map features are in design, not delivered, and this piece describes mapping software in general.</p>
-  <h2>When it doesn't apply</h2>
+  <h2>Boundaries where the error rarely matters</h2>
   <p>Boundaries surveyed to a legal standard, or captured with correction services in open ground, are accurate enough that area error rarely matters. Large, compact stands are less affected than small, irregular ones. And for planning where crews go, a few metres of error changes nothing.</p>
   <p><a href="../forest-management.html">Quarri for forest management</a> is built around how a forest operation runs, from the cruise to the settled account.</p>
 
@@ -333,8 +336,8 @@
 <section class="on-dark cta cta-forest" style="background-image:url('../images/opt/pexels-nc-farm-bureau-mark-12278574.webp')">
   <div class="container">
     <h2 class="display reveal">See it on <span class="coral">your own data.</span></h2>
-    <p class="lead reveal d1">Live in two weeks, on the systems you already run.</p>
-    <div class="hero-cta reveal d2"><a href="../book-a-demo.html" class="btn btn-primary">Request a demo <span class="arw">&rarr;</span></a></div>
+    <p class="lead reveal d1">Quarri live on your ERP within 30 days.</p>
+    <div class="hero-cta reveal d2"><a href="../book-a-demo.html" class="btn btn-primary">Book a call <span class="arw">&rarr;</span></a></div>
   </div>
 </section>
 
@@ -348,9 +351,10 @@
       <div>
         <h4>Platform</h4>
         <ul>
-          <li><a href="../index.html#platform">Modules</a></li>
+          <li><a href="../platform.html">Quarri Platform</a></li>
           <li><a href="../how-it-works.html">How We Work</a></li>
           <li><a href="../security.html">Security</a></li>
+          <li><a href="../pricing.html">Pricing</a></li>
         </ul>
       </div>
       <div>
@@ -359,17 +363,24 @@
           <li><a href="../forest-management.html">Forest Management</a></li>
           <li><a href="../sawmills.html">Sawmills</a></li>
           <li><a href="../wood-products.html">Wood Products</a></li>
+          <li><a href="../pulp-paper-packaging.html">Pulp, Paper &amp; Packaging</a></li>
+          <li><a href="../finance-and-strategy-teams.html">Finance &amp; Strategy</a></li>
+          <li><a href="../operations-teams.html">Operations</a></li>
         </ul>
       </div>
       <div>
         <h4>Company</h4>
         <ul>
           <li><a href="../about.html">About</a></li>
+          <li><a href="../case-studies.html">Case studies</a></li>
           <li><a href="../insights.html">Insights</a></li>
-          <li><a href="../pricing.html">Pricing</a></li>
           <li><a href="../faq.html">FAQ</a></li>
-          <li><a href="../book-a-demo.html">Request a demo</a></li>
-          <li><a href="https://app.quarri.ai/signup">Start free</a></li>
+          <li><a href="../support.html">Support</a></li>
+          <li><a href="../book-a-demo.html">Book a call</a></li>
+          <li><a href="https://app.quarri.ai/signup">Try Quarri free</a></li>
+          <li><a href="../privacy.html">Privacy</a></li>
+          <li><a href="../terms.html">Terms</a></li>
+          <li><a href="../free-tier-terms.html">Free tier terms</a></li>
           <li><a href="https://www.linkedin.com/company/quarri" rel="me noopener" target="_blank">LinkedIn</a></li>
         </ul>
       </div>
@@ -392,7 +403,7 @@
   } else { els.forEach(function(e){e.classList.add('in')}); }
 })();
 </script>
-<script src="../assets/consent.js?v=153" defer></script>
-<script src="../assets/blueprint.js?v=153" defer></script>
+<script src="../assets/consent.js?v=245" defer></script>
+<script src="../assets/blueprint.js?v=245" defer></script>
 </body>
 </html>

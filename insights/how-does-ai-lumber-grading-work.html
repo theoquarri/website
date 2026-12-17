@@ -35,8 +35,9 @@
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap"></noscript>
-<link rel="stylesheet" href="../styles.css?v=153">
-<link rel="stylesheet" href="../components.css?v=153">
+<link rel="stylesheet" href="../styles.css?v=245">
+<link rel="stylesheet" href="../components.css?v=245">
+<meta name="quarri-modified" content="2026-12-17">
 <meta name="quarri-corpus" content="article">
 <meta name="quarri-section" content="AI in forestry and lumber">
 <meta name="quarri-section-url" content="https://quarri.ai/insights/ai-in-forestry-and-lumber.html">
@@ -46,6 +47,7 @@
 <meta name="quarri-hero" content="https://quarri.ai/images/opt/lumber-pack-ends.webp">
 <meta name="quarri-hero-alt" content="End of a banded lumber pack, each board stamped">
 <link rel="preload" as="image" href="../images/opt/lumber-pack-ends.webp" fetchpriority="high">
+<script src="../assets/slide.js?v=245"></script>
 
 <script type="application/ld+json" id="quarri-schema">
 {
@@ -155,7 +157,8 @@
       "breadcrumb": {
         "@id": "https://quarri.ai/insights/how-does-ai-lumber-grading-work.html#breadcrumb"
       },
-      "datePublished": "2026-09-28"
+      "datePublished": "2026-09-28",
+      "dateModified": "2026-12-17"
     },
     {
       "@type": "Person",
@@ -211,8 +214,8 @@
       <div class="nav-group">
         <a href="../how-it-works.html" tabindex="0" data-t="open" onclick="if(innerWidth<=1080){event.preventDefault();this.parentNode.classList.toggle(this.dataset.t)}">How it works</a>
         <div class="nav-pop">
-          <a class="np-ic" href="../index.html#platform"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
-          <a class="np-ic" href="../how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">A layer, not a migration</span></a>
+          <a class="np-ic" href="../platform.html"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
+          <a class="np-ic" href="../how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">From first connection to training</span></a>
         </div>
       </div>
       <div class="nav-group">
@@ -239,15 +242,15 @@
         </div>
       </div>
       <a href="../about.html">About</a>
-      <a href="https://app.quarri.ai/signup" class="nav-login">Sign in</a>
-      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Start free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="../book-a-demo.html">Request a demo <span class="arw" aria-hidden="true">&rarr;</span></a></span>
+      <a href="https://app.quarri.ai/login" class="nav-login">Sign in</a>
+      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Try Quarri free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="../book-a-demo.html">Book a call <span class="arw" aria-hidden="true">&rarr;</span></a></span>
     </nav>
   </div>
 </header>
 
 <div role="img" aria-label="End of a banded lumber pack, each board stamped" class="art-hero" style="background-image:url('../images/opt/lumber-pack-ends.webp')">
   <div class="in">
-    <span class="meta">AI in forestry and lumber &middot; 28 Sep 2026</span>
+    <span class="meta">AI in forestry and lumber &middot; 28 Sep 2026 &middot; Updated Dec 2026</span>
     <h1>How does AI lumber grading work?</h1>
     <p class="byline">Theo Leslie &middot; 4 min read</p>
   </div>
@@ -256,9 +259,9 @@
 <article class="article">
   <a class="art-back" href="ai-in-forestry-and-lumber.html">&larr; AI in forestry and lumber</a>
 
-  <p class="standfirst">As we read the published systems, an automated lumber grader turns images of each board into a grade in four steps. Sensors image every face of the board: colour cameras, lasers for shape, and sometimes x-ray for density. A model finds each defect and classifies it as a knot, split, wane, stain or pocket. The grading rules are then applied to those defects, and the system decides where to trim and which grade the board makes. The AI is mostly in the second step, and the grade comes from the rules. That is why an automated grader's accuracy has to be read two ways: whether it gets the grade right, and whether it gets the value right.</p>
-  <h2>What the usual answer says</h2>
-  <p>Vendor pages describe the result. <a href="https://ifactoryapp.com/ai-vision-camera/ai-vision-lumber-wood-grading-inspection" target="_blank" rel="noopener">One vendor's page</a> says its system uses "deep learning models trained on millions of board images, enabling real-time detection of knots, splits, wane, checks, stain, and dimensional deviations at line speeds exceeding 400 feet per minute". Pages like it stress consistency against human inspectors, with accuracy figures that cite no study. What they rarely give is a validated accuracy with its method, split in a way a mill can use.</p>
+  <p class="standfirst">As we read the published systems, an automated lumber grader turns images of each board into a grade in four steps. Sensors image every face of the board: colour cameras, lasers for shape, and sometimes x-ray for density. A model finds each defect and classifies it as a knot, split, wane, stain or pocket. The grading rules are then applied to those defects, and the system decides where to trim and which grade the board makes. The AI is mostly in the second step, and the grade comes from the rules. So check an automated grader's accuracy on both the grade and the value.</p>
+  <h2>Accuracy figures on vendor pages</h2>
+  <p><a href="https://ifactoryapp.com/ai-vision-camera/ai-vision-lumber-wood-grading-inspection" target="_blank" rel="noopener">One vendor's page</a> says its system uses "deep learning models trained on millions of board images, enabling real-time detection of knots, splits, wane, checks, stain, and dimensional deviations at line speeds exceeding 400 feet per minute". Pages like it stress consistency against human inspectors, with accuracy figures that cite no study. They rarely give a validated accuracy with its method, split in a way a mill can use.</p>
   <figure class="art-fig">
   <svg viewBox="0 0 720 326" role="img" aria-label="A board passes through four steps, scan, detect and classify, apply rules, decide trim and grade; a 2011 prototype scored 96.7% pixel accuracy at detection but 40% grade agreement at the end, and a 2018 validation reached 92.22% on grade and 99.50% on value">
     <defs><marker id="ah-022" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#888888"/></marker><marker id="ac-022" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#da7756"/></marker></defs>
@@ -304,18 +307,18 @@
   </svg>
   <figcaption>Detection accuracy is not grade accuracy: a small error at the second step can become a large one at the fourth. Grade and value accuracy also need reading separately. Diagram: Quarri.</figcaption>
 </figure>
-  <h2>What a validation measured</h2>
+  <h2>A 2018 validation on nine hardwood species</h2>
   <p>Rado Gazo and colleagues <a href="https://doi.org/10.1016/j.compag.2018.06.041" target="_blank" rel="noopener">published a validation in 2018</a> in Computers and Electronics in Agriculture, read here from its abstract. They ran kiln-dried hardwood lumber of nine commercial species through a multi-sensor scanner "equipped with color cameras, dot-grid and profile lasers and an x-ray sensor to locate and classify defects at a speed of 980 linear feet per minute". Over 1,000 boards of each species were graded by the scanner and checked by a trained human inspector.</p>
-  <p>The result: "Across the entire volume of boards scanned, the automated grading system was 99.50% on-value and 92.22% on-grade accurate". About one board in thirteen got a different grade from the inspector's. The value of the run came out almost the same. Our reading is that most disagreements fell between adjacent grades, some up and some down, and largely cancelled when the boards were priced. The abstract doesn't say so, and a newer 2025 paper on AI visual grading could not be opened to compare.</p>
-  <h2>Detection is not the grade</h2>
-  <p>An older test shows why the steps matter. A <a href="https://research.fs.usda.gov/download/treesearch/41881.pdf" target="_blank" rel="noopener">2011 prototype study</a> by Forest Service and university researchers identified defects "on a pixel-by-pixel basis with an accuracy of 96.7%". Yet "For 40% of the boards, both our software and the NHLA trained grader assigned the same grades". Much of the gap came from one misclassification: the system "occasionally classified natural stains incorrectly as defects". A small error in detection became a large error in grade.</p>
+  <p>They report: "Across the entire volume of boards scanned, the automated grading system was 99.50% on-value and 92.22% on-grade accurate". About one board in thirteen got a different grade from the inspector's. The value of the run came out almost the same. Our reading is that most disagreements fell between adjacent grades, some up and some down, and largely cancelled when the boards were priced. The abstract doesn't say so, and a newer 2025 paper on AI visual grading could not be opened to compare.</p>
+  <h2>How a small detection error changes the grade</h2>
+  <p>An older test shows how detection and grading can differ. A <a href="https://research.fs.usda.gov/download/treesearch/41881.pdf" target="_blank" rel="noopener">2011 prototype study</a> by Forest Service and university researchers identified defects "on a pixel-by-pixel basis with an accuracy of 96.7%". Yet "For 40% of the boards, both our software and the NHLA trained grader assigned the same grades". Much of the gap came from one misclassification: the system "occasionally classified natural stains incorrectly as defects".</p>
   <p>The same paper notes that "certified graders are not always in agreement". No study we opened gives a rate for inspector against inspector. Without one, a 7.78% disagreement between a scanner and one inspector may be close to the disagreement between two inspectors.</p>
-  <h2>Why the two figures matter differently</h2>
-  <p>On-value accuracy is what the accounts see across a run, though an average can still hide errors on particular grades or customers. On-grade accuracy is what the customer sees. A buyer who ordered one grade and receives a board of the grade below has a complaint, whatever the average value of the load. A mill selling by grade to demanding customers needs the on-grade figure for the grades it ships most, species by species.</p>
-  <h2>How to evaluate one</h2>
-  <p>Ask for on-grade and on-value accuracy separately, by species and by grade, measured against a trained inspector on your own boards. Ask how errors split between detection and rules, since the fixes differ: training data or sensors for one, rule settings for the other. After installation, have an inspector regrade a sample each month and track both figures, so model drift shows up as a trend rather than a complaint.</p>
-  <h2>When it doesn't apply</h2>
-  <p>Strength grading for structural timber rests partly on measured stiffness as well as visual rules, and its accuracy is judged against mechanical tests rather than an inspector. Mills that sell mostly on value rather than grade may care little about on-grade accuracy. And the 2018 and 2011 figures describe particular scanners and species. They show what to measure, not what any system today will achieve.</p>
+  <h2>When to use on-value and on-grade accuracy</h2>
+  <p>On-value accuracy matters to the accounts across a run, though an average can still hide errors on particular grades or customers. On-grade accuracy matters to the customer. A buyer who ordered one grade and receives a board of the grade below has a complaint, whatever the average value of the load. A mill selling by grade to demanding customers needs the on-grade figure for the grades it ships most, species by species.</p>
+  <h2>How to test a grader on your own boards</h2>
+  <p>Ask for on-grade and on-value accuracy separately, by species and by grade, measured against a trained inspector on your own boards. Ask how errors split between detection and rules, since the fixes differ: training data or sensors for one, rule settings for the other. After installation, have an inspector regrade a sample each month and track both figures, so you see model drift before a customer complains.</p>
+  <h2>Structural lumber, and mills that sell on value</h2>
+  <p>Strength grading for structural timber rests partly on measured stiffness as well as visual rules, and its accuracy is judged against mechanical tests rather than an inspector. Mills that sell mostly on value rather than grade may care little about on-grade accuracy. The 2018 and 2011 figures describe particular scanners and species, so don't read them as what a system will achieve today.</p>
   <p><a href="../sawmills.html">Quarri for sawmills</a> is built around how a sawmill runs, from log intake to shipped order.</p>
 
   <aside class="art-related"><h2>Related reading</h2><ul><li><a href="../insights/where-is-ai-working-in-the-lumber-industry-and-where-isnt-it.html">Where is AI working in the lumber industry, and where isn&#x27;t it?</a></li><li><a href="../insights/how-is-ai-being-used-in-the-wood-products-industry.html">How is AI being used in the wood products industry?</a></li><li><a href="../insights/what-can-sawmill-optimisation-software-do-and-what-cant-it.html">What can sawmill optimisation software do, and what can&#x27;t it?</a></li></ul></aside>
@@ -344,8 +347,8 @@
 <section class="on-dark cta cta-forest" style="background-image:url('../images/opt/pexels-nc-farm-bureau-mark-12278574.webp')">
   <div class="container">
     <h2 class="display reveal">See it on <span class="coral">your own data.</span></h2>
-    <p class="lead reveal d1">Live in two weeks, on the systems you already run.</p>
-    <div class="hero-cta reveal d2"><a href="../book-a-demo.html" class="btn btn-primary">Request a demo <span class="arw">&rarr;</span></a></div>
+    <p class="lead reveal d1">Quarri live on your ERP within 30 days.</p>
+    <div class="hero-cta reveal d2"><a href="../book-a-demo.html" class="btn btn-primary">Book a call <span class="arw">&rarr;</span></a></div>
   </div>
 </section>
 
@@ -359,9 +362,10 @@
       <div>
         <h4>Platform</h4>
         <ul>
-          <li><a href="../index.html#platform">Modules</a></li>
+          <li><a href="../platform.html">Quarri Platform</a></li>
           <li><a href="../how-it-works.html">How We Work</a></li>
           <li><a href="../security.html">Security</a></li>
+          <li><a href="../pricing.html">Pricing</a></li>
         </ul>
       </div>
       <div>
@@ -370,17 +374,24 @@
           <li><a href="../forest-management.html">Forest Management</a></li>
           <li><a href="../sawmills.html">Sawmills</a></li>
           <li><a href="../wood-products.html">Wood Products</a></li>
+          <li><a href="../pulp-paper-packaging.html">Pulp, Paper &amp; Packaging</a></li>
+          <li><a href="../finance-and-strategy-teams.html">Finance &amp; Strategy</a></li>
+          <li><a href="../operations-teams.html">Operations</a></li>
         </ul>
       </div>
       <div>
         <h4>Company</h4>
         <ul>
           <li><a href="../about.html">About</a></li>
+          <li><a href="../case-studies.html">Case studies</a></li>
           <li><a href="../insights.html">Insights</a></li>
-          <li><a href="../pricing.html">Pricing</a></li>
           <li><a href="../faq.html">FAQ</a></li>
-          <li><a href="../book-a-demo.html">Request a demo</a></li>
-          <li><a href="https://app.quarri.ai/signup">Start free</a></li>
+          <li><a href="../support.html">Support</a></li>
+          <li><a href="../book-a-demo.html">Book a call</a></li>
+          <li><a href="https://app.quarri.ai/signup">Try Quarri free</a></li>
+          <li><a href="../privacy.html">Privacy</a></li>
+          <li><a href="../terms.html">Terms</a></li>
+          <li><a href="../free-tier-terms.html">Free tier terms</a></li>
           <li><a href="https://www.linkedin.com/company/quarri" rel="me noopener" target="_blank">LinkedIn</a></li>
         </ul>
       </div>
@@ -403,7 +414,7 @@
   } else { els.forEach(function(e){e.classList.add('in')}); }
 })();
 </script>
-<script src="../assets/consent.js?v=153" defer></script>
-<script src="../assets/blueprint.js?v=153" defer></script>
+<script src="../assets/consent.js?v=245" defer></script>
+<script src="../assets/blueprint.js?v=245" defer></script>
 </body>
 </html>

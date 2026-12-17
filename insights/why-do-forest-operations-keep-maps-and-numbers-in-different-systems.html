@@ -35,8 +35,9 @@
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap"></noscript>
-<link rel="stylesheet" href="../styles.css?v=153">
-<link rel="stylesheet" href="../components.css?v=153">
+<link rel="stylesheet" href="../styles.css?v=245">
+<link rel="stylesheet" href="../components.css?v=245">
+<meta name="quarri-modified" content="2026-12-17">
 <meta name="quarri-corpus" content="article">
 <meta name="quarri-section" content="Maps and GIS">
 <meta name="quarri-section-url" content="https://quarri.ai/insights/maps-and-gis.html">
@@ -46,6 +47,7 @@
 <meta name="quarri-hero" content="https://quarri.ai/images/opt/chalk-tally-cant-ends.webp">
 <meta name="quarri-hero-alt" content="Hand-written chalk tally numbers on the ends of sawn cants">
 <link rel="preload" as="image" href="../images/opt/chalk-tally-cant-ends.webp" fetchpriority="high">
+<script src="../assets/slide.js?v=245"></script>
 
 <script type="application/ld+json" id="quarri-schema">
 {
@@ -155,7 +157,8 @@
       "breadcrumb": {
         "@id": "https://quarri.ai/insights/why-do-forest-operations-keep-maps-and-numbers-in-different-systems.html#breadcrumb"
       },
-      "datePublished": "2026-09-28"
+      "datePublished": "2026-09-28",
+      "dateModified": "2026-12-17"
     },
     {
       "@type": "Person",
@@ -211,8 +214,8 @@
       <div class="nav-group">
         <a href="../how-it-works.html" tabindex="0" data-t="open" onclick="if(innerWidth<=1080){event.preventDefault();this.parentNode.classList.toggle(this.dataset.t)}">How it works</a>
         <div class="nav-pop">
-          <a class="np-ic" href="../index.html#platform"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
-          <a class="np-ic" href="../how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">A layer, not a migration</span></a>
+          <a class="np-ic" href="../platform.html"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
+          <a class="np-ic" href="../how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">From first connection to training</span></a>
         </div>
       </div>
       <div class="nav-group">
@@ -239,17 +242,17 @@
         </div>
       </div>
       <a href="../about.html">About</a>
-      <a href="https://app.quarri.ai/signup" class="nav-login">Sign in</a>
-      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Start free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="../book-a-demo.html">Request a demo <span class="arw" aria-hidden="true">&rarr;</span></a></span>
+      <a href="https://app.quarri.ai/login" class="nav-login">Sign in</a>
+      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Try Quarri free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="../book-a-demo.html">Book a call <span class="arw" aria-hidden="true">&rarr;</span></a></span>
     </nav>
   </div>
 </header>
 
 <div role="img" aria-label="Hand-written chalk tally numbers on the ends of sawn cants" class="art-hero" style="background-image:url('../images/opt/chalk-tally-cant-ends.webp')">
   <div class="in">
-    <span class="meta">Maps and GIS &middot; 28 Sep 2026</span>
+    <span class="meta">Maps and GIS &middot; 28 Sep 2026 &middot; Updated Dec 2026</span>
     <h1>Why do forest operations keep their maps and their numbers in different systems?</h1>
-    <p class="byline">Theo Leslie &middot; 5 min read</p>
+    <p class="byline">Theo Leslie &middot; 4 min read</p>
   </div>
 </div>
 
@@ -257,8 +260,8 @@
   <a class="art-back" href="maps-and-gis.html">&larr; Maps and GIS</a>
 
   <p class="standfirst">Because a stand on a map and the numbers about it relate one to many. One stand has many loads, several settlements, perhaps more than one contract and years of costs. A GIS layer shows one row per shape, and an ERP or scale system holds one row per transaction. GIS can relate one shape to many records, but to show them as one figure per stand, someone has to summarise them by a rule. Joined without that rule, the numbers can be dropped or counted twice, with no warning on the map. And often the transactions don't carry the stand's key at all. The two stay apart less because of vendors or habit than because joining them needs a shared key and a written rule.</p>
-  <h2>What the usual answer says</h2>
-  <p>Nothing that ranks for this question answers it. The top results are an FAO guideline on defining forest resources, a history of national forest mapping and an encyclopedia entry on forest management. The common explanation elsewhere is that maps and financial data were built by different vendors for different people, GIS for foresters and planners and ERP for accountants, and that integration tools now bring them together. That history is real. It does not explain why the join is hard even when both systems are modern.</p>
+  <h2>How maps and financial data came to be separate</h2>
+  <p>The common explanation is that maps and financial data were built by different vendors for different people, GIS for foresters and planners and ERP for accountants, and that integration tools now bring them together. That history doesn't explain why the join is hard even when both systems are modern.</p>
   <figure class="art-fig">
   <svg viewBox="0 0 720 330" role="img" aria-label="One stand linked to many records, loads, a contract and several settlements, summarised into one row per stand by a written rule before joining to the stand's shape">
     <defs><marker id="ahc-036" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#da7756"/></marker></defs>
@@ -304,23 +307,23 @@
   <p>Esri's documentation for ArcGIS Pro sets out how a table of numbers attaches to map features. "Through a common field, known as a key, you can associate records in one table with records in another table," the <a href="https://pro.arcgis.com/en/pro-app/latest/help/data/tables/joins-and-relates.htm" target="_blank" rel="noopener">page on joins and relates</a> explains. Its example is a table of parcel ownership joined to a parcels layer by a shared identifier.</p>
   <p>The same page describes what happens when one feature matches many records. "If you are using data in the same geodatabase to create the join, all matching records are returned. If you are using nondatabase data, such as shapefiles or dBASE tables, to create the join, only the first matching record is returned." For one-to-many data it recommends a relate or relationship class instead. Its own worked example summarises county figures by state first, and then joins the summary to the state layer.</p>
   <p>For a forest business the implication runs both ways. Join a table of loads to a stand layer held as a shapefile, and each stand may show only its first load. Join it to a stand layer in a geodatabase, and in our reading each stand appears once per load, so anything summed per stand from the joined table, such as its area, is counted many times. Either way the map looks complete and the figure on it is wrong.</p>
-  <h2>One stand, many records</h2>
+  <h2>Why one stand has many financial records</h2>
   <p>The numbers side is one-to-many too. From Quarri's own work with a forestry operation: one release cycle matched 1,400+ bills of lading across 70+ invoices, with every rated row and every eligible weigh record accounted for. In general, a stand has many loads and an invoice covers many of them, so a map that shows one figure per stand is showing a summary, and someone has to decide how that summary is made.</p>
-  <p>That decision is the real reason the two stay apart. The GIS specialist owns the shapes, finance owns the transactions, and nobody owns the rule that turns many transactions into one figure per shape.</p>
-  <h2>The missing key</h2>
+  <p>The two stay apart because few businesses have made that decision. The GIS specialist owns the shapes, finance owns the transactions, and nobody owns the rule that turns many transactions into one figure per shape.</p>
+  <h2>The shared identifier both systems need</h2>
   <p>Often the harder problem sits upstream of the GIS. A scale ticket or a settlement records a contract or a sale, and may carry no stand identifier at all. Where that is so, there is nothing to join on, and no join setting fixes it. Capturing the stand or sale key on the ticket is then the first step.</p>
   <h2>How to join them properly</h2>
   <p>Keep each kind of data in the system built for it. Give every transaction a stable key that the map also uses, such as the stand or sale identifier, spelled the same way in both. Summarise the transactions per key by a written rule: which records count, over which dates, in which unit. Join the summary, one row per shape, to the map.</p>
   <p>Keys need looking after. An <a href="https://www.fao.org/4/W8212E/w8212e05.htm" target="_blank" rel="noopener">FAO guideline on defining forest resources</a>, from 1998, describes the compartment as "a permanent, geographically recognisable unit of forest land forming the basis for planning, prescription, implementation, monitoring and recording of forest operations". The word that matters for data is permanent. A key that changes on the map but not in the transactions, after a stand is split or renumbered, breaks the join without anyone noticing. A record of which old identifiers became which new ones keeps history attached to the right ground.</p>
-  <h2>When it doesn't apply</h2>
-  <p>Attributes that are genuinely one per shape, such as a stand's planting year, species or soil class, join directly and belong on the map. Very small operations with a handful of stands can keep a summary table by hand. And a spatial join, which matches features by location rather than by key, is useful where no shared identifier exists, though it inherits every error in the boundaries. In a <a href="https://arxiv.org/html/2608.01645" target="_blank" rel="noopener">2026 benchmark of AI agents on GIS tasks</a>, tasks tagged with geometry and topology errors were completed only 15.2% of the time, and those with mismatched coordinate systems 22.0%, the worst of any category.</p>
+  <h2>Attributes that can stay on the map</h2>
+  <p>Attributes with one value per shape, such as a stand's planting year, species or soil class, join directly and belong on the map. Very small operations with a handful of stands can keep a summary table by hand. And a spatial join, which matches features by location rather than by key, is useful where no shared identifier exists, though it inherits every error in the boundaries. In a <a href="https://arxiv.org/html/2608.01645" target="_blank" rel="noopener">2026 benchmark of AI agents on GIS tasks</a>, tasks tagged with geometry and topology errors were completed only 15.2% of the time, and those with mismatched coordinate systems 22.0%, the worst of any category.</p>
   <p><a href="../forest-management.html">Quarri for forest management</a> is built around how a forest operation runs, from the cruise to the settled account.</p>
 
   <aside class="art-related"><h2>Related reading</h2><ul><li><a href="../insights/what-should-a-forestry-database-hold-and-where.html">What should a forestry database hold, and where?</a></li><li><a href="../insights/when-spatial-data-and-financial-data-share-one-screen.html">What happens when spatial data and financial data share one screen?</a></li><li><a href="../insights/how-do-you-connect-harvest-plans-contracts-and-remaining-volume-on-a-map.html">How do you connect harvest plans, contracts and remaining volume on a map?</a></li></ul></aside>
 
   <div class="art-sources">
     <h2>Sources</h2>
-    <ol><li>Esri, "Introduction to joins and relates", ArcGIS Pro documentation: <a href="https://pro.arcgis.com/en/pro-app/latest/help/data/tables/joins-and-relates.htm" target="_blank" rel="noopener">pro.arcgis.com</a></li><li>FAO, "Guidelines for defining forest resources", 1998: <a href="https://www.fao.org/4/W8212E/w8212e05.htm" target="_blank" rel="noopener">fao.org</a></li><li>Pothuri, Jiang, Xu and Yang, "GISAgentBench: A Practitioner-Sourced Benchmark for Evaluating LLM Agents on GIS Tasks", arXiv preprint 2608.01645, 3 August 2026 (full text): <a href="https://arxiv.org/html/2608.01645" target="_blank" rel="noopener">arxiv.org</a></li><li>Quarri evidence ledger, E13 (proven)</li></ol>
+    <ol><li>Esri, "Introduction to joins and relates", ArcGIS Pro documentation: <a href="https://pro.arcgis.com/en/pro-app/latest/help/data/tables/joins-and-relates.htm" target="_blank" rel="noopener">pro.arcgis.com</a></li><li>FAO, "Guidelines for defining forest resources", 1998: <a href="https://www.fao.org/4/W8212E/w8212e05.htm" target="_blank" rel="noopener">fao.org</a></li><li>Pothuri, Jiang, Xu and Yang, "GISAgentBench: A Practitioner-Sourced Benchmark for Evaluating LLM Agents on GIS Tasks", arXiv preprint 2608.01645, 3 August 2026 (full text): <a href="https://arxiv.org/html/2608.01645" target="_blank" rel="noopener">arxiv.org</a></li></ol>
   </div>
 
   <p class="art-about">Quarri is an AI-native data platform for the timber supply chain. It connects buying, production, sales and inventory for forest management, sawmill, wood products and pulp, paper and packaging operators.</p>
@@ -342,8 +345,8 @@
 <section class="on-dark cta cta-forest" style="background-image:url('../images/opt/pexels-nc-farm-bureau-mark-12278574.webp')">
   <div class="container">
     <h2 class="display reveal">See it on <span class="coral">your own data.</span></h2>
-    <p class="lead reveal d1">Live in two weeks, on the systems you already run.</p>
-    <div class="hero-cta reveal d2"><a href="../book-a-demo.html" class="btn btn-primary">Request a demo <span class="arw">&rarr;</span></a></div>
+    <p class="lead reveal d1">Quarri live on your ERP within 30 days.</p>
+    <div class="hero-cta reveal d2"><a href="../book-a-demo.html" class="btn btn-primary">Book a call <span class="arw">&rarr;</span></a></div>
   </div>
 </section>
 
@@ -357,9 +360,10 @@
       <div>
         <h4>Platform</h4>
         <ul>
-          <li><a href="../index.html#platform">Modules</a></li>
+          <li><a href="../platform.html">Quarri Platform</a></li>
           <li><a href="../how-it-works.html">How We Work</a></li>
           <li><a href="../security.html">Security</a></li>
+          <li><a href="../pricing.html">Pricing</a></li>
         </ul>
       </div>
       <div>
@@ -368,17 +372,24 @@
           <li><a href="../forest-management.html">Forest Management</a></li>
           <li><a href="../sawmills.html">Sawmills</a></li>
           <li><a href="../wood-products.html">Wood Products</a></li>
+          <li><a href="../pulp-paper-packaging.html">Pulp, Paper &amp; Packaging</a></li>
+          <li><a href="../finance-and-strategy-teams.html">Finance &amp; Strategy</a></li>
+          <li><a href="../operations-teams.html">Operations</a></li>
         </ul>
       </div>
       <div>
         <h4>Company</h4>
         <ul>
           <li><a href="../about.html">About</a></li>
+          <li><a href="../case-studies.html">Case studies</a></li>
           <li><a href="../insights.html">Insights</a></li>
-          <li><a href="../pricing.html">Pricing</a></li>
           <li><a href="../faq.html">FAQ</a></li>
-          <li><a href="../book-a-demo.html">Request a demo</a></li>
-          <li><a href="https://app.quarri.ai/signup">Start free</a></li>
+          <li><a href="../support.html">Support</a></li>
+          <li><a href="../book-a-demo.html">Book a call</a></li>
+          <li><a href="https://app.quarri.ai/signup">Try Quarri free</a></li>
+          <li><a href="../privacy.html">Privacy</a></li>
+          <li><a href="../terms.html">Terms</a></li>
+          <li><a href="../free-tier-terms.html">Free tier terms</a></li>
           <li><a href="https://www.linkedin.com/company/quarri" rel="me noopener" target="_blank">LinkedIn</a></li>
         </ul>
       </div>
@@ -401,7 +412,7 @@
   } else { els.forEach(function(e){e.classList.add('in')}); }
 })();
 </script>
-<script src="../assets/consent.js?v=153" defer></script>
-<script src="../assets/blueprint.js?v=153" defer></script>
+<script src="../assets/consent.js?v=245" defer></script>
+<script src="../assets/blueprint.js?v=245" defer></script>
 </body>
 </html>

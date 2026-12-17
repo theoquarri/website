@@ -35,8 +35,9 @@
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap"></noscript>
-<link rel="stylesheet" href="../styles.css?v=153">
-<link rel="stylesheet" href="../components.css?v=153">
+<link rel="stylesheet" href="../styles.css?v=245">
+<link rel="stylesheet" href="../components.css?v=245">
+<meta name="quarri-modified" content="2026-12-17">
 <meta name="quarri-corpus" content="article">
 <meta name="quarri-section" content="Software and systems">
 <meta name="quarri-section-url" content="https://quarri.ai/insights/software-and-systems.html">
@@ -46,6 +47,7 @@
 <meta name="quarri-hero" content="https://quarri.ai/images/opt/paper-stack-clips.webp">
 <meta name="quarri-hero-alt" content="A tall stack of paper-clipped documents on a desk beside reading glasses">
 <link rel="preload" as="image" href="../images/opt/paper-stack-clips.webp" fetchpriority="high">
+<script src="../assets/slide.js?v=245"></script>
 
 <script type="application/ld+json" id="quarri-schema">
 {
@@ -155,7 +157,8 @@
       "breadcrumb": {
         "@id": "https://quarri.ai/insights/how-do-scale-house-systems-and-erps-share-data.html#breadcrumb"
       },
-      "datePublished": "2026-09-28"
+      "datePublished": "2026-09-28",
+      "dateModified": "2026-12-17"
     },
     {
       "@type": "Person",
@@ -211,8 +214,8 @@
       <div class="nav-group">
         <a href="../how-it-works.html" tabindex="0" data-t="open" onclick="if(innerWidth<=1080){event.preventDefault();this.parentNode.classList.toggle(this.dataset.t)}">How it works</a>
         <div class="nav-pop">
-          <a class="np-ic" href="../index.html#platform"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
-          <a class="np-ic" href="../how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">A layer, not a migration</span></a>
+          <a class="np-ic" href="../platform.html"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
+          <a class="np-ic" href="../how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">From first connection to training</span></a>
         </div>
       </div>
       <div class="nav-group">
@@ -239,15 +242,15 @@
         </div>
       </div>
       <a href="../about.html">About</a>
-      <a href="https://app.quarri.ai/signup" class="nav-login">Sign in</a>
-      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Start free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="../book-a-demo.html">Request a demo <span class="arw" aria-hidden="true">&rarr;</span></a></span>
+      <a href="https://app.quarri.ai/login" class="nav-login">Sign in</a>
+      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Try Quarri free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="../book-a-demo.html">Book a call <span class="arw" aria-hidden="true">&rarr;</span></a></span>
     </nav>
   </div>
 </header>
 
 <div role="img" aria-label="A tall stack of paper-clipped documents on a desk beside reading glasses" class="art-hero" style="background-image:url('../images/opt/paper-stack-clips.webp')">
   <div class="in">
-    <span class="meta">Software and systems &middot; 28 Sep 2026</span>
+    <span class="meta">Software and systems &middot; 28 Sep 2026 &middot; Updated Dec 2026</span>
     <h1>How do scale house systems and ERPs share data?</h1>
     <p class="byline">Theo Leslie &middot; 5 min read</p>
   </div>
@@ -257,8 +260,8 @@
   <a class="art-back" href="software-and-systems.html">&larr; Software and systems</a>
 
   <p class="standfirst">A weigh ticket passes from the scale system to the ERP as a record: gross, tare and net weight, date and time, truck, product, species, and a contract, tract or supplier. The ERP then turns weight into volume and money, using a price per ton or a conversion factor, and books the cost or the payable. The transfer itself is the easy part, whether by file, API or middleware. The integration succeeds or fails on two things: the keys typed at the scale and the conversion applied in the ERP.</p>
-  <h2>What the usual answer says</h2>
-  <p>Descriptions of scale-to-ERP integration promise automatic transfer of weigh tickets. They say this ends double entry, reduces errors and speeds settlement. That is true for the typing. It says nothing about whether the ticket reaches the right account, or whether the ERP values it correctly.</p>
+  <h2>What scale-to-ERP integration promises</h2>
+  <p>Descriptions of scale-to-ERP integration promise automatic transfer of weigh tickets. They say this ends double entry, reduces errors and speeds settlement. That is true for the typing. A ticket can still reach the wrong account, or be valued wrongly in the ERP.</p>
   <figure class="art-fig">
   <svg viewBox="0 0 720 330" role="img" aria-label="The published table runs from 12.1 tons per thousand board feet at 14 inches diameter to 6.8 at 36 inches on the Doyle rule, against the usual single conversion factor of 8 to 9">
     <defs><marker id="ah-056" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#888888"/></marker><marker id="ac-056" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#da7756"/></marker></defs>
@@ -281,20 +284,20 @@
   </svg>
   <figcaption>The two published endpoints sit either side of the usual single factor. Much of the fall comes from the Doyle log rule rather than the wood. Only the endpoints are shown. Diagram: Quarri.</figcaption>
 </figure>
-  <h2>The keys</h2>
+  <h2>Identifiers on the ticket</h2>
   <p>A ticket is useful to the ERP only if it carries identifiers the ERP recognises: the contract or purchase order, the tract or sale, the product and species, and the supplier or logger. At the scale, those are chosen from a list or typed in by the scaler, often under time pressure with a truck waiting. A tract number typed with a transposed digit, or a product code for the wrong grade, transfers perfectly and lands in the wrong place.</p>
   <p>In our experience the check is simple and often skipped. Before tickets post, match every key against the ERP's open contracts and products, and hold any ticket that doesn't match in a visible queue. Then track the count of held tickets each week.</p>
-  <h2>The conversion</h2>
+  <h2>Converting weight to volume</h2>
   <p>Where logs are bought by weight but valued, sold or reported in volume, the ERP applies a conversion factor. An <a href="https://extension.msstate.edu/publications/hardwood-timber-volume-weight-conversions" target="_blank" rel="noopener">extension publication</a> reprinted in 2026, adapted by Brady Self from an earlier guide, says "mills typically establish a fixed conversion factor when buying logs", and that for hardwood sawlogs "These conversions are usually somewhere between 8 and 9 tons per MBF". Its tables, based on a 2006 study, show the factor is not a constant. Average hardwood sawtimber runs from 12.1 tons per thousand board feet at 14 inches in diameter to 6.8 at 36 inches, with board feet on the Doyle rule, which the same page says tends to "underestimate lumber yield in small-diameter logs". So much of that fall comes from the log rule rather than the wood. The publication draws the cost consequence itself: "The assumption that tons per MBF is a constant will result in lower cost per MBF of sawn lumber for large-diameter logs and a higher cost for those of smaller diameter".</p>
   <p>Diameter is not the only cause. The publication lists density, log position, species, site, genetics, season and drying time. It notes that density varies, "with logs of the same diameter and species ranging as much as 40 percent in some cases", and that "as logs dry, weight per board foot decreases." Its advice to landowners with large-diameter timber is to consider buying on volume rather than by the ton.</p>
-  <p>The volume figure itself is an estimate. Ed Thomas and Neal Bennett's <a href="https://research.fs.usda.gov/treesearch/55271" target="_blank" rel="noopener">2017 study</a>, simulating 32 hardwood logs, found recovery from 31.9% under to 159.4% over what common log rules predicted (our #47 covers this in depth). A weight-to-volume factor stacks one estimate on another.</p>
+  <p>The volume figure itself is an estimate. Ed Thomas and Neal Bennett's <a href="https://research.fs.usda.gov/treesearch/55271" target="_blank" rel="noopener">2017 study</a>, simulating 32 hardwood logs, found recovery from 31.9% under to 159.4% over what common log rules predicted. Our article on <a href="why-does-sawmill-accounting-software-rarely-match-the-mill.html">sawmill accounting software</a> covers this in depth. A weight-to-volume factor stacks one estimate on another.</p>
   <h2>What that means for the ERP</h2>
   <p>For settlement, the contract factor is right by definition: both parties agreed to it, and the ERP should pay what the contract says. The trouble starts when the same factor feeds cost and yield analysis. For hardwood sawlogs bought by weight, an ERP that applies one factor to every ticket misstates the volume of small-log and large-log loads in opposite directions. Over a month, the errors may cancel in total and still misstate cost by supplier, tract or product.</p>
   <p>A better setup keeps weight as weight in the ERP, since weight is what was measured. The contract factor drives the payable. Any conversion used for costing is stored separately, as a factor with a product, a size class where known, and a date. That lets the business compare converted volume with what the mill later tallies, and adjust the factors from its own data.</p>
-  <h2>The reconciliation</h2>
+  <h2>Reconciling tickets with the ERP</h2>
   <p>Each period, total the tickets by contract and supplier in the scale system, and total the same in the ERP. They should match exactly in weight. Then compare converted volume with the volume the mill measured for the same logs, where it can be traced. The first check finds transfer and key errors. The second finds conversion errors, and over time it builds factors that fit the business's own wood.</p>
   <p>AI helps where tickets are paper or handwritten, by reading them into records. It also helps with checks no one has time for by hand. A model can flag a ticket whose net weight is far above that truck's usual loads on the same contract, which often means a mistyped truck or a load booked to the wrong tract.</p>
-  <h2>When it doesn't apply</h2>
+  <h2>Operations that buy and report by weight</h2>
   <p>Operations that buy and pay entirely by weight, and report in weight, have no conversion to manage, though the keys still matter. Pulpwood bought by the ton and consumed by the ton is the common case. And where the scale system and the ERP are one product, the transfer disappears but the conversion question does not.</p>
   <p><a href="../sawmills.html">Quarri for sawmills</a> is built around how a sawmill runs, from log intake to shipped order.</p>
 
@@ -324,8 +327,8 @@
 <section class="on-dark cta cta-forest" style="background-image:url('../images/opt/pexels-nc-farm-bureau-mark-12278574.webp')">
   <div class="container">
     <h2 class="display reveal">See it on <span class="coral">your own data.</span></h2>
-    <p class="lead reveal d1">Live in two weeks, on the systems you already run.</p>
-    <div class="hero-cta reveal d2"><a href="../book-a-demo.html" class="btn btn-primary">Request a demo <span class="arw">&rarr;</span></a></div>
+    <p class="lead reveal d1">Quarri live on your ERP within 30 days.</p>
+    <div class="hero-cta reveal d2"><a href="../book-a-demo.html" class="btn btn-primary">Book a call <span class="arw">&rarr;</span></a></div>
   </div>
 </section>
 
@@ -339,9 +342,10 @@
       <div>
         <h4>Platform</h4>
         <ul>
-          <li><a href="../index.html#platform">Modules</a></li>
+          <li><a href="../platform.html">Quarri Platform</a></li>
           <li><a href="../how-it-works.html">How We Work</a></li>
           <li><a href="../security.html">Security</a></li>
+          <li><a href="../pricing.html">Pricing</a></li>
         </ul>
       </div>
       <div>
@@ -350,17 +354,24 @@
           <li><a href="../forest-management.html">Forest Management</a></li>
           <li><a href="../sawmills.html">Sawmills</a></li>
           <li><a href="../wood-products.html">Wood Products</a></li>
+          <li><a href="../pulp-paper-packaging.html">Pulp, Paper &amp; Packaging</a></li>
+          <li><a href="../finance-and-strategy-teams.html">Finance &amp; Strategy</a></li>
+          <li><a href="../operations-teams.html">Operations</a></li>
         </ul>
       </div>
       <div>
         <h4>Company</h4>
         <ul>
           <li><a href="../about.html">About</a></li>
+          <li><a href="../case-studies.html">Case studies</a></li>
           <li><a href="../insights.html">Insights</a></li>
-          <li><a href="../pricing.html">Pricing</a></li>
           <li><a href="../faq.html">FAQ</a></li>
-          <li><a href="../book-a-demo.html">Request a demo</a></li>
-          <li><a href="https://app.quarri.ai/signup">Start free</a></li>
+          <li><a href="../support.html">Support</a></li>
+          <li><a href="../book-a-demo.html">Book a call</a></li>
+          <li><a href="https://app.quarri.ai/signup">Try Quarri free</a></li>
+          <li><a href="../privacy.html">Privacy</a></li>
+          <li><a href="../terms.html">Terms</a></li>
+          <li><a href="../free-tier-terms.html">Free tier terms</a></li>
           <li><a href="https://www.linkedin.com/company/quarri" rel="me noopener" target="_blank">LinkedIn</a></li>
         </ul>
       </div>
@@ -383,7 +394,7 @@
   } else { els.forEach(function(e){e.classList.add('in')}); }
 })();
 </script>
-<script src="../assets/consent.js?v=153" defer></script>
-<script src="../assets/blueprint.js?v=153" defer></script>
+<script src="../assets/consent.js?v=245" defer></script>
+<script src="../assets/blueprint.js?v=245" defer></script>
 </body>
 </html>

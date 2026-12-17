@@ -35,9 +35,11 @@
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap"></noscript>
-<link rel="stylesheet" href="../styles.css?v=153">
-<link rel="stylesheet" href="../components.css?v=153">
+<link rel="stylesheet" href="../styles.css?v=245">
+<link rel="stylesheet" href="../components.css?v=245">
+<meta name="quarri-modified" content="2026-12-17">
 <meta name="quarri-corpus" content="glossary">
+<script src="../assets/slide.js?v=245"></script>
 
 <script type="application/ld+json" id="quarri-schema">
 {
@@ -166,8 +168,8 @@
       <div class="nav-group">
         <a href="../how-it-works.html" tabindex="0" data-t="open" onclick="if(innerWidth<=1080){event.preventDefault();this.parentNode.classList.toggle(this.dataset.t)}">How it works</a>
         <div class="nav-pop">
-          <a class="np-ic" href="../index.html#platform"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
-          <a class="np-ic" href="../how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">A layer, not a migration</span></a>
+          <a class="np-ic" href="../platform.html"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
+          <a class="np-ic" href="../how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">From first connection to training</span></a>
         </div>
       </div>
       <div class="nav-group">
@@ -194,15 +196,15 @@
         </div>
       </div>
       <a href="../about.html">About</a>
-      <a href="https://app.quarri.ai/signup" class="nav-login">Sign in</a>
-      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Start free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="../book-a-demo.html">Request a demo <span class="arw" aria-hidden="true">&rarr;</span></a></span>
+      <a href="https://app.quarri.ai/login" class="nav-login">Sign in</a>
+      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Try Quarri free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="../book-a-demo.html">Book a call <span class="arw" aria-hidden="true">&rarr;</span></a></span>
     </nav>
   </div>
 </header>
 
 <div class="art-hero art-hero-plain">
   <div class="in">
-    <span class="meta">Glossary &middot; 28 Sep 2026</span>
+    <span class="meta">Glossary &middot; 28 Sep 2026 &middot; Updated Dec 2026</span>
     <h1>What is deterministic calculation?</h1>
     <p class="byline">Theo Leslie &middot; 2 min read</p>
   </div>
@@ -214,13 +216,13 @@
   <p class="standfirst">Deterministic calculation is a calculation that gives the same answer from the same inputs, every time. <a href="https://en.wikipedia.org/wiki/Deterministic_algorithm" target="_blank" rel="noopener">Wikipedia</a> defines a deterministic algorithm as one that, "given a particular input, will always produce the same output". Databases, accounting systems and spreadsheets work this way. Run last month's report again on the same data and the totals match.</p>
   <h2>Why it matters now</h2>
   <p>Large language models don't reliably work this way. In a <a href="https://thinkingmachines.ai/blog/defeating-nondeterminism-in-llm-inference/" target="_blank" rel="noopener">2025 test</a> by Thinking Machines Lab, an AI research company, one prompt run 1,000 times at temperature zero produced "80 unique completions". That is fine for drafting a letter. It isn't fine for a stumpage total, a margin or an invoice. So a reliable AI system uses a model to understand the question and a deterministic tool to compute the answer.</p>
-  <h2>Deterministic is not the same as exact</h2>
+  <h2>Deterministic calculations can still be inexact</h2>
   <p>Deterministic code can still disagree with another system by a cent. Spreadsheets and most programming languages store numbers in binary floating point, and the <a href="https://docs.python.org/3/tutorial/floatingpoint.html" target="_blank" rel="noopener">Python documentation</a> explains that "most decimal fractions cannot be represented exactly as binary fractions". The trouble shows up at rounding. A value that looks like exactly half a cent may be stored slightly below it, so it rounds down. The documentation's own <a href="https://docs.python.org/3/library/functions.html" target="_blank" rel="noopener">example</a>: "round(2.675, 2) gives 2.67 instead of the expected 2.68".</p>
   <p>The fix is exact decimal storage, or whole cents, and one rounding rule: round each line or round the total, to how many places, and which way. The Python documentation recommends decimal arithmetic "suitable for accounting applications". In our experience, most cent differences between systems come from rules that differ, not from storage.</p>
   <h2>In a timber business</h2>
   <p>Every reported figure should be reproducible: the same tickets, the same rates, the same total, whoever runs it and whenever. When an AI assistant reports a volume or a cost, the number should come from a calculation you can rerun.</p>
   <h2>What it isn't</h2>
-  <p>Reproducible isn't the same as right. A calculation that uses last year's rate will repeat that mistake on every run, but it can be traced and fixed.</p>
+  <p>A reproducible answer can still be wrong. A calculation that uses last year's rate will repeat that mistake on every run, but it can be traced and fixed.</p>
   <p><a href="../how-it-works.html">How Quarri works</a> explains the platform as a layer over existing systems, not a migration.</p>
 
   <aside class="art-related"><h2>Related reading</h2><ul><li><a href="../glossary/what-is-an-ai-hallucination.html">What is an AI hallucination?</a></li><li><a href="../glossary/what-is-a-semantic-layer.html">What is a semantic layer?</a></li></ul></aside>
@@ -249,8 +251,8 @@
 <section class="on-dark cta cta-forest" style="background-image:url('../images/opt/pexels-nc-farm-bureau-mark-12278574.webp')">
   <div class="container">
     <h2 class="display reveal">See it on <span class="coral">your own data.</span></h2>
-    <p class="lead reveal d1">Live in two weeks, on the systems you already run.</p>
-    <div class="hero-cta reveal d2"><a href="../book-a-demo.html" class="btn btn-primary">Request a demo <span class="arw">&rarr;</span></a></div>
+    <p class="lead reveal d1">Quarri live on your ERP within 30 days.</p>
+    <div class="hero-cta reveal d2"><a href="../book-a-demo.html" class="btn btn-primary">Book a call <span class="arw">&rarr;</span></a></div>
   </div>
 </section>
 
@@ -264,9 +266,10 @@
       <div>
         <h4>Platform</h4>
         <ul>
-          <li><a href="../index.html#platform">Modules</a></li>
+          <li><a href="../platform.html">Quarri Platform</a></li>
           <li><a href="../how-it-works.html">How We Work</a></li>
           <li><a href="../security.html">Security</a></li>
+          <li><a href="../pricing.html">Pricing</a></li>
         </ul>
       </div>
       <div>
@@ -275,17 +278,24 @@
           <li><a href="../forest-management.html">Forest Management</a></li>
           <li><a href="../sawmills.html">Sawmills</a></li>
           <li><a href="../wood-products.html">Wood Products</a></li>
+          <li><a href="../pulp-paper-packaging.html">Pulp, Paper &amp; Packaging</a></li>
+          <li><a href="../finance-and-strategy-teams.html">Finance &amp; Strategy</a></li>
+          <li><a href="../operations-teams.html">Operations</a></li>
         </ul>
       </div>
       <div>
         <h4>Company</h4>
         <ul>
           <li><a href="../about.html">About</a></li>
+          <li><a href="../case-studies.html">Case studies</a></li>
           <li><a href="../insights.html">Insights</a></li>
-          <li><a href="../pricing.html">Pricing</a></li>
           <li><a href="../faq.html">FAQ</a></li>
-          <li><a href="../book-a-demo.html">Request a demo</a></li>
-          <li><a href="https://app.quarri.ai/signup">Start free</a></li>
+          <li><a href="../support.html">Support</a></li>
+          <li><a href="../book-a-demo.html">Book a call</a></li>
+          <li><a href="https://app.quarri.ai/signup">Try Quarri free</a></li>
+          <li><a href="../privacy.html">Privacy</a></li>
+          <li><a href="../terms.html">Terms</a></li>
+          <li><a href="../free-tier-terms.html">Free tier terms</a></li>
           <li><a href="https://www.linkedin.com/company/quarri" rel="me noopener" target="_blank">LinkedIn</a></li>
         </ul>
       </div>
@@ -308,7 +318,7 @@
   } else { els.forEach(function(e){e.classList.add('in')}); }
 })();
 </script>
-<script src="../assets/consent.js?v=153" defer></script>
-<script src="../assets/blueprint.js?v=153" defer></script>
+<script src="../assets/consent.js?v=245" defer></script>
+<script src="../assets/blueprint.js?v=245" defer></script>
 </body>
 </html>

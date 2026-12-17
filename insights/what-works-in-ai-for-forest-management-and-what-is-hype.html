@@ -35,8 +35,9 @@
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap"></noscript>
-<link rel="stylesheet" href="../styles.css?v=153">
-<link rel="stylesheet" href="../components.css?v=153">
+<link rel="stylesheet" href="../styles.css?v=245">
+<link rel="stylesheet" href="../components.css?v=245">
+<meta name="quarri-modified" content="2026-12-17">
 <meta name="quarri-corpus" content="article">
 <meta name="quarri-section" content="AI in forestry and lumber">
 <meta name="quarri-section-url" content="https://quarri.ai/insights/ai-in-forestry-and-lumber.html">
@@ -46,6 +47,7 @@
 <meta name="quarri-hero" content="https://quarri.ai/images/opt/conifer-canopy-texture.webp">
 <meta name="quarri-hero-alt" content="Aerial view straight down onto dense conifer canopy">
 <link rel="preload" as="image" href="../images/opt/conifer-canopy-texture.webp" fetchpriority="high">
+<script src="../assets/slide.js?v=245"></script>
 
 <script type="application/ld+json" id="quarri-schema">
 {
@@ -155,7 +157,8 @@
       "breadcrumb": {
         "@id": "https://quarri.ai/insights/what-works-in-ai-for-forest-management-and-what-is-hype.html#breadcrumb"
       },
-      "datePublished": "2026-09-28"
+      "datePublished": "2026-09-28",
+      "dateModified": "2026-12-17"
     },
     {
       "@type": "Person",
@@ -211,8 +214,8 @@
       <div class="nav-group">
         <a href="../how-it-works.html" tabindex="0" data-t="open" onclick="if(innerWidth<=1080){event.preventDefault();this.parentNode.classList.toggle(this.dataset.t)}">How it works</a>
         <div class="nav-pop">
-          <a class="np-ic" href="../index.html#platform"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
-          <a class="np-ic" href="../how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">A layer, not a migration</span></a>
+          <a class="np-ic" href="../platform.html"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
+          <a class="np-ic" href="../how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">From first connection to training</span></a>
         </div>
       </div>
       <div class="nav-group">
@@ -239,15 +242,15 @@
         </div>
       </div>
       <a href="../about.html">About</a>
-      <a href="https://app.quarri.ai/signup" class="nav-login">Sign in</a>
-      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Start free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="../book-a-demo.html">Request a demo <span class="arw" aria-hidden="true">&rarr;</span></a></span>
+      <a href="https://app.quarri.ai/login" class="nav-login">Sign in</a>
+      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Try Quarri free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="../book-a-demo.html">Book a call <span class="arw" aria-hidden="true">&rarr;</span></a></span>
     </nav>
   </div>
 </header>
 
 <div role="img" aria-label="Aerial view straight down onto dense conifer canopy" class="art-hero" style="background-image:url('../images/opt/conifer-canopy-texture.webp')">
   <div class="in">
-    <span class="meta">AI in forestry and lumber &middot; 28 Sep 2026</span>
+    <span class="meta">AI in forestry and lumber &middot; 28 Sep 2026 &middot; Updated Dec 2026</span>
     <h1>What works in AI for forest management, and what is hype?</h1>
     <p class="byline">Theo Leslie &middot; 4 min read</p>
   </div>
@@ -257,8 +260,8 @@
   <a class="art-back" href="ai-in-forestry-and-lumber.html">&larr; AI in forestry and lumber</a>
 
   <p class="standfirst">AI works in forest management where it measures what a sensor sees. It also works where it has been calibrated and checked against the operation's own records. The hype is in generic claims of volume, value or product mix that were never tested locally. A national-scale LiDAR model was released as a preprint in June 2026, trained and evaluated on 32,052 inventory plots. It read dominant height with about 12.3% relative error and total volume with 39%. A 2025 study that calibrated LiDAR on local plots and checked it against logs scaled at the mill found stand-level volume errors of −8 to 6%. The difference between those results is the test for any AI claim in forestry.</p>
-  <h2>What the usual answer says</h2>
-  <p>The top results for this question say AI is revolutionising forest management, and then list challenges: data quality, generalisation from one forest to another, transparency. The FAO's forest monitoring team puts the condition most precisely. In a <a href="https://www.fao.org/forest-monitoring/blog/detail/blog/2026/02/06/artificial-intelligence-in-forest-monitoring--uses--applications--adoption--and-precautions/en" target="_blank" rel="noopener">February 2026 blog post</a> it writes that for applications needing policy-grade credibility, "remote sensing outputs need systematic calibration and independent validation". That is correct, and it leaves a manager asking where the line falls.</p>
+  <h2>Why calibration decides what works</h2>
+  <p>Most articles say AI is changing forest management, and then list challenges: data quality, generalisation from one forest to another, transparency. The FAO's forest monitoring team puts the condition most precisely. In a <a href="https://www.fao.org/forest-monitoring/blog/detail/blog/2026/02/06/artificial-intelligence-in-forest-monitoring--uses--applications--adoption--and-precautions/en" target="_blank" rel="noopener">February 2026 blog post</a> it writes that for applications needing policy-grade credibility, "remote sensing outputs need systematic calibration and independent validation". That is correct, but a manager still needs to know which outputs pass.</p>
   <figure class="art-fig">
   <svg viewBox="0 0 720 280" role="img" aria-label="A general national-scale LiDAR model had about 12.3% relative error for dominant height and 39% for total volume at plot level; a locally calibrated model checked against mill-scaled logs had stand-level volume errors of −8 to 6%">
     <defs><marker id="ah-018" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#888888"/></marker><marker id="ac-018" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#da7756"/></marker></defs>
@@ -291,19 +294,19 @@
   <h2>Where AI works best</h2>
   <p>It works for detection and change, where the product is a location to visit first. It works for attributes the sensor measures directly, such as height and canopy cover. It works for volume when calibrated locally and checked against scale. It also works for forecasting from an operation's own history, where new records to check against keep arriving.</p>
   <p>From Quarri's own work with a forestry operation: a 15-day harvest forecast, trained on four years of daily data, was cross-validated to within about 260 tonnes a day.</p>
-  <h2>Where the hype sits</h2>
+  <h2>Claims that outrun the evidence</h2>
   <p>The hype is in claims that skip the calibration or the check. Examples are volume by product for a stand from a general model, merchantable value for a timber sale from imagery, or carbon to the tonne without field plots. The more a claim depends on species, grade or product mix, the further it sits from what any sensor records. It then needs local validation, which such claims don't always mention.</p>
-  <h2>The question to ask</h2>
+  <h2>What to ask a vendor</h2>
   <p>Ask any vendor or study for the error on the attribute you sell, at the scale you make decisions at, measured against scale records or a cruise you trust. A good answer names the attribute, the scale, the error and the test data. An answer that gives accuracy for height or canopy when you asked about volume is answering a different question.</p>
-  <h2>When it doesn't apply</h2>
-  <p>For monitoring tasks, such as detecting fire, storm damage or insect outbreaks, the product is detection, and a height-against-volume comparison says nothing about them. Research programmes estimating national totals can accept plot-level error that a stand-level sale cannot.</p>
+  <h2>Detection tasks and national totals</h2>
+  <p>For monitoring tasks, such as detecting fire, storm damage or insect outbreaks, the product is detection, and a height-against-volume comparison doesn't apply. Research programmes estimating national totals can accept plot-level error that a stand-level sale cannot.</p>
   <p><a href="../forest-management.html">Quarri for forest management</a> is built around how a forest operation runs, from the cruise to the settled account.</p>
 
   <aside class="art-related"><h2>Related reading</h2><ul><li><a href="../insights/what-is-the-role-of-ai-in-forestry.html">What is the role of AI in forestry?</a></li><li><a href="../insights/what-can-lidar-data-tell-a-forest-manager-and-what-cant-it.html">What can LiDAR data tell a forest manager, and what can&#x27;t it?</a></li><li><a href="../insights/can-ai-forecast-timber-harvest-volumes-from-weather-data.html">Can AI forecast timber harvest volumes from weather data?</a></li></ul></aside>
 
   <div class="art-sources">
     <h2>Sources</h2>
-    <ol><li>Vautier, Mallet and Vega, "FLORA: A deep learning approach to predict forest attributes from heterogeneous LiDAR data", arXiv preprint 2606.32023, 30 June 2026: <a href="https://arxiv.org/abs/2606.32023" target="_blank" rel="noopener">arxiv.org</a></li><li>Sparks, Corrao, Keefe, Armstrong and Smith, "Comparison of Field Sampling- and Airborne Laser Scanning-Derived Stand-Level Inventories in a Mixed Conifer Forest and Volume Validation Using Log Scaling Data", Forests, 7 May 2025 (abstract read via Crossref): <a href="https://doi.org/10.3390/f16050784" target="_blank" rel="noopener">doi.org</a></li><li>Valbuena et al., "Artificial intelligence in forest monitoring: uses, applications, adoption and precautions", FAO Forest Monitoring, 6 February 2026: <a href="https://www.fao.org/forest-monitoring/blog/detail/blog/2026/02/06/artificial-intelligence-in-forest-monitoring--uses--applications--adoption--and-precautions/en" target="_blank" rel="noopener">fao.org</a></li><li>Quarri evidence ledger, E19 (proven)</li></ol>
+    <ol><li>Vautier, Mallet and Vega, "FLORA: A deep learning approach to predict forest attributes from heterogeneous LiDAR data", arXiv preprint 2606.32023, 30 June 2026: <a href="https://arxiv.org/abs/2606.32023" target="_blank" rel="noopener">arxiv.org</a></li><li>Sparks, Corrao, Keefe, Armstrong and Smith, "Comparison of Field Sampling- and Airborne Laser Scanning-Derived Stand-Level Inventories in a Mixed Conifer Forest and Volume Validation Using Log Scaling Data", Forests, 7 May 2025 (abstract read via Crossref): <a href="https://doi.org/10.3390/f16050784" target="_blank" rel="noopener">doi.org</a></li><li>Valbuena et al., "Artificial intelligence in forest monitoring: uses, applications, adoption and precautions", FAO Forest Monitoring, 6 February 2026: <a href="https://www.fao.org/forest-monitoring/blog/detail/blog/2026/02/06/artificial-intelligence-in-forest-monitoring--uses--applications--adoption--and-precautions/en" target="_blank" rel="noopener">fao.org</a></li></ol>
   </div>
 
   <p class="art-about">Quarri is an AI-native data platform for the timber supply chain. It connects buying, production, sales and inventory for forest management, sawmill, wood products and pulp, paper and packaging operators.</p>
@@ -325,8 +328,8 @@
 <section class="on-dark cta cta-forest" style="background-image:url('../images/opt/pexels-nc-farm-bureau-mark-12278574.webp')">
   <div class="container">
     <h2 class="display reveal">See it on <span class="coral">your own data.</span></h2>
-    <p class="lead reveal d1">Live in two weeks, on the systems you already run.</p>
-    <div class="hero-cta reveal d2"><a href="../book-a-demo.html" class="btn btn-primary">Request a demo <span class="arw">&rarr;</span></a></div>
+    <p class="lead reveal d1">Quarri live on your ERP within 30 days.</p>
+    <div class="hero-cta reveal d2"><a href="../book-a-demo.html" class="btn btn-primary">Book a call <span class="arw">&rarr;</span></a></div>
   </div>
 </section>
 
@@ -340,9 +343,10 @@
       <div>
         <h4>Platform</h4>
         <ul>
-          <li><a href="../index.html#platform">Modules</a></li>
+          <li><a href="../platform.html">Quarri Platform</a></li>
           <li><a href="../how-it-works.html">How We Work</a></li>
           <li><a href="../security.html">Security</a></li>
+          <li><a href="../pricing.html">Pricing</a></li>
         </ul>
       </div>
       <div>
@@ -351,17 +355,24 @@
           <li><a href="../forest-management.html">Forest Management</a></li>
           <li><a href="../sawmills.html">Sawmills</a></li>
           <li><a href="../wood-products.html">Wood Products</a></li>
+          <li><a href="../pulp-paper-packaging.html">Pulp, Paper &amp; Packaging</a></li>
+          <li><a href="../finance-and-strategy-teams.html">Finance &amp; Strategy</a></li>
+          <li><a href="../operations-teams.html">Operations</a></li>
         </ul>
       </div>
       <div>
         <h4>Company</h4>
         <ul>
           <li><a href="../about.html">About</a></li>
+          <li><a href="../case-studies.html">Case studies</a></li>
           <li><a href="../insights.html">Insights</a></li>
-          <li><a href="../pricing.html">Pricing</a></li>
           <li><a href="../faq.html">FAQ</a></li>
-          <li><a href="../book-a-demo.html">Request a demo</a></li>
-          <li><a href="https://app.quarri.ai/signup">Start free</a></li>
+          <li><a href="../support.html">Support</a></li>
+          <li><a href="../book-a-demo.html">Book a call</a></li>
+          <li><a href="https://app.quarri.ai/signup">Try Quarri free</a></li>
+          <li><a href="../privacy.html">Privacy</a></li>
+          <li><a href="../terms.html">Terms</a></li>
+          <li><a href="../free-tier-terms.html">Free tier terms</a></li>
           <li><a href="https://www.linkedin.com/company/quarri" rel="me noopener" target="_blank">LinkedIn</a></li>
         </ul>
       </div>
@@ -384,7 +395,7 @@
   } else { els.forEach(function(e){e.classList.add('in')}); }
 })();
 </script>
-<script src="../assets/consent.js?v=153" defer></script>
-<script src="../assets/blueprint.js?v=153" defer></script>
+<script src="../assets/consent.js?v=245" defer></script>
+<script src="../assets/blueprint.js?v=245" defer></script>
 </body>
 </html>

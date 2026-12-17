@@ -35,8 +35,9 @@
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap"></noscript>
-<link rel="stylesheet" href="../styles.css?v=153">
-<link rel="stylesheet" href="../components.css?v=153">
+<link rel="stylesheet" href="../styles.css?v=245">
+<link rel="stylesheet" href="../components.css?v=245">
+<meta name="quarri-modified" content="2026-12-17">
 <meta name="quarri-corpus" content="article">
 <meta name="quarri-section" content="Software and systems">
 <meta name="quarri-section-url" content="https://quarri.ai/insights/software-and-systems.html">
@@ -46,6 +47,7 @@
 <meta name="quarri-hero" content="https://quarri.ai/images/opt/bundled-paper-records.webp">
 <meta name="quarri-hero-alt" content="Shelves of old paper records tied into bundles with string">
 <link rel="preload" as="image" href="../images/opt/bundled-paper-records.webp" fetchpriority="high">
+<script src="../assets/slide.js?v=245"></script>
 
 <script type="application/ld+json" id="quarri-schema">
 {
@@ -155,7 +157,8 @@
       "breadcrumb": {
         "@id": "https://quarri.ai/insights/what-is-timber-inventory-software.html#breadcrumb"
       },
-      "datePublished": "2026-09-28"
+      "datePublished": "2026-09-28",
+      "dateModified": "2026-12-17"
     },
     {
       "@type": "Person",
@@ -211,8 +214,8 @@
       <div class="nav-group">
         <a href="../how-it-works.html" tabindex="0" data-t="open" onclick="if(innerWidth<=1080){event.preventDefault();this.parentNode.classList.toggle(this.dataset.t)}">How it works</a>
         <div class="nav-pop">
-          <a class="np-ic" href="../index.html#platform"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
-          <a class="np-ic" href="../how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">A layer, not a migration</span></a>
+          <a class="np-ic" href="../platform.html"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
+          <a class="np-ic" href="../how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">From first connection to training</span></a>
         </div>
       </div>
       <div class="nav-group">
@@ -239,15 +242,15 @@
         </div>
       </div>
       <a href="../about.html">About</a>
-      <a href="https://app.quarri.ai/signup" class="nav-login">Sign in</a>
-      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Start free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="../book-a-demo.html">Request a demo <span class="arw" aria-hidden="true">&rarr;</span></a></span>
+      <a href="https://app.quarri.ai/login" class="nav-login">Sign in</a>
+      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Try Quarri free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="../book-a-demo.html">Book a call <span class="arw" aria-hidden="true">&rarr;</span></a></span>
     </nav>
   </div>
 </header>
 
 <div role="img" aria-label="Shelves of old paper records tied into bundles with string" class="art-hero" style="background-image:url('../images/opt/bundled-paper-records.webp')">
   <div class="in">
-    <span class="meta">Software and systems &middot; 28 Sep 2026</span>
+    <span class="meta">Software and systems &middot; 28 Sep 2026 &middot; Updated Dec 2026</span>
     <h1>What is timber inventory software?</h1>
     <p class="byline">Theo Leslie &middot; 4 min read</p>
   </div>
@@ -256,9 +259,9 @@
 <article class="article">
   <a class="art-back" href="software-and-systems.html">&larr; Software and systems</a>
 
-  <p class="standfirst">For a forest owner or manager, timber inventory software turns field measurements into estimates of what is standing, and that is the subject here. For a trader or mill the same words can mean software for stock in a yard; <a href="https://acadon.net/en/blog/timber-inventory-software/" target="_blank" rel="noopener">one ERP vendor's guide</a> uses them for "managing your timber inventory" of wood products, and title 46 covers that. It takes plot and tree data from a cruise, or from LiDAR and imagery calibrated with plots, and computes volume, basal area, stems, products and value by stand, species and tract. Every figure it produces is an estimate from a sample. Cruise software can report how uncertain each one is. The question is whether that uncertainty reaches the decisions.</p>
-  <h2>What the usual answer says</h2>
-  <p>Definitions found first when searching this question list features: field data collection on tablets, volume and value calculations, growth and yield projection, and reports for management, sales and valuation. All correct. What they leave out is that each output is a sample estimate, and that some outputs are much less certain than others.</p>
+  <p class="standfirst">For a forest owner or manager, timber inventory software turns field measurements into estimates of what is standing, and that is the subject here. For a trader or mill the same words can mean software for stock in a yard; <a href="https://acadon.net/en/blog/timber-inventory-software/" target="_blank" rel="noopener">one ERP vendor's guide</a> uses them for "managing your timber inventory" of wood products, and our article on <a href="what-can-lumber-inventory-management-software-tell-you-and-what-cant-it.html">lumber inventory software</a> covers that. It takes plot and tree data from a cruise, or from LiDAR and imagery calibrated with plots, and computes volume, basal area, stems, products and value by stand, species and tract. Every figure it produces is an estimate from a sample. Cruise software can report how uncertain each one is. The question is whether that uncertainty reaches the decisions.</p>
+  <h2>Features timber inventory software lists</h2>
+  <p>Most definitions list features: field data collection on tablets, volume and value calculations, growth and yield projection, and reports for management, sales and valuation. They leave out that each output is a sample estimate, and that some outputs are much less certain than others.</p>
   <figure class="art-fig">
   <svg viewBox="0 0 720 300" role="img" aria-label="The same cruise reported three ways, each with a confidence interval that widens from the tract total to one stand to one product">
     <defs><marker id="ah-049" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#888888"/></marker><marker id="ahc-049" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#da7756"/></marker></defs>
@@ -291,17 +294,17 @@
   </svg>
   <figcaption>Every figure from a cruise is a sample estimate. The further it is broken down, the fewer trees it rests on and the wider its interval, and the broken-down figures are the ones decisions use. Widths are schematic, not to scale. Diagram: Quarri.</figcaption>
 </figure>
-  <h2>Two cruises, two answers</h2>
+  <h2>How far two cruises of one stand can differ</h2>
   <p>Corey Green, a university forestry professor, explained the problem in a <a href="https://www.pubs.ext.vt.edu/CNRE/CNRE-180/CNRE-180.html" target="_blank" rel="noopener">2024 extension publication</a>. Even with plots placed without bias, "any two timber cruises in a stand at a specific time will almost certainly give different results". To show how different, he simulated 1,000 cruises of ten plots each in a hypothetical variable hardwood stand. About 30% of them missed the true basal area by more than 10 square feet per acre, and about 10% missed by more than 15. Tripling the plots to 30 brought about 90% of estimates within 10 square feet per acre.</p>
   <p>His advice to landowners is to ask for a confidence interval around the estimates, such as timber value. He also marks its limit: "the confidence interval does not account for errors in measurements". A precise estimate from poorly measured trees is still wrong.</p>
-  <h2>The software already computes it</h2>
+  <h2>Sampling error in the software's own reports</h2>
   <p>Cruise-processing software has long reported sampling error, by product as well as for the total. The <a href="https://www.fs.usda.gov/sites/default/files/cruise-processing-user-guide-v2.pdf" target="_blank" rel="noopener">2018 user guide</a> for the national forest agency's cruise-processing program lists a report of "Error Term, Volume and Confidence Interval", with "Primary, secondary, and recovered product information shown on separate pages", alongside statistics by sample group and stratum. It defines sampling error as expressing "the precision of the inventory".</p>
-  <p>So the gap is rarely that the figure doesn't exist. It is that the interval stays in the cruise report while the volume moves on, into a harvest schedule, an appraisal or a supply plan, as a single number. A planner looking at a stand's volume in the scheduling system sees the same kind of figure for a stand cruised with 30 plots last year as for one cruised with ten plots five years ago. Nothing on that screen says which is which.</p>
+  <p>So the software usually has the figure already, but the interval stays in the cruise report while the volume moves on, into a harvest schedule, an appraisal or a supply plan, as a single number. A planner looking at a stand's volume in the scheduling system sees the same kind of figure for a stand cruised with 30 plots last year as for one cruised with ten plots five years ago. Nothing on that screen says which is which.</p>
   <h2>Why the breakdown matters</h2>
   <p>A tract total draws on every plot. A figure for one product in one species draws on the few trees that carry it, so its interval is wider. Projection adds a second layer: a figure grown forward five years carries the growth model's error on top of the sample's. Decisions run on the broken-down figures: a sale is appraised by product, and a harvest is scheduled by stand. The figure that most needs its interval carried forward is the one that most often travels without it.</p>
   <h2>What to ask of the software</h2>
   <p>Ask for four things. The first is a confidence interval or sampling error for the figures decisions use, by stand and product as well as tract. The second is the plot data kept, so estimates can be recomputed when rules or prices change. The third is the date of measurement stored separately from any growth projection. The fourth is an export that carries intervals and dates along with the values, so the systems downstream can see them.</p>
-  <h2>When it doesn't apply</h2>
+  <h2>When sampling error matters less</h2>
   <p>A 100% tally, where every tree is measured, has no sampling error, though it still has measurement error. Uniform stands vary less than mixed natural stands; Green's simulated pine stand, with less variability, showed smaller differences between cruises. And for rough planning, a point estimate may be all a decision needs.</p>
   <p><a href="../forest-management.html">Quarri for forest management</a> is built around how a forest operation runs, from the cruise to the settled account.</p>
 
@@ -331,8 +334,8 @@
 <section class="on-dark cta cta-forest" style="background-image:url('../images/opt/pexels-nc-farm-bureau-mark-12278574.webp')">
   <div class="container">
     <h2 class="display reveal">See it on <span class="coral">your own data.</span></h2>
-    <p class="lead reveal d1">Live in two weeks, on the systems you already run.</p>
-    <div class="hero-cta reveal d2"><a href="../book-a-demo.html" class="btn btn-primary">Request a demo <span class="arw">&rarr;</span></a></div>
+    <p class="lead reveal d1">Quarri live on your ERP within 30 days.</p>
+    <div class="hero-cta reveal d2"><a href="../book-a-demo.html" class="btn btn-primary">Book a call <span class="arw">&rarr;</span></a></div>
   </div>
 </section>
 
@@ -346,9 +349,10 @@
       <div>
         <h4>Platform</h4>
         <ul>
-          <li><a href="../index.html#platform">Modules</a></li>
+          <li><a href="../platform.html">Quarri Platform</a></li>
           <li><a href="../how-it-works.html">How We Work</a></li>
           <li><a href="../security.html">Security</a></li>
+          <li><a href="../pricing.html">Pricing</a></li>
         </ul>
       </div>
       <div>
@@ -357,17 +361,24 @@
           <li><a href="../forest-management.html">Forest Management</a></li>
           <li><a href="../sawmills.html">Sawmills</a></li>
           <li><a href="../wood-products.html">Wood Products</a></li>
+          <li><a href="../pulp-paper-packaging.html">Pulp, Paper &amp; Packaging</a></li>
+          <li><a href="../finance-and-strategy-teams.html">Finance &amp; Strategy</a></li>
+          <li><a href="../operations-teams.html">Operations</a></li>
         </ul>
       </div>
       <div>
         <h4>Company</h4>
         <ul>
           <li><a href="../about.html">About</a></li>
+          <li><a href="../case-studies.html">Case studies</a></li>
           <li><a href="../insights.html">Insights</a></li>
-          <li><a href="../pricing.html">Pricing</a></li>
           <li><a href="../faq.html">FAQ</a></li>
-          <li><a href="../book-a-demo.html">Request a demo</a></li>
-          <li><a href="https://app.quarri.ai/signup">Start free</a></li>
+          <li><a href="../support.html">Support</a></li>
+          <li><a href="../book-a-demo.html">Book a call</a></li>
+          <li><a href="https://app.quarri.ai/signup">Try Quarri free</a></li>
+          <li><a href="../privacy.html">Privacy</a></li>
+          <li><a href="../terms.html">Terms</a></li>
+          <li><a href="../free-tier-terms.html">Free tier terms</a></li>
           <li><a href="https://www.linkedin.com/company/quarri" rel="me noopener" target="_blank">LinkedIn</a></li>
         </ul>
       </div>
@@ -390,7 +401,7 @@
   } else { els.forEach(function(e){e.classList.add('in')}); }
 })();
 </script>
-<script src="../assets/consent.js?v=153" defer></script>
-<script src="../assets/blueprint.js?v=153" defer></script>
+<script src="../assets/consent.js?v=245" defer></script>
+<script src="../assets/blueprint.js?v=245" defer></script>
 </body>
 </html>

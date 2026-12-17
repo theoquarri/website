@@ -35,8 +35,9 @@
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap"></noscript>
-<link rel="stylesheet" href="../styles.css?v=153">
-<link rel="stylesheet" href="../components.css?v=153">
+<link rel="stylesheet" href="../styles.css?v=245">
+<link rel="stylesheet" href="../components.css?v=245">
+<meta name="quarri-modified" content="2026-12-17">
 <meta name="quarri-corpus" content="article">
 <meta name="quarri-section" content="Data practice">
 <meta name="quarri-section-url" content="https://quarri.ai/insights/data-practice.html">
@@ -46,6 +47,7 @@
 <meta name="quarri-hero" content="https://quarri.ai/images/opt/weathered-log-cross-section.webp">
 <meta name="quarri-hero-alt" content="Weathered log cross-section with grey and brown staining">
 <link rel="preload" as="image" href="../images/opt/weathered-log-cross-section.webp" fetchpriority="high">
+<script src="../assets/slide.js?v=245"></script>
 
 <script type="application/ld+json" id="quarri-schema">
 {
@@ -155,7 +157,8 @@
       "breadcrumb": {
         "@id": "https://quarri.ai/insights/what-is-data-lineage.html#breadcrumb"
       },
-      "datePublished": "2026-09-28"
+      "datePublished": "2026-09-28",
+      "dateModified": "2026-12-17"
     },
     {
       "@type": "Person",
@@ -211,8 +214,8 @@
       <div class="nav-group">
         <a href="../how-it-works.html" tabindex="0" data-t="open" onclick="if(innerWidth<=1080){event.preventDefault();this.parentNode.classList.toggle(this.dataset.t)}">How it works</a>
         <div class="nav-pop">
-          <a class="np-ic" href="../index.html#platform"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
-          <a class="np-ic" href="../how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">A layer, not a migration</span></a>
+          <a class="np-ic" href="../platform.html"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
+          <a class="np-ic" href="../how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">From first connection to training</span></a>
         </div>
       </div>
       <div class="nav-group">
@@ -239,15 +242,15 @@
         </div>
       </div>
       <a href="../about.html">About</a>
-      <a href="https://app.quarri.ai/signup" class="nav-login">Sign in</a>
-      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Start free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="../book-a-demo.html">Request a demo <span class="arw" aria-hidden="true">&rarr;</span></a></span>
+      <a href="https://app.quarri.ai/login" class="nav-login">Sign in</a>
+      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Try Quarri free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="../book-a-demo.html">Book a call <span class="arw" aria-hidden="true">&rarr;</span></a></span>
     </nav>
   </div>
 </header>
 
 <div role="img" aria-label="Weathered log cross-section with grey and brown staining" class="art-hero" style="background-image:url('../images/opt/weathered-log-cross-section.webp')">
   <div class="in">
-    <span class="meta">Data practice &middot; 28 Sep 2026</span>
+    <span class="meta">Data practice &middot; 28 Sep 2026 &middot; Updated Dec 2026</span>
     <h1>What is data lineage?</h1>
     <p class="byline">Theo Leslie &middot; 4 min read</p>
   </div>
@@ -257,8 +260,8 @@
   <a class="art-back" href="data-practice.html">&larr; Data practice</a>
 
   <p class="standfirst">Data lineage is the record of where data came from and what was done to it on the way: which sources fed it, which steps transformed it, and when they ran. It can be kept at three levels. At the table level, it shows which systems and jobs fed a report. At the field level, it shows which columns and which definition produced a figure. At the record level, it shows which individual records, and which documents, sit behind a number. Standard lineage models work mainly at the first two. For timber data, where numbers come from tickets, settlements and invoices, the third level is usually the one that matters.</p>
-  <h2>What the usual answer says</h2>
-  <p>Standard definitions describe lineage as tracking data's origins, movements and transformations through its life, shown in lineage maps, for governance, compliance, debugging and trust. <a href="https://en.wikipedia.org/wiki/Data_lineage" target="_blank" rel="noopener">Wikipedia's entry</a> also separates coarse-grain lineage, of jobs and files, from fine-grain lineage, down to the data point. That is accurate. The illustrations are usually boxes for systems and arrows for pipelines, which is the table level.</p>
+  <h2>How lineage is usually defined</h2>
+  <p>Standard definitions describe lineage as tracking data's origins, movements and transformations through its life, shown in lineage maps, for governance, compliance, debugging and trust. <a href="https://en.wikipedia.org/wiki/Data_lineage" target="_blank" rel="noopener">Wikipedia's entry</a> also separates coarse-grain lineage, of jobs and files, from fine-grain lineage, down to the data point. The illustrations are usually boxes for systems and arrows for pipelines, which is the table level.</p>
   <figure class="art-fig">
   <svg viewBox="0 0 720 370" role="img" aria-label="Three stacked levels of lineage for one report figure: table level (source systems and pipeline jobs), field level (which columns and which definition), and record level (the settlement lines and the document pages behind them)">
     <defs><marker id="ah-102" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#888888"/></marker><marker id="ahc-102" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#da7756"/></marker></defs>
@@ -297,13 +300,13 @@
   <p>A manager looking at stumpage paid on a tract needs more than the pipeline. They need the settlement lines that were summed, and the pages those lines were read from. That is record-level lineage, sometimes called provenance. It is heavier to keep, because it links every figure to many records. It is also the level at which a person can check a number against paper most directly.</p>
   <p>For timber businesses, much of the data starts as documents: scale tickets, trip tickets, settlements, contracts, invoices. Record-level lineage has to reach back to those documents, beyond the table they were loaded into.</p>
   <h2>Lineage and AI answers</h2>
-  <p>AI changes the question. A person asking an assistant <em>how much did we pay this contractor last quarter?</em> gets a number, with no pipeline in sight. Yiming Lin, Sepanta Zeighami and Aditya Parameswaran, in an <a href="https://arxiv.org/abs/2608.25210" target="_blank" rel="noopener">August 2026 paper</a>, put the problem plainly: language models return "answers to queries on data, without any indication for where the answer came from or whether it is trustworthy." Heuristics such as asking the model or matching similar text "could provide some hints for where the answer was derived", but "they provide no guarantees that the answer can be derived using the identified provenance, and indeed, are often incorrect". Their method, in a preprint tested across seven datasets, works after the fact: it finds a small set of source records and checks that they reproduce the answer, with over 30% higher accuracy than the best baseline.</p>
-  <p>The lesson is that a guessed source is not lineage. Provenance for an AI answer should either be recorded when the answer is computed or verified by re-deriving the answer from it. In our view, recording it at compute time is simpler where the system chooses the records first and then answers from them.</p>
+  <p>A person asking an assistant <em>how much did we pay this contractor last quarter?</em> gets a number, with no pipeline in sight. Yiming Lin, Sepanta Zeighami and Aditya Parameswaran, in an <a href="https://arxiv.org/abs/2608.25210" target="_blank" rel="noopener">August 2026 paper</a>, put the problem plainly: language models return "answers to queries on data, without any indication for where the answer came from or whether it is trustworthy." Heuristics such as asking the model or matching similar text "could provide some hints for where the answer was derived", but "they provide no guarantees that the answer can be derived using the identified provenance, and indeed, are often incorrect". Their method, in a preprint tested across seven datasets, works after the fact: it finds a small set of source records and checks that they reproduce the answer, with over 30% higher accuracy than the best baseline.</p>
+  <p>A model's guess at its source doesn't count as lineage. Provenance for an AI answer should either be recorded when the answer is computed or verified by re-deriving the answer from it. In our view, recording it at compute time is simpler where the system chooses the records first and then answers from them.</p>
   <h2>How much lineage to keep</h2>
   <p>Match the level to the use. Table-level lineage is enough to debug a failed pipeline. Field-level lineage is needed wherever definitions matter, such as margin, volume and cost. Record and document-level lineage is needed for any number people act on or report: payments, accruals, inventory values, investor figures. Our piece on proving where a number came from sets out what that record needs to hold.</p>
-  <h2>Lineage or reconciliation?</h2>
+  <h2>When reconciliation is enough</h2>
   <p>Record-level lineage for every number is expensive, and much of the trust in a finance team's figures comes from reconciliation instead: does the report tie to the ledger, and the ledger to the settlement statements? If totals reconcile, clicking through to individual tickets is an audit feature, used when something is questioned. The two work together. Reconciliation says a total is right; record-level lineage says which records make it up when someone needs to check one.</p>
-  <h2>When it doesn't apply</h2>
+  <h2>Figures that need less lineage</h2>
   <p>One-off analyses no one will need to reproduce can skip lineage beyond a note of the source. Small businesses running reports straight from one system get table-level lineage for free, because there is only one source. And record-level lineage adds storage and complexity, so it belongs where the numbers carry money or decisions.</p>
   <p><a href="../how-it-works.html">How Quarri works</a> explains the platform as a layer over existing systems, not a migration.</p>
 
@@ -333,8 +336,8 @@
 <section class="on-dark cta cta-forest" style="background-image:url('../images/opt/pexels-nc-farm-bureau-mark-12278574.webp')">
   <div class="container">
     <h2 class="display reveal">See it on <span class="coral">your own data.</span></h2>
-    <p class="lead reveal d1">Live in two weeks, on the systems you already run.</p>
-    <div class="hero-cta reveal d2"><a href="../book-a-demo.html" class="btn btn-primary">Request a demo <span class="arw">&rarr;</span></a></div>
+    <p class="lead reveal d1">Quarri live on your ERP within 30 days.</p>
+    <div class="hero-cta reveal d2"><a href="../book-a-demo.html" class="btn btn-primary">Book a call <span class="arw">&rarr;</span></a></div>
   </div>
 </section>
 
@@ -348,9 +351,10 @@
       <div>
         <h4>Platform</h4>
         <ul>
-          <li><a href="../index.html#platform">Modules</a></li>
+          <li><a href="../platform.html">Quarri Platform</a></li>
           <li><a href="../how-it-works.html">How We Work</a></li>
           <li><a href="../security.html">Security</a></li>
+          <li><a href="../pricing.html">Pricing</a></li>
         </ul>
       </div>
       <div>
@@ -359,17 +363,24 @@
           <li><a href="../forest-management.html">Forest Management</a></li>
           <li><a href="../sawmills.html">Sawmills</a></li>
           <li><a href="../wood-products.html">Wood Products</a></li>
+          <li><a href="../pulp-paper-packaging.html">Pulp, Paper &amp; Packaging</a></li>
+          <li><a href="../finance-and-strategy-teams.html">Finance &amp; Strategy</a></li>
+          <li><a href="../operations-teams.html">Operations</a></li>
         </ul>
       </div>
       <div>
         <h4>Company</h4>
         <ul>
           <li><a href="../about.html">About</a></li>
+          <li><a href="../case-studies.html">Case studies</a></li>
           <li><a href="../insights.html">Insights</a></li>
-          <li><a href="../pricing.html">Pricing</a></li>
           <li><a href="../faq.html">FAQ</a></li>
-          <li><a href="../book-a-demo.html">Request a demo</a></li>
-          <li><a href="https://app.quarri.ai/signup">Start free</a></li>
+          <li><a href="../support.html">Support</a></li>
+          <li><a href="../book-a-demo.html">Book a call</a></li>
+          <li><a href="https://app.quarri.ai/signup">Try Quarri free</a></li>
+          <li><a href="../privacy.html">Privacy</a></li>
+          <li><a href="../terms.html">Terms</a></li>
+          <li><a href="../free-tier-terms.html">Free tier terms</a></li>
           <li><a href="https://www.linkedin.com/company/quarri" rel="me noopener" target="_blank">LinkedIn</a></li>
         </ul>
       </div>
@@ -392,7 +403,7 @@
   } else { els.forEach(function(e){e.classList.add('in')}); }
 })();
 </script>
-<script src="../assets/consent.js?v=153" defer></script>
-<script src="../assets/blueprint.js?v=153" defer></script>
+<script src="../assets/consent.js?v=245" defer></script>
+<script src="../assets/blueprint.js?v=245" defer></script>
 </body>
 </html>

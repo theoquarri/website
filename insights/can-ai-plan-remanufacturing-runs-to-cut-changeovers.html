@@ -35,8 +35,9 @@
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap"></noscript>
-<link rel="stylesheet" href="../styles.css?v=153">
-<link rel="stylesheet" href="../components.css?v=153">
+<link rel="stylesheet" href="../styles.css?v=245">
+<link rel="stylesheet" href="../components.css?v=245">
+<meta name="quarri-modified" content="2026-12-17">
 <meta name="quarri-corpus" content="article">
 <meta name="quarri-section" content="AI and data by vertical and segment">
 <meta name="quarri-section-url" content="https://quarri.ai/insights/ai-and-data-by-vertical-and-segment.html">
@@ -46,6 +47,7 @@
 <meta name="quarri-hero" content="https://quarri.ai/images/opt/lumber-warehouse-packs.webp">
 <meta name="quarri-hero-alt" content="Warehouse stacked wall to wall with banded lumber packs">
 <link rel="preload" as="image" href="../images/opt/lumber-warehouse-packs.webp" fetchpriority="high">
+<script src="../assets/slide.js?v=245"></script>
 
 <script type="application/ld+json" id="quarri-schema">
 {
@@ -155,7 +157,8 @@
       "breadcrumb": {
         "@id": "https://quarri.ai/insights/can-ai-plan-remanufacturing-runs-to-cut-changeovers.html#breadcrumb"
       },
-      "datePublished": "2026-09-28"
+      "datePublished": "2026-09-28",
+      "dateModified": "2026-12-17"
     },
     {
       "@type": "Person",
@@ -211,8 +214,8 @@
       <div class="nav-group">
         <a href="../how-it-works.html" tabindex="0" data-t="open" onclick="if(innerWidth<=1080){event.preventDefault();this.parentNode.classList.toggle(this.dataset.t)}">How it works</a>
         <div class="nav-pop">
-          <a class="np-ic" href="../index.html#platform"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
-          <a class="np-ic" href="../how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">A layer, not a migration</span></a>
+          <a class="np-ic" href="../platform.html"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
+          <a class="np-ic" href="../how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">From first connection to training</span></a>
         </div>
       </div>
       <div class="nav-group">
@@ -239,15 +242,15 @@
         </div>
       </div>
       <a href="../about.html">About</a>
-      <a href="https://app.quarri.ai/signup" class="nav-login">Sign in</a>
-      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Start free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="../book-a-demo.html">Request a demo <span class="arw" aria-hidden="true">&rarr;</span></a></span>
+      <a href="https://app.quarri.ai/login" class="nav-login">Sign in</a>
+      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Try Quarri free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="../book-a-demo.html">Book a call <span class="arw" aria-hidden="true">&rarr;</span></a></span>
     </nav>
   </div>
 </header>
 
 <div role="img" aria-label="Warehouse stacked wall to wall with banded lumber packs" class="art-hero" style="background-image:url('../images/opt/lumber-warehouse-packs.webp')">
   <div class="in">
-    <span class="meta">AI and data by vertical and segment &middot; 28 Sep 2026</span>
+    <span class="meta">AI and data by vertical and segment &middot; 28 Sep 2026 &middot; Updated Dec 2026</span>
     <h1>Can AI plan remanufacturing runs to cut changeovers?</h1>
     <p class="byline">Theo Leslie &middot; 4 min read</p>
   </div>
@@ -257,8 +260,8 @@
   <a class="art-back" href="ai-and-data-by-vertical-and-segment.html">&larr; AI and data by vertical and segment</a>
 
   <p class="standfirst">Yes, for lumber and millwork remanufacturing, where moulders, resaws and rip lines change between profiles and sizes. Grouping runs of the same or similar products onto one setup, and sequencing the rest so each change is small, is a well-studied planning problem. Optimisation handles it well. The gap, in our experience, is the record: how many setups a line did, how long each took, what product it changed from and to, and which changes are cheap or expensive. Measure setups for a month and build a matrix of setup times between products. Then plan open orders against it, with delivery dates as a hard limit and an eye on the stock that grouping builds.</p>
-  <h2>What the usual answer says</h2>
-  <p>The usual answer says AI can group similar products, optimise sequences and plan around tooling to reduce changeovers. Better versions work from a table of changeover times between products, and <a href="https://scw.ai/news/product/changeover-time-minimization-with-ai-scheduler/" target="_blank" rel="noopener">one scheduler vendor</a> describes refining it from history: "if recent batches of the same kind of changeover took 2 hours, the digital twin can adjust your scheduling to reflect this reality". That assumes the history exists.</p>
+  <h2>Grouping runs with a changeover table</h2>
+  <p>Vendors say AI can group similar products, optimise sequences and plan around tooling to reduce changeovers. Better versions work from a table of changeover times between products, and <a href="https://scw.ai/news/product/changeover-time-minimization-with-ai-scheduler/" target="_blank" rel="noopener">one scheduler vendor</a> describes refining it from history: "if recent batches of the same kind of changeover took 2 hours, the digital twin can adjust your scheduling to reflect this reality". That assumes the history exists.</p>
   <figure class="art-fig">
   <svg viewBox="0 0 720 316" role="img" aria-label="From a month of setup records to a from-product by to-product setup matrix, then a plan that groups runs within delivery dates and shows setups saved against stock built ahead">
     <defs><marker id="ah-092" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#888888"/></marker><marker id="ahc-092" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#da7756"/></marker></defs>
@@ -313,7 +316,7 @@
   </svg>
   <figcaption>The setup matrix is the input the planning needs, and it comes from recording every setup for a month. A good plan shows both sides of grouping: setups per thousand board feet produced, and stock built ahead of need. Diagram: Quarri.</figcaption>
 </figure>
-  <h2>The method is mature</h2>
+  <h2>Sequencing methods already exist</h2>
   <p>Planning with setup times is one of the oldest topics in scheduling. Kuo-Ching Ying and colleagues, in a <a href="https://doi.org/10.1016/j.orp.2025.100340" target="_blank" rel="noopener">2025 review</a> that we read as its abstract, note that "the role of setup times in production planning and control was recognised in the late 1960s". Their review considered "over 2100 articles published between 1986 and 2024" and identified 22 research themes. Methods for sequence-dependent setups, where the time to change depends on what ran before, are well developed.</p>
   <p>Practice is simpler. A 2024 study of sawmill order scheduling by Francisco Vergara and colleagues, <a href="https://revistas.ubiobio.cl/index.php/MCT/article/view/6479" target="_blank" rel="noopener">in Maderas</a>, notes that "in most cases static heuristics, such as earliest due date (E), longest processing time (L), and shortest processing time (S), are used because of their simplicity". In its tests, due-date sequencing left only 0.5% of orders late, against 17% for a product-level plan, so simple rules can protect dates well. They take no account of setups, which is our inference from how they work.</p>
   <h2>What the data can show</h2>
@@ -321,11 +324,11 @@
   <h2>What to record</h2>
   <p>Record every setup for a month: start and end time, machine, product before and product after, and a short reason code such as knives, profile, species, width or thickness. Where a machine logs its running time, the gaps between runs are a starting point for setup time. Check them against the operators' reason codes, since a gap can also be a break or a breakdown.</p>
   <p>From a month of records, average the setup time for each product-to-product change. That matrix is the input the planning needs, and it shows which changes are cheap and which are expensive. Add open orders with product, quantity and promised date, so grouping never pushes an order late.</p>
-  <h2>Then plan, and count the stock</h2>
+  <h2>Weigh fewer changeovers against extra stock</h2>
   <p>With the matrix and the orders, an optimiser can group same-product lines across orders onto one run and sequence the rest along the cheapest changes. Grouping has a cost. Running an order early, or running more than today's orders need, builds stock. In a shop with many profiles, that stock can sit for months. So the plan should show both sides: setups saved, and stock built ahead of need, valued at cost. A cap on how far ahead the plan may run keeps the trade visible. A planner reviews and releases it, and it can be re-solved each day as orders arrive.</p>
   <p>Track two numbers afterwards: setups per thousand board feet produced, and stock built ahead, both by machine and week. Together they show whether grouping is paying or just moving cost into the warehouse.</p>
   <p>AI also helps read the inputs: orders that arrive by email, and setup reasons typed in free text by operators, sorted into consistent codes.</p>
-  <h2>When it doesn't apply</h2>
+  <h2>Lines with little to group</h2>
   <p>Lines running one product for weeks have few setups to save. Shops where every order is a custom profile with its own knives may find little to group, though sequencing by species and dimension still helps.</p>
   <p><a href="../wood-products.html">Quarri for wood products</a> is built around how a wood products plant runs, where the order book meets real capacity.</p>
 
@@ -333,7 +336,7 @@
 
   <div class="art-sources">
     <h2>Sources</h2>
-    <ol><li>Ying, Pourhejazy and Lin, "Scheduling with sequence-dependent setup times in short-term production planning: A main path analysis-based review", Operations Research Perspectives, 2025: <a href="https://doi.org/10.1016/j.orp.2025.100340" target="_blank" rel="noopener">doi.org</a></li><li>Vergara, Palma and Nelson, "Assessing the effectiveness of static heuristics for scheduling lumber orders in the sawmilling production process", Maderas. Ciencia y Tecnología, 2024: <a href="https://revistas.ubiobio.cl/index.php/MCT/article/view/6479" target="_blank" rel="noopener">revistas.ubiobio.cl</a></li><li>SCW.ai, "Changeover Time Minimization with AI Scheduler in 2026": <a href="https://scw.ai/news/product/changeover-time-minimization-with-ai-scheduler/" target="_blank" rel="noopener">scw.ai</a></li><li>Quarri evidence ledger, E11 (identified)</li></ol>
+    <ol><li>Ying, Pourhejazy and Lin, "Scheduling with sequence-dependent setup times in short-term production planning: A main path analysis-based review", Operations Research Perspectives, 2025: <a href="https://doi.org/10.1016/j.orp.2025.100340" target="_blank" rel="noopener">doi.org</a></li><li>Vergara, Palma and Nelson, "Assessing the effectiveness of static heuristics for scheduling lumber orders in the sawmilling production process", Maderas. Ciencia y Tecnología, 2024: <a href="https://revistas.ubiobio.cl/index.php/MCT/article/view/6479" target="_blank" rel="noopener">revistas.ubiobio.cl</a></li><li>SCW.ai, "Changeover Time Minimization with AI Scheduler in 2026": <a href="https://scw.ai/news/product/changeover-time-minimization-with-ai-scheduler/" target="_blank" rel="noopener">scw.ai</a></li></ol>
   </div>
 
   <p class="art-about">Quarri is an AI-native data platform for the timber supply chain. It connects buying, production, sales and inventory for forest management, sawmill, wood products and pulp, paper and packaging operators.</p>
@@ -355,8 +358,8 @@
 <section class="on-dark cta cta-forest" style="background-image:url('../images/opt/pexels-nc-farm-bureau-mark-12278574.webp')">
   <div class="container">
     <h2 class="display reveal">See it on <span class="coral">your own data.</span></h2>
-    <p class="lead reveal d1">Live in two weeks, on the systems you already run.</p>
-    <div class="hero-cta reveal d2"><a href="../book-a-demo.html" class="btn btn-primary">Request a demo <span class="arw">&rarr;</span></a></div>
+    <p class="lead reveal d1">Quarri live on your ERP within 30 days.</p>
+    <div class="hero-cta reveal d2"><a href="../book-a-demo.html" class="btn btn-primary">Book a call <span class="arw">&rarr;</span></a></div>
   </div>
 </section>
 
@@ -370,9 +373,10 @@
       <div>
         <h4>Platform</h4>
         <ul>
-          <li><a href="../index.html#platform">Modules</a></li>
+          <li><a href="../platform.html">Quarri Platform</a></li>
           <li><a href="../how-it-works.html">How We Work</a></li>
           <li><a href="../security.html">Security</a></li>
+          <li><a href="../pricing.html">Pricing</a></li>
         </ul>
       </div>
       <div>
@@ -381,17 +385,24 @@
           <li><a href="../forest-management.html">Forest Management</a></li>
           <li><a href="../sawmills.html">Sawmills</a></li>
           <li><a href="../wood-products.html">Wood Products</a></li>
+          <li><a href="../pulp-paper-packaging.html">Pulp, Paper &amp; Packaging</a></li>
+          <li><a href="../finance-and-strategy-teams.html">Finance &amp; Strategy</a></li>
+          <li><a href="../operations-teams.html">Operations</a></li>
         </ul>
       </div>
       <div>
         <h4>Company</h4>
         <ul>
           <li><a href="../about.html">About</a></li>
+          <li><a href="../case-studies.html">Case studies</a></li>
           <li><a href="../insights.html">Insights</a></li>
-          <li><a href="../pricing.html">Pricing</a></li>
           <li><a href="../faq.html">FAQ</a></li>
-          <li><a href="../book-a-demo.html">Request a demo</a></li>
-          <li><a href="https://app.quarri.ai/signup">Start free</a></li>
+          <li><a href="../support.html">Support</a></li>
+          <li><a href="../book-a-demo.html">Book a call</a></li>
+          <li><a href="https://app.quarri.ai/signup">Try Quarri free</a></li>
+          <li><a href="../privacy.html">Privacy</a></li>
+          <li><a href="../terms.html">Terms</a></li>
+          <li><a href="../free-tier-terms.html">Free tier terms</a></li>
           <li><a href="https://www.linkedin.com/company/quarri" rel="me noopener" target="_blank">LinkedIn</a></li>
         </ul>
       </div>
@@ -414,7 +425,7 @@
   } else { els.forEach(function(e){e.classList.add('in')}); }
 })();
 </script>
-<script src="../assets/consent.js?v=153" defer></script>
-<script src="../assets/blueprint.js?v=153" defer></script>
+<script src="../assets/consent.js?v=245" defer></script>
+<script src="../assets/blueprint.js?v=245" defer></script>
 </body>
 </html>

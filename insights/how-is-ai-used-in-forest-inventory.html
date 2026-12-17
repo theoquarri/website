@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en" data-bp-page="article">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#f7f6f3">
+
+<title>How is AI used in forest inventory? | Quarri</title>
+<meta name="description" content="AI extends field plots across a forest using satellite, aerial, laser, phone and harvester data. Published accuracy for each, and what was checked.">
+<link rel="canonical" href="https://quarri.ai/insights/how-is-ai-used-in-forest-inventory.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Quarri">
+<meta property="og:title" content="How is AI used in forest inventory? | Quarri">
+<meta property="og:description" content="AI extends field plots across a forest using satellite, aerial, laser, phone and harvester data. Published accuracy for each, and what was checked.">
+<meta property="og:url" content="https://quarri.ai/insights/how-is-ai-used-in-forest-inventory.html">
+<meta property="og:image" content="https://quarri.ai/images/og/how-is-ai-used-in-forest-inventory.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Correlation with ground data in Oregon by county then by stand: TreeMap 0.93 and 0.69, BIGMAP 0.80 and 0.71, state airborne LiDAR map 0.92 and 0.84">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How is AI used in forest inventory? | Quarri">
+<meta name="twitter:description" content="AI extends field plots across a forest using satellite, aerial, laser, phone and harvester data. Published accuracy for each, and what was checked.">
+<meta name="twitter:image" content="https://quarri.ai/images/og/how-is-ai-used-in-forest-inventory.png">
+<meta name="twitter:image:alt" content="Correlation with ground data in Oregon by county then by stand: TreeMap 0.93 and 0.69, BIGMAP 0.80 and 0.71, state airborne LiDAR map 0.92 and 0.84">
+
+<link rel="icon" type="image/png" href="../assets/favicon.png" media="(prefers-color-scheme: light)">
+<link rel="icon" type="image/png" href="../assets/favicon-dark-mode.png" media="(prefers-color-scheme: dark)">
+<link rel="icon" type="image/png" href="../assets/favicon.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="icon" href="../assets/favicon.ico" sizes="any">
+<link rel="manifest" href="../site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap"></noscript>
+<link rel="stylesheet" href="../styles.css?v=245">
+<link rel="stylesheet" href="../components.css?v=245">
+<meta name="quarri-corpus" content="article">
+<meta name="quarri-section" content="AI in forestry and lumber">
+<meta name="quarri-section-url" content="https://quarri.ai/insights/ai-in-forestry-and-lumber.html">
+<meta name="quarri-diagram" content="https://quarri.ai/images/diagrams/how-is-ai-used-in-forest-inventory.png">
+<meta name="quarri-diagram-alt" content="Correlation with ground data in Oregon by county then by stand: TreeMap 0.93 and 0.69, BIGMAP 0.80 and 0.71, state airborne LiDAR map 0.92 and 0.84">
+<meta name="quarri-diagram-caption" content="The two national maps match well across a county and less well in a single stand, where airborne LiDAR did best.">
+<meta name="quarri-hero" content="https://quarri.ai/images/opt/conifer-forest-clearing-aerial.webp">
+<meta name="quarri-hero-alt" content="Aerial view of dense conifer forest with a clearing">
+<link rel="preload" as="image" href="../images/opt/conifer-forest-clearing-aerial.webp" fetchpriority="high">
+<script src="../assets/slide.js?v=245"></script>
+
+<script type="application/ld+json" id="quarri-schema">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://quarri.ai/#organization",
+      "name": "Quarri",
+      "legalName": "Quarri AI Inc",
+      "alternateName": "Quarri AI",
+      "disambiguatingDescription": "Quarri AI Inc, the timber data platform at quarri.ai. Not affiliated with Quarri Technologies, the Austin, Texas web-security company founded in 2007.",
+      "url": "https://quarri.ai/",
+      "email": "theo@quarri.ai",
+      "sameAs": [
+        "https://www.linkedin.com/company/quarri"
+      ],
+      "description": "Quarri is the timber data platform. AI-native, it connects buying, production, sales and inventory for forest management, sawmill, wood products and pulp, paper and packaging operators.",
+      "logo": {
+        "@type": "ImageObject",
+        "@id": "https://quarri.ai/#logo",
+        "url": "https://quarri.ai/assets/quarri-logo.png",
+        "caption": "Quarri"
+      },
+      "image": {
+        "@id": "https://quarri.ai/#logo"
+      },
+      "knowsAbout": [
+        "Timber supply chain",
+        "Forest management",
+        "Sawmill operations",
+        "Wood products manufacturing",
+        "Pulp, paper and packaging",
+        "Stumpage reconciliation",
+        "Log purchasing and scaling",
+        "Lumber inventory and yield",
+        "Supply chain data integration"
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "email": "theo@quarri.ai",
+        "url": "https://quarri.ai/book-a-demo.html",
+        "availableLanguage": "English"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://quarri.ai/#website",
+      "url": "https://quarri.ai/",
+      "name": "Quarri",
+      "description": "The timber data platform.",
+      "publisher": {
+        "@id": "https://quarri.ai/#organization"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://quarri.ai/insights/how-is-ai-used-in-forest-inventory.html#webpage",
+      "url": "https://quarri.ai/insights/how-is-ai-used-in-forest-inventory.html",
+      "headline": "How is AI used in forest inventory?",
+      "description": "AI extends field plots across a forest using satellite, aerial, laser, phone and harvester data. Published accuracy for each, and what was checked.",
+      "isPartOf": {
+        "@id": "https://quarri.ai/#website"
+      },
+      "author": {
+        "@id": "https://quarri.ai/#theo-leslie"
+      },
+      "publisher": {
+        "@id": "https://quarri.ai/#organization"
+      },
+      "inLanguage": "en",
+      "articleSection": "Insights",
+      "about": {
+        "@id": "https://quarri.ai/#software"
+      },
+      "image": [
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://quarri.ai/images/diagrams/how-is-ai-used-in-forest-inventory.png",
+          "url": "https://quarri.ai/images/diagrams/how-is-ai-used-in-forest-inventory.png",
+          "caption": "The two national maps match well across a county and less well in a single stand, where airborne LiDAR did best.",
+          "description": "Correlation with ground data in Oregon by county then by stand: TreeMap 0.93 and 0.69, BIGMAP 0.80 and 0.71, state airborne LiDAR map 0.92 and 0.84",
+          "width": 1440,
+          "encodingFormat": "image/png",
+          "representativeOfPage": true,
+          "creator": {
+            "@id": "https://quarri.ai/#organization"
+          },
+          "copyrightHolder": {
+            "@id": "https://quarri.ai/#organization"
+          },
+          "creditText": "Quarri"
+        },
+        "https://quarri.ai/images/og/how-is-ai-used-in-forest-inventory.png",
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://quarri.ai/images/opt/conifer-forest-clearing-aerial.webp",
+          "url": "https://quarri.ai/images/opt/conifer-forest-clearing-aerial.webp",
+          "description": "Aerial view of dense conifer forest with a clearing",
+          "encodingFormat": "image/webp",
+          "license": "https://www.pexels.com/license/",
+          "acquireLicensePage": "https://www.pexels.com/license/"
+        }
+      ],
+      "breadcrumb": {
+        "@id": "https://quarri.ai/insights/how-is-ai-used-in-forest-inventory.html#breadcrumb"
+      },
+      "datePublished": "2026-12-17",
+      "dateModified": "2026-12-17"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://quarri.ai/#theo-leslie",
+      "name": "Theo Leslie",
+      "url": "https://quarri.ai/",
+      "worksFor": {
+        "@id": "https://quarri.ai/#organization"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://quarri.ai/insights/how-is-ai-used-in-forest-inventory.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://quarri.ai/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Insights",
+          "item": "https://quarri.ai/insights.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "AI in forestry and lumber",
+          "item": "https://quarri.ai/insights/ai-in-forestry-and-lumber.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "How is AI used in forest inventory?"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="container nav-inner">
+    <a href="../index.html" class="nav-logo" aria-label="Quarri home">
+      <img src="../assets/quarri-logo.png" alt="" width="26" height="26" decoding="async"><span>Quarri</span>
+    </a>
+    <button class="nav-toggle" aria-label="Toggle menu" onclick="document.getElementById('nav').classList.toggle('open')">&#9776;</button>
+    <nav class="nav-links">
+      <div class="nav-group">
+        <a href="../how-it-works.html" tabindex="0" data-t="open" onclick="if(innerWidth<=1080){event.preventDefault();this.parentNode.classList.toggle(this.dataset.t)}">How it works</a>
+        <div class="nav-pop">
+          <a class="np-ic" href="../platform.html"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
+          <a class="np-ic" href="../how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">From first connection to training</span></a>
+        </div>
+      </div>
+      <div class="nav-group">
+        <a href="../index.html#serve" tabindex="0" data-t="open" onclick="if(innerWidth<=1080){event.preventDefault();this.parentNode.classList.toggle(this.dataset.t)}">Who we serve</a>
+        <div class="nav-pop">
+          <span class="np-group">By operation</span>
+          <a class="np-ic" href="../forest-management.html"><span class="ic ic-forest-management" aria-hidden="true"></span><span class="np-t">Forest Management</span><span class="np-s">Land &rarr; log</span></a>
+          <a class="np-ic" href="../sawmills.html"><span class="ic ic-sawmills" aria-hidden="true"></span><span class="np-t">Sawmills</span><span class="np-s">Log &rarr; lumber</span></a>
+          <a class="np-ic" href="../wood-products.html"><span class="ic ic-wood-products" aria-hidden="true"></span><span class="np-t">Wood Products</span><span class="np-s">Lumber &rarr; finished</span></a>
+          <a class="np-ic" href="../pulp-paper-packaging.html"><span class="ic ic-pulp-paper-packaging" aria-hidden="true"></span><span class="np-t">Pulp, Paper &amp; Packaging</span><span class="np-s">Fibre &rarr; board</span></a>
+          <span class="np-group">By team</span>
+          <a class="np-ic" href="../finance-and-strategy-teams.html"><span class="ic ic-finance-strategy" aria-hidden="true"></span><span class="np-t">Finance &amp; Strategy</span><span class="np-s">Cash, margin, reporting</span></a>
+          <a class="np-ic" href="../operations-teams.html"><span class="ic ic-operations" aria-hidden="true"></span><span class="np-t">Operations</span><span class="np-s">Yield, uptime, inventory</span></a>
+        </div>
+      </div>
+      <a href="../security.html">Security</a>
+      <a href="../pricing.html">Pricing</a>
+      <div class="nav-group">
+        <a href="../case-studies.html" tabindex="0" data-t="open" onclick="if(innerWidth<=1080){event.preventDefault();this.parentNode.classList.toggle(this.dataset.t)}">Resources</a>
+        <div class="nav-pop">
+          <a class="np-ic" href="../case-studies.html"><span class="ic ic-case-studies" aria-hidden="true"></span><span class="np-t">Case Studies</span><span class="np-s">What we changed</span></a>
+          <a class="np-ic" href="../insights.html"><span class="ic ic-insights" aria-hidden="true"></span><span class="np-t">Insights</span><span class="np-s">Notes from the forest floor</span></a>
+          <a class="np-ic" href="../faq.html"><span class="ic ic-faq" aria-hidden="true"></span><span class="np-t">FAQ</span><span class="np-s">The questions operators ask</span></a>
+        </div>
+      </div>
+      <a href="../about.html">About</a>
+      <a href="https://app.quarri.ai/login" class="nav-login">Sign in</a>
+      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Try Quarri free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="../book-a-demo.html">Book a call <span class="arw" aria-hidden="true">&rarr;</span></a></span>
+    </nav>
+  </div>
+</header>
+
+<div role="img" aria-label="Aerial view of dense conifer forest with a clearing" class="art-hero" style="background-image:url('../images/opt/conifer-forest-clearing-aerial.webp')">
+  <div class="in">
+    <span class="meta">AI in forestry and lumber &middot; 17 Dec 2026</span>
+    <h1>How is AI used in forest inventory?</h1>
+    <p class="byline">Theo Leslie &middot; 7 min read</p>
+  </div>
+</div>
+
+<article class="article">
+  <a class="art-back" href="ai-in-forestry-and-lumber.html">&larr; AI in forestry and lumber</a>
+
+  <p class="standfirst">AI is used in forest inventory to extend field plots across a whole forest. A model learns how measured plots look in satellite, aerial or laser data, then estimates volume, height or species where nobody has measured. National programmes in the United States and Norway publish maps made this way, the American one with machine learning and the Norwegian one with older statistical models. Published errors for timber volume in a stand run from about 14% with airborne laser data to about 22% with aerial photographs. The phone and drone results we found come from trials. Every method still needs trees measured on the ground.</p>
+  <div class="art-table"><table><thead><tr><th>Data source</th><th>What it estimates</th><th>Published accuracy, and the check</th><th>Scale it suits</th><th>Status</th></tr></thead><tbody><tr><td>Satellite imagery</td><td>Biomass, species</td><td>Correlation with ground data in Oregon: 0.80 to 0.93 by county, 0.69 to 0.71 by stand</td><td>County, region, country</td><td>In use: US Forest Service</td></tr><tr><td>Aircraft photographs</td><td>Height, volume</td><td>22.2% volume error, 183 field-measured stands, Sweden (2017)</td><td>Large ownership, region</td><td>Tested on national imagery</td></tr><tr><td>Drone photographs</td><td>Height, volume, species</td><td>9.0% total volume error, 33.4 to 62.6% by species, 20 plots, Finland</td><td>Tens to thousands of hectares</td><td>Trial</td></tr><tr><td>Airborne LiDAR</td><td>Height, volume, basal area</td><td>13.9% volume error, 65 field-measured stands, Norway</td><td>Stand to country</td><td>In use: Norway's national map</td></tr><tr><td>Phone or tablet</td><td>Diameter, tree position</td><td>1.5 cm diameter error, 133 trees, Ontario</td><td>Tree and plot</td><td>Trial</td></tr><tr><td>Harvester data with LiDAR</td><td>Merchantable volume</td><td>12.7 to 14.9% volume error, 33 harvest sites, Norway</td><td>Mature stands</td><td>In use at SCA; accuracy not published</td></tr></tbody></table></div>
+  <p><em>Volume errors are root mean square error, the typical size of a miss, as a percentage of average volume. They come from different forests, so they don't give a fair ranking of one source against another.</em></p>
+  <h2>Which of these methods are AI</h2>
+  <p>The label covers several kinds of model. The US Forest Service's national map BIGMAP matches each pixel to its most similar field plots, a method the agency <a href="https://www.fs.usda.gov/sites/default/files/fs_media/fs_document/FIA-2021-Business-Report.pdf" target="_blank" rel="noopener">calls machine learning</a>. The phone video study below uses deep learning. Norway's national map and both harvester studies use regression, an older statistical method. Ask a supplier which kind it uses and what forest it was tested in.</p>
+  <figure class="art-fig fits">
+  <svg viewBox="0 0 720 259" role="img" aria-label="Correlation with ground data in Oregon by county then by stand: TreeMap 0.93 and 0.69, BIGMAP 0.80 and 0.71, state airborne LiDAR map 0.92 and 0.84">
+    <g font-family="Archivo, sans-serif">
+      <text x="10" y="24" font-size="16" font-weight="600" fill="#111111">How well each map matched ground data</text>
+      <text x="10" y="44" font-size="13" fill="#555555">Correlation in Oregon, where 1 is a perfect match</text>
+      <rect x="10" y="60" width="12" height="12" rx="0" fill="#b0aea5"/><text x="28" y="71" font-size="13" fill="#555555">By county</text>
+      <rect x="116.60000000000001" y="60" width="12" height="12" rx="0" fill="#da7756"/><text x="134.60000000000002" y="71" font-size="13" fill="#555555">By stand</text>
+      <text x="203" y="116" font-size="14" font-weight="500" fill="#111111" text-anchor="end">TreeMap</text>
+      <rect x="215" y="92" width="384.1" height="17" rx="0" fill="#b0aea5"/><text x="607.1" y="106" font-size="14" font-weight="600" fill="#111111">0.93</text>
+      <rect x="215" y="112" width="285.0" height="17" rx="0" fill="#da7756"/><text x="508.0" y="126" font-size="14" font-weight="600" fill="#da7756">0.69</text>
+      <text x="203" y="166" font-size="14" font-weight="500" fill="#111111" text-anchor="end">BIGMAP</text>
+      <rect x="215" y="143" width="330.4" height="17" rx="0" fill="#b0aea5"/><text x="553.4" y="156" font-size="14" font-weight="600" fill="#111111">0.80</text>
+      <rect x="215" y="163" width="293.2" height="17" rx="0" fill="#da7756"/><text x="516.2" y="176" font-size="14" font-weight="600" fill="#da7756">0.71</text>
+      <text x="203" y="218" font-size="14" font-weight="500" fill="#111111" text-anchor="end">State airborne LiDAR map</text>
+      <rect x="215" y="194" width="380.0" height="17" rx="0" fill="#b0aea5"/><text x="603.0" y="208" font-size="14" font-weight="600" fill="#111111">0.92</text>
+      <rect x="215" y="214" width="346.9" height="17" rx="0" fill="#da7756"/><text x="569.9" y="228" font-size="14" font-weight="600" fill="#da7756">0.84</text>
+    </g>
+  </svg>
+  <div class="art-bars" aria-hidden="true"><b>How well each map matched ground data</b><small>Correlation in Oregon, where 1 is a perfect match</small><div class="abk"><span><i style="background:#b0aea5"></i>By county</span><span><i style="background:#da7756"></i>By stand</span></div><div class="abr"><span>TreeMap</span><div class="abv"><u><i style="width:93.0%;background:#b0aea5"></i></u><span>0.93</span></div><div class="abv"><u><i style="width:69.0%;background:#da7756"></i></u><span>0.69</span></div></div><div class="abr"><span>BIGMAP</span><div class="abv"><u><i style="width:80.0%;background:#b0aea5"></i></u><span>0.80</span></div><div class="abv"><u><i style="width:71.0%;background:#da7756"></i></u><span>0.71</span></div></div><div class="abr"><span>State airborne LiDAR map</span><div class="abv"><u><i style="width:92.0%;background:#b0aea5"></i></u><span>0.92</span></div><div class="abv"><u><i style="width:84.0%;background:#da7756"></i></u><span>0.84</span></div></div></div>
+  <figcaption>The two national maps match well across a county and less well in a single stand, where airborne LiDAR did best. Diagram: Quarri.</figcaption>
+</figure>
+  <h2>Satellite imagery</h2>
+  <p><a href="https://data.fs.usda.gov/geodata/rastergateway/bigmap/index.php" target="_blank" rel="noopener">BIGMAP</a> estimates biomass for 327 tree species in 30-metre squares across the lower 48 states. It combines Landsat images from 2014 to 2018 with 212,978 plots from the Forest Inventory and Analysis (FIA) programme.</p>
+  <p>A <a href="https://doi.org/10.1088/1748-9326/ae8b04" target="_blank" rel="noopener">2026 study led by Andrew Hudak</a> of the Forest Service compared ten kinds of biomass map with ground data in Oregon. TreeMap, a second national map built on FIA plots, had a correlation of 0.93 with ground estimates by county and 0.69 by stand. The state's airborne LiDAR map scored 0.92 and 0.84. The county figures come from the same FIA programme whose plots trained these maps. The stand check used separate Forest Service stand surveys. The authors advise users to "consider the scale of their decision space as much as type of remote sensing data".</p>
+  <h2>Aircraft and drone photographs</h2>
+  <p>Overlapping photographs can be turned into a 3D model of the canopy. In Sweden, <a href="https://doi.org/10.14214/sf.2021" target="_blank" rel="noopener">a 2017 study</a> combined national aerial images with national inventory plots and reached a 22.2% volume error over 183 stands. A <a href="https://doi.org/10.14214/sf.25002" target="_blank" rel="noopener">2025 Norwegian comparison</a> used data from an operational inventory and found laser data more accurate than photographs. Photographs cost less and mainly show the top of the canopy.</p>
+  <p>Drones do the same job over smaller areas. A <a href="https://doi.org/10.14214/sf.10360" target="_blank" rel="noopener">2021 Finnish study</a> estimated total volume with a 9.0% error on 20 plots of 30 by 30 metres. Volume by species was much less accurate, using satellite images to split the total. The error was 33.4% for spruce and 62.6% for pine, which was absent from many of the plots.</p>
+  <h2>Airborne LiDAR</h2>
+  <p>Norway's public forest map, SR16, combines laser scans with national inventory plots and covers about 12 million hectares. A <a href="https://doi.org/10.14214/sf.24061" target="_blank" rel="noopener">2025 validation</a> checked it against 65 separately measured stands and found a 13.9% error for volume and 6.9% for height. Those stands averaged 0.4 hectares. <a href="https://doi.org/10.1186/s40663-021-00338-4" target="_blank" rel="noopener">Earlier work on the same map</a> found plot-level volume errors from 17% to 59% depending on the scanning project, so a national average may not describe your forest.</p>
+  <p>In the eastern United States, PERSEUS, a federally funded project led by Purdue University with the universities of Maine and Georgia, uses deep learning on LiDAR and satellite data. It helped fund a public <a href="https://daac.ornl.gov/CMS/guides/Maine_Forest_Biomass_Map.html" target="_blank" rel="noopener">2023 biomass map of Maine</a> in 10-metre squares. The <a href="https://doi.org/10.3390/rs13245113" target="_blank" rel="noopener">2021 study behind the method</a> mapped six New England states and had lower error than older LiDAR models. Biomass error was still 44%, though totals fell within the expected range of independent estimates in 33 of 38 counties. That supports using such maps for regions and large ownerships, and checking them on the ground before relying on a single stand.</p>
+  <p>We cover checks against mill scale in <a href="https://quarri.ai/insights/how-accurate-is-lidar-forest-inventory-in-published-trials.html" target="_blank" rel="noopener">how accurate LiDAR inventory is in published trials</a>.</p>
+  <h2>Phone photos and handheld scanning</h2>
+  <p>Phones and tablets measure the trees on a plot, which is the job calipers do now. A <a href="https://doi.org/10.3390/f15010214" target="_blank" rel="noopener">2024 study in Ontario</a> scanned 15 natural boreal sites with an iPad Pro. The diameter error was 1.5 cm, or 8.6%, and 59% of 133 trees came within 1 cm. The authors concluded that errors in the tablet's positioning "limit the feasibility of using this device for forest inventories".</p>
+  <p>A <a href="https://arxiv.org/abs/2605.19213" target="_blank" rel="noopener">May 2026 preprint from Purdue University</a>, also funded by PERSEUS, used ordinary phone video instead. Average diameter error was 1.51 cm on four plantation plots and 2.30 cm on one natural forest plot, against calipers. That is a small test, and it hasn't been peer reviewed.</p>
+  <h2>Harvester data</h2>
+  <p>A harvester measures every stem it cuts, so its records can train a volume model in place of field plots. A <a href="https://doi.org/10.14214/sf.10608" target="_blank" rel="noopener">2022 Norwegian study</a> of 33 logging operations and 93,731 stems estimated merchantable volume with an error of 12.7 to 14.9%, depending on the size of grid cell used.</p>
+  <p>Harvesters mostly work in mature stands, which can bias a model used elsewhere. <a href="https://doi.org/10.1139/cjfr-2022-0053" target="_blank" rel="noopener">Another Norwegian team</a> applied harvester models across 8.7 million hectares and checked them against national inventory plots. Errors were larger in young forest. The number of trees was out by 39%. Volume was out by 1%, because errors in spruce and broadleaved forest happened to cancel.</p>
+  <p>The Swedish forest owner SCA says it <a href="https://www.sca.com/en/media/news/2024/sca-uses-ai-for-digital-forestry-planning/" target="_blank" rel="noopener">combines laser scans, harvester data and AI</a> for harvest planning, and we found no published accuracy for it. Harvester records have <a href="https://quarri.ai/insights/can-harvester-data-predict-productivity-what-the-studies-found.html" target="_blank" rel="noopener">other uses in predicting productivity</a>.</p>
+  <h2>Work that still needs field crews</h2>
+  <p>Every method above was trained or checked on trees measured on the ground, by a crew or a harvester. The FIA programme sampled 13,844 of its base forest plots in <a href="https://www.fs.usda.gov/sites/default/files/fs_media/fs_document/FIA-2022-Business-Report.pdf" target="_blank" rel="noopener">its 2022 financial year</a>, while BIGMAP was already in full production. Its 2021 report says satellite imagery cannot "replace the information collected by 'boots on the ground.'"</p>
+  <p>Plan to keep crews for:</p>
+  <ul><li><strong>Training and checking plots.</strong> The 8.7-million-hectare study concluded that a properly sampled set of field plots may be needed to remove bias.</li><li><strong>Species and young stands,</strong> where the drone and harvester results above were weakest.</li><li><strong>Log grade and defect.</strong> None of the results above includes an error for either.</li><li><strong>Complex ground.</strong> SCA's planners work mainly from the office and visit the harder areas.</li></ul>
+  <h2>Using the estimate in plans and accounts</h2>
+  <p>Forest inventory software should store four things with each stand figure:</p>
+  <ul><li><strong>Date.</strong> When the trees were measured or the image was taken. BIGMAP's images date from 2014 to 2018.</li><li><strong>Method.</strong> Cruise, satellite model, LiDAR model or harvester data, with the model version and <a href="https://quarri.ai/insights/what-does-forest-inventory-data-analysis-involve.html" target="_blank" rel="noopener">the volume equations used</a>.</li><li><strong>Error, and the area it applies to.</strong> <a href="https://vp165.alertir.com/afw/files/press/holmen/202603061638-1.pdf" target="_blank" rel="noopener">Holmen</a> reports a 1.4% mean error for its total standing volume. That doesn't describe any single stand.</li><li><strong>Growth and harvest since.</strong> Holmen's last full inventory was in 2019. It has since updated the volume with harvest data and estimated growth.</li></ul>
+  <p>Small errors reach the accounts. <a href="https://www.sec.gov/Archives/edgar/data/52827/000005282726000036/ryn-20251231.htm" target="_blank" rel="noopener">Rayonier's 2025 annual filing</a> says a 3% company-wide change in merchantable inventory would have moved its 2025 depletion expense by about $2.9 million.</p>
+  <p>Modern forest inventory software may draw on several of these sources. Pass the same four fields on to your planning and accounting systems. Our articles on <a href="https://quarri.ai/insights/what-is-timber-inventory-software.html" target="_blank" rel="noopener">timber inventory software</a> and <a href="https://quarri.ai/insights/what-is-the-difference-between-forestry-management-software-and-forestry-inventory-software.html" target="_blank" rel="noopener">how it differs from forest management software</a> cover what to ask for. For uses of AI beyond inventory, see <a href="https://quarri.ai/insights/what-works-in-ai-for-forest-management-and-what-is-hype.html" target="_blank" rel="noopener">what works in AI for forest management</a>.</p>
+  <p><a href="../forest-management.html">Quarri for forest management</a> is built around how a forest operation runs, from the cruise to the settled account.</p>
+
+  <aside class="art-related"><h2>Related reading</h2><ul><li><a href="../insights/what-is-the-difference-between-forestry-management-software-and-forestry-inventory-software.html">What is the difference between forestry management software and forestry inventory software?</a></li><li><a href="../insights/what-is-timber-inventory-software.html">What is timber inventory software?</a></li><li><a href="../insights/what-does-forest-inventory-data-analysis-involve.html">What does forest inventory data analysis involve?</a></li><li><a href="../insights/can-harvester-data-predict-productivity-what-the-studies-found.html">Can harvester data predict productivity? What the studies found</a></li><li><a href="../insights/how-accurate-is-lidar-forest-inventory-in-published-trials.html">How accurate is LiDAR forest inventory in published trials?</a></li><li><a href="../insights/what-works-in-ai-for-forest-management-and-what-is-hype.html">What works in AI for forest management, and what is hype?</a></li></ul></aside>
+
+  <div class="art-sources">
+    <h2>Sources</h2>
+    <ol><li>Ayrey and others, "Synthesizing Disparate LiDAR and Satellite Datasets through Deep Learning to Generate Wall-to-Wall Regional Inventories", Remote Sensing 13(24), 5113, December 2021 (abstract): <a href="https://doi.org/10.3390/rs13245113" target="_blank" rel="noopener">doi.org</a></li><li>ORNL DAAC, "Forest Aboveground Biomass for Maine, 2023", user guide, June 2025: <a href="https://daac.ornl.gov/CMS/guides/Maine_Forest_Biomass_Map.html" target="_blank" rel="noopener">daac.ornl.gov</a></li><li>Purdue University, PERSEUS annual report, year 3: <a href="https://ag.purdue.edu/digital-forestry/projects/perseus/perseus-yr-3.html" target="_blank" rel="noopener">ag.purdue.edu</a></li><li>Hudak et al., "A quantitative evaluation of forest aboveground biomass density map products in Oregon, USA", Environmental Research Letters, 2026 (accepted manuscript read): <a href="https://doi.org/10.1088/1748-9326/ae8b04" target="_blank" rel="noopener">doi.org</a></li><li>US Forest Service, FIA BIGMAP Tree Species Aboveground Biomass Layers: <a href="https://data.fs.usda.gov/geodata/rastergateway/bigmap/index.php" target="_blank" rel="noopener">data.fs.usda.gov</a></li><li>US Forest Service, Forest Inventory and Analysis Fiscal Year 2021 Business Report, FS-1212, March 2023: <a href="https://www.fs.usda.gov/sites/default/files/fs_media/fs_document/FIA-2021-Business-Report.pdf" target="_blank" rel="noopener">fs.usda.gov</a></li><li>US Forest Service, Forest Inventory and Analysis Fiscal Year 2022 Business Report, FS-1230, December 2023: <a href="https://www.fs.usda.gov/sites/default/files/fs_media/fs_document/FIA-2022-Business-Report.pdf" target="_blank" rel="noopener">fs.usda.gov</a></li><li>Bohlin, Bohlin, Jonzén and Nilsson, "Mapping forest attributes using data from stereophotogrammetry of aerial images and field data from the national forest inventory", Silva Fennica 51(2), 2017: <a href="https://doi.org/10.14214/sf.2021" target="_blank" rel="noopener">doi.org</a></li><li>Bollandsås, Gobakken, Næsset, Roald and Ørka, "Impact of point cloud matching on precision and accuracy in area-based forest inventories", Silva Fennica 59(3), 2025: <a href="https://doi.org/10.14214/sf.25002" target="_blank" rel="noopener">doi.org</a></li><li>Kukkonen, Kotivuori, Maltamo, Korhonen and Packalen, "Volumes by tree species can be predicted using photogrammetric UAS data, Sentinel-2 images and prior field measurements", Silva Fennica 55(1), 2021: <a href="https://doi.org/10.14214/sf.10360" target="_blank" rel="noopener">doi.org</a></li><li>Koma and Breidenbach, "Large-scale validation of forest attribute maps across different spatial resolutions", Silva Fennica 59(2), 2025: <a href="https://doi.org/10.14214/sf.24061" target="_blank" rel="noopener">doi.org</a></li><li>Hauglin, Rahlf, Schumacher, Astrup and Breidenbach, "Large scale mapping of forest attributes using heterogeneous sets of airborne laser scanning and National Forest Inventory data", Forest Ecosystems 8:65, 2021: <a href="https://doi.org/10.1186/s40663-021-00338-4" target="_blank" rel="noopener">doi.org</a></li><li>Guenther, Heenkenda, Morris and Leblon, "Tree Diameter at Breast Height (DBH) Estimation Using an iPad Pro LiDAR Scanner: A Case Study in Boreal Forests, Ontario, Canada", Forests 15(1): 214, 2024: <a href="https://doi.org/10.3390/f15010214" target="_blank" rel="noopener">doi.org</a></li><li>Sun, Chiu, Khanal, Fei and Chen, "Smartphone-based Circular Plot Sampling for Forest Inventory", arXiv preprint 2605.19213, May 2026: <a href="https://arxiv.org/abs/2605.19213" target="_blank" rel="noopener">arxiv.org</a></li><li>Noordermeer, Næsset and Gobakken, "Effects of harvester positioning errors on merchantable timber volume predicted and estimated from airborne laser scanner data in mature Norway spruce forests", Silva Fennica 56(1), 2022: <a href="https://doi.org/10.14214/sf.10608" target="_blank" rel="noopener">doi.org</a></li><li>Räty, Hauglin, Astrup and Breidenbach, "Assessing and mitigating systematic errors in forest attribute maps utilizing harvester and airborne laser scanning data", Canadian Journal of Forest Research, 2022 (preprint read in full, <a href="https://arxiv.org/abs/2203.04679" target="_blank" rel="noopener">arxiv.org</a> <a href="https://doi.org/10.1139/cjfr-2022-0053" target="_blank" rel="noopener">doi.org</a></li><li>SCA, "SCA uses AI for digital forestry planning", September 2024: <a href="https://www.sca.com/en/media/news/2024/sca-uses-ai-for-digital-forestry-planning/" target="_blank" rel="noopener">sca.com</a></li><li>Holmen AB, Annual Report 2025, published March 2026: <a href="https://vp165.alertir.com/afw/files/press/holmen/202603061638-1.pdf" target="_blank" rel="noopener">vp165.alertir.com</a></li><li>Rayonier Inc., Form 10-K for the year ended 31 December 2025, filed February 2026: <a href="https://www.sec.gov/Archives/edgar/data/52827/000005282726000036/ryn-20251231.htm" target="_blank" rel="noopener">sec.gov</a></li></ol>
+  </div>
+
+  <p class="art-about">Quarri is an AI-native data platform for the timber supply chain. It connects buying, production, sales and inventory for forest management, sawmill, wood products and pulp, paper and packaging operators.</p>
+
+  <aside class="author">
+    <img src="../assets/theo-leslie.webp" alt="Theo Leslie" width="76" height="76">
+    <div>
+      <div class="who">Theo Leslie</div>
+      <div class="role">CEO &amp; Co-founder, Quarri</div>
+      <p>Theo is ex-PwC and leads Quarri&rsquo;s AI implementations in forestry, sawmill and wood products businesses, including a publicly listed timberland company.</p>
+      <p class="disc">Researched and drafted with AI, reviewed and edited by Theo Leslie, CEO &amp; Co-founder of Quarri.</p>
+      <a class="li" href="https://www.linkedin.com/in/theo-leslie-quarri" target="_blank" rel="noopener">Theo on LinkedIn &rarr;</a>
+    </div>
+  </aside>
+
+
+</article>
+
+<section class="on-dark cta cta-forest" style="background-image:url('../images/opt/pexels-nc-farm-bureau-mark-12278574.webp')">
+  <div class="container">
+    <h2 class="display reveal">See it on <span class="coral">your own data.</span></h2>
+    <p class="lead reveal d1">Quarri live on your ERP within 30 days.</p>
+    <div class="hero-cta reveal d2"><a href="../book-a-demo.html" class="btn btn-primary">Book a call <span class="arw">&rarr;</span></a></div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-top">
+      <div>
+        <a href="../index.html" class="footer-logo"><img src="../assets/quarri-logo-white.png" alt="" width="24" height="24" loading="lazy" decoding="async"><span>Quarri</span></a>
+        <p class="footer-tag">The timber data platform.</p>
+      </div>
+      <div>
+        <h4>Platform</h4>
+        <ul>
+          <li><a href="../platform.html">Quarri Platform</a></li>
+          <li><a href="../how-it-works.html">How We Work</a></li>
+          <li><a href="../security.html">Security</a></li>
+          <li><a href="../pricing.html">Pricing</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Who we serve</h4>
+        <ul>
+          <li><a href="../forest-management.html">Forest Management</a></li>
+          <li><a href="../sawmills.html">Sawmills</a></li>
+          <li><a href="../wood-products.html">Wood Products</a></li>
+          <li><a href="../pulp-paper-packaging.html">Pulp, Paper &amp; Packaging</a></li>
+          <li><a href="../finance-and-strategy-teams.html">Finance &amp; Strategy</a></li>
+          <li><a href="../operations-teams.html">Operations</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../case-studies.html">Case studies</a></li>
+          <li><a href="../insights.html">Insights</a></li>
+          <li><a href="../faq.html">FAQ</a></li>
+          <li><a href="../support.html">Support</a></li>
+          <li><a href="../book-a-demo.html">Book a call</a></li>
+          <li><a href="https://app.quarri.ai/signup">Try Quarri free</a></li>
+          <li><a href="../privacy.html">Privacy</a></li>
+          <li><a href="../terms.html">Terms</a></li>
+          <li><a href="../free-tier-terms.html">Free tier terms</a></li>
+          <li><a href="https://www.linkedin.com/company/quarri" rel="me noopener" target="_blank">LinkedIn</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; Quarri AI Inc.</span>
+      <span>Encrypted &middot; US / EU residency &middot; No model training</span>
+      <span class="ck-line"><a href="#" class="ck-prefs" onclick="if(window.quarriConsentReset){window.quarriConsentReset();}return false;">Cookie preferences</a></span>
+      <a class="fb-social" href="https://www.linkedin.com/company/quarri" rel="me noopener" target="_blank" aria-label="Quarri on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var els=document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(en){en.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.1});
+    els.forEach(function(e){io.observe(e)});
+  } else { els.forEach(function(e){e.classList.add('in')}); }
+})();
+</script>
+<script src="../assets/consent.js?v=245" defer></script>
+<script src="../assets/blueprint.js?v=245" defer></script>
+</body>
+</html>

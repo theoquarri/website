@@ -35,8 +35,9 @@
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap"></noscript>
-<link rel="stylesheet" href="../styles.css?v=153">
-<link rel="stylesheet" href="../components.css?v=153">
+<link rel="stylesheet" href="../styles.css?v=245">
+<link rel="stylesheet" href="../components.css?v=245">
+<meta name="quarri-modified" content="2026-12-17">
 <meta name="quarri-corpus" content="article">
 <meta name="quarri-section" content="Data practice">
 <meta name="quarri-section-url" content="https://quarri.ai/insights/data-practice.html">
@@ -46,6 +47,7 @@
 <meta name="quarri-hero" content="https://quarri.ai/images/opt/cracked-tree-rings.webp">
 <meta name="quarri-hero-alt" content="Cross-section of a log showing its growth rings and radial cracks">
 <link rel="preload" as="image" href="../images/opt/cracked-tree-rings.webp" fetchpriority="high">
+<script src="../assets/slide.js?v=245"></script>
 
 <script type="application/ld+json" id="quarri-schema">
 {
@@ -155,7 +157,8 @@
       "breadcrumb": {
         "@id": "https://quarri.ai/insights/does-ai-train-on-your-companys-data.html#breadcrumb"
       },
-      "datePublished": "2026-09-28"
+      "datePublished": "2026-09-28",
+      "dateModified": "2026-12-17"
     },
     {
       "@type": "Person",
@@ -211,8 +214,8 @@
       <div class="nav-group">
         <a href="../how-it-works.html" tabindex="0" data-t="open" onclick="if(innerWidth<=1080){event.preventDefault();this.parentNode.classList.toggle(this.dataset.t)}">How it works</a>
         <div class="nav-pop">
-          <a class="np-ic" href="../index.html#platform"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
-          <a class="np-ic" href="../how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">A layer, not a migration</span></a>
+          <a class="np-ic" href="../platform.html"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
+          <a class="np-ic" href="../how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">From first connection to training</span></a>
         </div>
       </div>
       <div class="nav-group">
@@ -239,15 +242,15 @@
         </div>
       </div>
       <a href="../about.html">About</a>
-      <a href="https://app.quarri.ai/signup" class="nav-login">Sign in</a>
-      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Start free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="../book-a-demo.html">Request a demo <span class="arw" aria-hidden="true">&rarr;</span></a></span>
+      <a href="https://app.quarri.ai/login" class="nav-login">Sign in</a>
+      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Try Quarri free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="../book-a-demo.html">Book a call <span class="arw" aria-hidden="true">&rarr;</span></a></span>
     </nav>
   </div>
 </header>
 
 <div role="img" aria-label="Cross-section of a log showing its growth rings and radial cracks" class="art-hero" style="background-image:url('../images/opt/cracked-tree-rings.webp')">
   <div class="in">
-    <span class="meta">Data practice &middot; 28 Sep 2026</span>
+    <span class="meta">Data practice &middot; 28 Sep 2026 &middot; Updated Dec 2026</span>
     <h1>Does AI train on your company&#x27;s data?</h1>
     <p class="byline">Theo Leslie &middot; 4 min read</p>
   </div>
@@ -256,9 +259,9 @@
 <article class="article">
   <a class="art-back" href="data-practice.html">&larr; Data practice</a>
 
-  <p class="standfirst">It depends on the plan and the account, not the product. The large providers' business and API terms we checked forbid training their models on what customers send and receive. Their consumer plans may allow it, depending on the user's settings, and may keep the data longer when they do. So for a timber business the answer turns on which accounts its people use. A company can sign terms that forbid training and still have stumpage prices, margins and customer names in personal accounts whose owners said yes.</p>
-  <h2>What the usual answer says</h2>
-  <p>The usual answer is reassuring: enterprise AI providers don't train on customer data by default, so check the terms, opt out where possible and use enterprise versions with a data protection agreement. That is right for the accounts the company provides. It says nothing about the accounts it doesn't. And not every lawyer treats training as simply bad: <a href="https://www.gtlaw.com/en/insights/2026/1/published-articles/is-it-ever-okay-for-ai-providers-to-train-on-your-companys-data-yes" target="_blank" rel="noopener">Greenberg Traurig argued in January 2026</a> that "There are myriad instances when both the customer and the vendor might benefit from allowing models to train on customer data", such as security tools. That is a contract choice made on purpose, which is different from data slipping into a personal account.</p>
+  <p class="standfirst">It depends on which plan and which account your people use. The large providers' business and API terms we checked forbid training their models on what customers send and receive. Their consumer plans may allow it, depending on the user's settings, and may keep the data longer when they do. So a timber business can sign terms that forbid training and still have stumpage prices, margins and customer names in personal accounts whose owners said yes.</p>
+  <h2>The standard advice on enterprise plans</h2>
+  <p>Most guides say that enterprise AI providers don't train on customer data by default, so check the terms, opt out where possible and use enterprise versions with a data protection agreement. That is right for the accounts the company provides, but it doesn't cover personal ones. Some lawyers also see a use for training. <a href="https://www.gtlaw.com/en/insights/2026/1/published-articles/is-it-ever-okay-for-ai-providers-to-train-on-your-companys-data-yes" target="_blank" rel="noopener">Greenberg Traurig argued in January 2026</a> that "There are myriad instances when both the customer and the vendor might benefit from allowing models to train on customer data", such as security tools. That is a contract choice made on purpose, which is different from data slipping into a personal account.</p>
   <figure class="art-fig">
   <svg viewBox="0 0 720 290" role="img" aria-label="Two columns for one assistant: business and API plans forbid training on customer content; personal plans allow training if the user opts in, with five-year retention if allowed and 30 days if not">
     <g font-family="Archivo, sans-serif">
@@ -288,17 +291,17 @@
   </svg>
   <figcaption>The same assistant has two sets of terms. The company contract covers the accounts it provides, not personal accounts used for work. Anthropic's terms as published in 2025; terms change. Diagram: Quarri.</figcaption>
 </figure>
-  <h2>Two sets of terms for one assistant</h2>
-  <p>One provider's published terms show the split clearly. Quarri builds on this provider's models, so we have an interest in how its terms read. Anthropic's <a href="https://www.anthropic.com/legal/commercial-terms" target="_blank" rel="noopener">Commercial Terms of Service</a>, effective June 2025, state: "Anthropic may not train models on Customer Content from Services". Customer content there means both the inputs a customer sends and the outputs it receives.</p>
+  <h2>Business and consumer terms compared</h2>
+  <p>One provider's published terms show the difference. Quarri builds on this provider's models, so we have an interest in how its terms read. Anthropic's <a href="https://www.anthropic.com/legal/commercial-terms" target="_blank" rel="noopener">Commercial Terms of Service</a>, effective June 2025, state: "Anthropic may not train models on Customer Content from Services". Customer content there means both the inputs a customer sends and the outputs it receives.</p>
   <p>Its <a href="https://www.anthropic.com/news/updates-to-our-consumer-terms" target="_blank" rel="noopener">consumer update of 28 August 2025</a> applies to "users on our Claude Free, Pro, and Max plans". It gives those users "the choice to allow their data to be used to improve Claude", and adds: "We are also extending data retention to five years, if you allow us to use your data for model training". Users who don't opt in stay on "our existing 30-day data retention period". The update states that it does "not apply to services under our Commercial Terms". These are the terms as published at the time of writing, and they change.</p>
   <p>Microsoft's <a href="https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy" target="_blank" rel="noopener">privacy documentation</a> for its workplace assistant, updated in August 2026, states that "Prompts, responses, and data accessed through Microsoft Graph aren't used to train foundation LLMs". That is a commitment for the organisational product; check the consumer terms separately.</p>
-  <h2>Where the risk sits</h2>
-  <p>The risk is personal tools used for work. Microsoft and LinkedIn's <a href="https://www.microsoft.com/en-us/worklab/work-trend-index/ai-at-work-is-here-now-comes-the-hard-part" target="_blank" rel="noopener">2024 Work Trend Index</a>, from a survey of 31,000 people in 31 countries, found that "78% of AI users are bringing their own AI tools to work", and "it's even more common at small and medium-sized companies (80%)". Microsoft sells workplace AI, so it has an interest in that finding, and bringing your own tool doesn't always mean a personal account. But it is the gap a company contract doesn't cover.</p>
-  <h2>Training is not the only question</h2>
-  <p>Retention matters as much. The consumer update itself ties longer retention to training, and data that is never used for training can still be stored and reviewed under a provider's usage policies. And answering a question from a company's data is not training. A tool that looks up the company's records to answer a question (retrieval) uses the data at the moment of asking; the model itself doesn't learn from it. Training a private model on the company's own data is a third thing, a deliberate choice, with the model and data kept to the company.</p>
+  <h2>Personal accounts used for work</h2>
+  <p>The main risk is people using personal tools for work. Microsoft and LinkedIn's <a href="https://www.microsoft.com/en-us/worklab/work-trend-index/ai-at-work-is-here-now-comes-the-hard-part" target="_blank" rel="noopener">2024 Work Trend Index</a>, from a survey of 31,000 people in 31 countries, found that "78% of AI users are bringing their own AI tools to work", and "it's even more common at small and medium-sized companies (80%)". Microsoft sells workplace AI, so it has an interest in that finding, and bringing your own tool doesn't always mean a personal account. But a company contract doesn't cover personal accounts.</p>
+  <h2>Data retention and retrieval</h2>
+  <p>Retention matters as much as training. The consumer update itself ties longer retention to training, and data that is never used for training can still be stored and reviewed under a provider's usage policies. Answering a question from a company's data is not training either. A tool that looks up the company's records to answer a question (retrieval) uses the data at the moment of asking; the model itself doesn't learn from it. Training a private model on the company's own data is a third thing, a deliberate choice, with the model and data kept to the company.</p>
   <h2>What to do</h2>
   <p>Check training and retention per plan, in the provider's terms, not per product name. Provide business accounts for anyone who uses AI for work, so personal accounts aren't needed, and make them good enough that people use them. Say plainly which data may not go into personal tools: prices, margins, customer and supplier details, landowner information. Write <em>no training on our data</em> and a retention period into the contract, and review the approved tools when terms change.</p>
-  <h2>When it doesn't apply</h2>
+  <h2>Uses with little training risk</h2>
   <p>AI used only on public information, such as published market reports, carries little training risk. Tools that run entirely on the company's own hardware send nothing to a provider.</p>
   <p><a href="../security.html">Quarri's security page</a> sets out how customer data is isolated, encrypted and audited.</p>
 
@@ -328,8 +331,8 @@
 <section class="on-dark cta cta-forest" style="background-image:url('../images/opt/pexels-nc-farm-bureau-mark-12278574.webp')">
   <div class="container">
     <h2 class="display reveal">See it on <span class="coral">your own data.</span></h2>
-    <p class="lead reveal d1">Live in two weeks, on the systems you already run.</p>
-    <div class="hero-cta reveal d2"><a href="../book-a-demo.html" class="btn btn-primary">Request a demo <span class="arw">&rarr;</span></a></div>
+    <p class="lead reveal d1">Quarri live on your ERP within 30 days.</p>
+    <div class="hero-cta reveal d2"><a href="../book-a-demo.html" class="btn btn-primary">Book a call <span class="arw">&rarr;</span></a></div>
   </div>
 </section>
 
@@ -343,9 +346,10 @@
       <div>
         <h4>Platform</h4>
         <ul>
-          <li><a href="../index.html#platform">Modules</a></li>
+          <li><a href="../platform.html">Quarri Platform</a></li>
           <li><a href="../how-it-works.html">How We Work</a></li>
           <li><a href="../security.html">Security</a></li>
+          <li><a href="../pricing.html">Pricing</a></li>
         </ul>
       </div>
       <div>
@@ -354,17 +358,24 @@
           <li><a href="../forest-management.html">Forest Management</a></li>
           <li><a href="../sawmills.html">Sawmills</a></li>
           <li><a href="../wood-products.html">Wood Products</a></li>
+          <li><a href="../pulp-paper-packaging.html">Pulp, Paper &amp; Packaging</a></li>
+          <li><a href="../finance-and-strategy-teams.html">Finance &amp; Strategy</a></li>
+          <li><a href="../operations-teams.html">Operations</a></li>
         </ul>
       </div>
       <div>
         <h4>Company</h4>
         <ul>
           <li><a href="../about.html">About</a></li>
+          <li><a href="../case-studies.html">Case studies</a></li>
           <li><a href="../insights.html">Insights</a></li>
-          <li><a href="../pricing.html">Pricing</a></li>
           <li><a href="../faq.html">FAQ</a></li>
-          <li><a href="../book-a-demo.html">Request a demo</a></li>
-          <li><a href="https://app.quarri.ai/signup">Start free</a></li>
+          <li><a href="../support.html">Support</a></li>
+          <li><a href="../book-a-demo.html">Book a call</a></li>
+          <li><a href="https://app.quarri.ai/signup">Try Quarri free</a></li>
+          <li><a href="../privacy.html">Privacy</a></li>
+          <li><a href="../terms.html">Terms</a></li>
+          <li><a href="../free-tier-terms.html">Free tier terms</a></li>
           <li><a href="https://www.linkedin.com/company/quarri" rel="me noopener" target="_blank">LinkedIn</a></li>
         </ul>
       </div>
@@ -387,7 +398,7 @@
   } else { els.forEach(function(e){e.classList.add('in')}); }
 })();
 </script>
-<script src="../assets/consent.js?v=153" defer></script>
-<script src="../assets/blueprint.js?v=153" defer></script>
+<script src="../assets/consent.js?v=245" defer></script>
+<script src="../assets/blueprint.js?v=245" defer></script>
 </body>
 </html>

@@ -31,8 +31,10 @@
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap"></noscript>
-<link rel="stylesheet" href="styles.css?v=153">
-<link rel="stylesheet" href="components.css?v=154">
+<link rel="stylesheet" href="styles.css?v=245">
+<link rel="stylesheet" href="components.css?v=245">
+<link rel="stylesheet" href="assets/scenes.css?v=245">
+<script src="assets/slide.js?v=245"></script>
 
 <script type="application/ld+json" id="quarri-schema">
 {
@@ -145,8 +147,8 @@
       <div class="nav-group">
         <a href="how-it-works.html" tabindex="0" data-t="open" onclick="if(innerWidth<=1080){event.preventDefault();this.parentNode.classList.toggle(this.dataset.t)}">How it works</a>
         <div class="nav-pop">
-          <a class="np-ic" href="index.html#platform"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
-          <a class="np-ic" href="how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">A layer, not a migration</span></a>
+          <a class="np-ic" href="platform.html"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
+          <a class="np-ic" href="how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">From first connection to training</span></a>
         </div>
       </div>
       <div class="nav-group">
@@ -173,326 +175,116 @@
         </div>
       </div>
       <a href="about.html">About</a>
-      <a href="https://app.quarri.ai/signup" class="nav-login">Sign in</a>
-      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Start free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="book-a-demo.html">Request a demo <span class="arw" aria-hidden="true">&rarr;</span></a></span>
+      <a href="https://app.quarri.ai/login" class="nav-login">Sign in</a>
+      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Try Quarri free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="book-a-demo.html">Book a call <span class="arw" aria-hidden="true">&rarr;</span></a></span>
     </nav>
   </div>
 </header>
 
 <main id="main">
 <!-- HERO -->
-<section class="hero-full">
-  <div class="hf-bg" style="background-image:url('images/opt/pexels-mandiri-abadi-396768996-14805033.webp')" aria-hidden="true"></div>
+<section class="tm-hero">
   <div class="container">
-    <span class="label reveal">// Operations</span>
-    <h1 class="display reveal d1">AI built around how an <span class="coral">operations team runs.</span></h1>
-    <p class="lead reveal d2">For the people running the crews, the lines and the yard. Built on the shift reports, tickets and legacy systems you already have, so the constraint is named from your own data rather than argued about.</p>
-    <div class="op-spine reveal d3" aria-label="The working cycle"><span class="sp">Capture</span><span class="ssep">&rarr;</span><span class="sp">Yield</span><span class="ssep">&rarr;</span><span class="sp">Throughput</span><span class="ssep">&rarr;</span><span class="sp">Inventory</span><span class="ssep">&rarr;</span><span class="sp">Dispatch</span></div>
-    <div class="hero-cta reveal d3">
-      <a href="book-a-demo.html" class="btn btn-primary">Request a demo <span class="arw">&rarr;</span></a>
-      <a href="#process" class="btn btn-ghost">Your cycle <span class="arw">&rarr;</span></a>
-    </div>
+    <div><span class="label">// Operations</span><h1 class="display">AI built around how an <span class="coral">operations team runs.</span></h1><p class="lead">For plant, mill and site managers and the people who keep them supplied. Plan the week from up-to-date numbers.</p>
+      <p class="nomig"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 14h18v6H3zM6 17h3"/><path class="f" d="M7 8h10v4H7z"/></svg><span><b>No ERP migration.</b> Quarri sits on top of the systems you have.</span></p>
+      <div class="qs-btns"><a href="book-a-demo.html" class="btn btn-primary">Book a call <span class="arw">&rarr;</span></a><a href="#dashboard" class="btn btn-ghost">The dashboard</a></div></div>
+    <div class="qs-box"><div class="qs is1 is2 is3" data-t="300,900,1900" role="img" aria-label="Five mill stations against plan, with the trim line stopped"><div class="qs-win qs-soft" style="inset:9% 7%;padding:1.6em 1.8em"><div class="qs-ttl">This shift, against plan</div><div class="fl qs-fade f1 d0"><span>Debarker</span><span class="st"><i></i>Running</span><u><em style="--v:88%"></em></u><b>88%</b></div><div class="fl qs-fade f1 d1"><span>Head saw</span><span class="st"><i></i>Running</span><u><em style="--v:82%"></em></u><b>82%</b></div><div class="fl qs-fade f1 d2 hot"><span>Trim</span><span class="st"><i></i>Stopped</span><u><em style="--v:41%"></em></u><b>41%</b></div><div class="fl qs-fade f2 d0"><span>Kiln 2</span><span class="st"><i></i>Running</span><u><em style="--v:94%"></em></u><b>94%</b></div><div class="fl qs-fade f2 d1"><span>Planer</span><span class="st"><i></i>Running</span><u><em style="--v:76%"></em></u><b>76%</b></div></div><div class="qs-tag qs-fade f3" style="right:4%;bottom:5%">Trim down 52 minutes</div></div></div>
   </div>
 </section>
 
-<!-- WHO -->
-<div class="trust">
+<section id="dashboard" class="bordered bg-white">
   <div class="container">
-    <span class="label reveal">// Built for</span>
-    <div class="who-grid reveal d1">
-      <div class="who-cell"><span class="who-n">01</span><span class="who-t">Operations and plant managers</span></div>
-      <div class="who-cell"><span class="who-n">02</span><span class="who-t">Mill and site managers</span></div>
-      <div class="who-cell"><span class="who-n">03</span><span class="who-t">Supply chain and logistics leads</span></div>
-      <div class="who-cell"><span class="who-n">04</span><span class="who-t">Continuous improvement teams</span></div>
-    </div>
-  </div>
-</div>
-
-<!-- STATS -->
-<section class="on-dark">
-  <div class="container">
-    <div class="section-intro">
-      <span class="label reveal">// From live deployments</span>
-      <h2 class="reveal d1">Real numbers from <span class="coral">real operations.</span></h2>
-    </div>
-    <div class="stats reveal d2">
-      <div class="stat"><div class="num">78%</div><div class="lbl">Of downtime that identified trim, not the saw, as the bottleneck</div></div>
-      <div class="stat"><div class="num">46%</div><div class="lbl">Of mill cost in setup and knife changes, against 28% for cutting</div></div>
-      <div class="stat"><div class="num">~1 sec</div><div class="lbl">To re-solve the order book against real capacity</div></div>
-      <div class="stat"><div class="num">4 in 10</div><div class="lbl">Purchase orders arriving on or before their promised date</div></div>
-    </div>
-    <p class="lead reveal d3" style="margin-top:38px;font-size:14px;max-width:70ch">Every figure traces to a working paper. Where a number is unproven, we say so.</p>
+    <div class="section-intro" style="margin-bottom:0"><span class="label reveal">// Dashboards</span><h2 class="reveal d1">The whole mill <span class="coral">on one page.</span></h2></div>
+    <p class="lead reveal d2 t-lead">Output, recovery, downtime, logs and maintenance, updated through the day. Build a page for each mill, line or manager.</p>
+    <div class="qs-box"><div class="qs fg is1 is2 is3" data-t="300,1000,1700" role="img" aria-label="A mill dashboard with output, recovery, downtime, days of logs, hourly output, lost time and maintenance"><div class="fg-h"><b>The mill today</b><span>Updated 14:10</span></div><div class="kps"><div class="kp qs-fade f1 d0"><span>Output</span><b>186 MBF</b><small>92% of plan</small></div><div class="kp qs-fade f1 d1"><span>Recovery</span><b>51.4%</b><small>Up 0.8 this week</small></div><div class="kp qs-fade f1 d2 hot"><span>Downtime</span><b>74 min</b><small>Trim, 52 minutes</small></div><div class="kp qs-fade f1 d3 hot"><span>Days of logs</span><b>11</b><small>Hemlock at 5</small></div></div><div class="fg-3"><div class="qs-fade f2"><small>Output by hour, against plan</small><div class="hb"><u class="" style="height:72%"></u><u class="" style="height:84%"></u><u class="" style="height:88%"></u><u class="" style="height:90%"></u><u class="hot" style="height:38%"></u><u class="hot" style="height:22%"></u><u class="" style="height:80%"></u><u class="" style="height:92%"></u><u class="" style="height:94%"></u><u class="" style="height:86%"></u><i></i></div></div><div class="qs-fade f2 d2"><small>Minutes lost, by cause</small><div class="rs2"><span>Trim chain</span><u><i style="width:86%"></i></u><b>52</b></div><div class="rs2"><span>Blade change</span><u><i style="width:26%"></i></u><b>14</b></div><div class="rs2"><span>No logs</span><u><i style="width:14%"></i></u><b>8</b></div></div><div class="qs-fade f3"><small>Maintenance due</small><div class="mt"><span>Edger bearings</span><small>Tonight</small></div><div class="mt"><span>Kiln 2 fans</span><small>Saturday</small></div><div class="mt"><span>Debarker chain</span><small>3 days over</small></div></div></div></div></div>
+    <p class="qs-ill">Illustrative data.</p>
   </div>
 </section>
 
-<!-- THE PROCESS -->
-<section id="process">
+<section id="optimisation" class="bordered">
   <div class="container">
-    <div class="section-intro">
-      <span class="label reveal">// Your working cycle</span>
-      <h2 class="reveal d1">Four phases, from the shift report <span class="coral">to the decision.</span></h2>
-      <p class="lead reveal d2">Operations already generates more data than anyone reads. The problem is not measurement, it is that the measurements sit in different places and arrive too late to change anything.</p>
-    </div>
-  </div>
-  <div class="phase-track"><div class="pt-in"><a href="#phase-1"><span class="n">01</span>Capture &amp; Connect</a><a href="#phase-2"><span class="n">02</span>Yield &amp; Throughput</a><a href="#phase-3"><span class="n">03</span>Inventory &amp; Lead time</a><a href="#phase-4"><span class="n">04</span>Schedule &amp; Deliver</a></div></div>
-  <div class="container">
-    <div class="modrow reveal" id="phase-1" style="border-top:0">
-      <div class="mr-copy">
-        <div class="wf-stage"><span class="num">01</span></div>
-        <div class="mr-name"><h3>Capture &amp; Connect</h3></div>
-        <p class="stage-line">Shift &middot; maintenance &middot; ticket &middot; sync</p>
-        <p>The shift report is handwritten, the maintenance log lives in a folder, and the production numbers reach the office once a month if the person who types them is in. By the time any of it is usable, the shift it describes is weeks gone and nobody can act on it.</p>
-        <div class="ph-opt">
-          <div class="ph-callout">
-            <span class="ph-opt-l">// Live connection</span>
-            <p class="ph-opt-line">Quarri reads shift reports, maintenance logs and tickets as they are written, several times a day, so the operation is managed on this week rather than last month.</p>
-          </div>
-          <ul class="mr-list"><li>Handwritten shift and maintenance reports read at volume</li><li>Production tallies validated against the floor's own sheet</li><li>ERP, MES and spreadsheet data joined on one key</li><li>Several syncs a day, not one keying a month</li></ul>
-          <div class="ph-caps"><span>Shift report capture</span><span>Maintenance logs</span><span>Cross-system sync</span></div>
-        </div>
-      </div>
-      <div class="mr-vis">
-        <figure class="mr-photo"><img src="images/opt/forestry-vertical-page-2.webp" width="1200" height="800" loading="lazy" decoding="async" alt="Stickered lumber stacked in a shed, output the shift record has to account for"></figure>
-        <div class="wf-panel">
-          <div class="pt"><span>// Daily tally &middot; structured</span><em>4x a day</em></div>
-          <svg viewBox="0 0 360 130" aria-hidden="true">
-  <rect x="4" y="14" width="86" height="104" rx="5" fill="rgba(255,255,255,.05)" stroke="rgba(255,255,255,.16)"/>
-  <text x="14" y="32" class="mono-s">HANDWRITTEN</text>
-  <path d="M14 46h60M14 56h44M14 66h66M14 76h38M14 86h58M14 96h30" stroke="rgba(255,255,255,.22)" stroke-width="3" stroke-linecap="round"/>
-  <path d="M100 66h30" stroke="#35a05f" stroke-width="1.3" stroke-dasharray="3 4"/>
-  <path d="m128 62 6 4-6 4" fill="none" stroke="#35a05f" stroke-width="1.3" stroke-linecap="round"/>
-  <rect x="144" y="14" width="212" height="104" rx="5" fill="rgba(53,160,95,.07)" stroke="rgba(53,160,95,.26)"/>
-  <text x="154" y="32" class="mono-g">STRUCTURED</text>
-  <line x1="154" y1="40" x2="346" y2="40" stroke="rgba(255,255,255,.14)"/>
-  <text x="154" y="55" class="mono-w">SHIFT</text><text x="218" y="55" class="mono-w">LINE</text><text x="300" y="55" class="mono-w">OUTPUT</text><text x="154" y="72" class="mono-s">A</text><text x="218" y="72" class="mono-s">SAW 1</text><text x="300" y="72" class="mono-g">28,948 BF</text><text x="154" y="89" class="mono-s">A</text><text x="218" y="89" class="mono-s">PLANER</text><text x="300" y="89" class="mono-g">21,104 BF</text><text x="154" y="106" class="mono-s">B</text><text x="218" y="106" class="mono-s">SAW 1</text><text x="300" y="106" class="mono-g">26,517 BF</text>
-</svg>
-          <p class="cap">Daily production tallies read off the page and validated to the dollar against the floor's own sheet.</p>
-        </div>
-      </div>
-    </div>
-    <div class="modrow flip reveal" id="phase-2" style="border-top:1px solid var(--rule)">
-      <div class="mr-copy">
-        <div class="wf-stage"><span class="num">02</span></div>
-        <div class="mr-name"><h3>Yield &amp; Throughput</h3></div>
-        <p class="stage-line">Recovery &middot; downtime &middot; constraint &middot; rate</p>
-        <p>Everyone has an opinion about what is slowing the plant down, and the opinion usually points at whatever is loudest. Meanwhile the real constraint moves with the product being run, and the cost of stopping and starting is spread across so many jobs that nobody adds it up.</p>
-        <div class="ph-opt">
-          <div class="ph-callout">
-            <span class="ph-opt-l">// Bottleneck detection</span>
-            <p class="ph-opt-line">Quarri reads utilisation and downtime across every station, so the step actually capping the week is named rather than argued about.</p>
-          </div>
-          <ul class="mr-list"><li>Recovery tracked by shift, line and supplier</li><li>Downtime attributed to the station causing it</li><li>Setup and changeover costed against the jobs causing them</li><li>The real constraint named, not assumed</li></ul>
-          <div class="ph-caps"><span>Recovery by line and shift</span><span>Constraint by station</span><span>Cost of changeover</span></div>
-        </div>
-      </div>
-      <div class="mr-vis">
-        <figure class="mr-photo"><img src="images/opt/pexels-mandiri-abadi-396768996-14805033.webp" width="1200" height="800" loading="lazy" decoding="async" alt="Operator running a milling machine cutting timber, sawdust in the air"></figure>
-        <div class="wf-panel">
-          <div class="pt"><span>// Utilisation by step</span><em>trim, not the saw</em></div>
-          <svg viewBox="0 0 360 130" aria-hidden="true"><text x="6" y="18" class="mono-s">IN</text><rect x="6" y="34" width="58" height="34" rx="5" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.16)"/>
-  <text x="24" y="55" class="mono-w">SAW</text>
-  <rect x="6" y="76" width="58" height="6" rx="3" fill="rgba(255,255,255,.14)"/>
-  <rect x="6" y="76" width="50" height="6" rx="3" fill="#35a05f"/><path d="M66 51h12" stroke="rgba(255,255,255,.3)" stroke-width="1.2"/><rect x="82" y="34" width="58" height="34" rx="5" fill="rgba(192,57,43,.14)" stroke="rgba(192,57,43,.5)"/>
-  <text x="97" y="55" class="mono-w">TRIM</text>
-  <rect x="82" y="76" width="58" height="6" rx="3" fill="rgba(255,255,255,.14)"/>
-  <rect x="82" y="76" width="13" height="6" rx="3" fill="#c0392b"/><text x="82" y="96" class="mono-s">BOTTLENECK</text><path d="M142 51h12" stroke="rgba(255,255,255,.3)" stroke-width="1.2"/><rect x="158" y="34" width="58" height="34" rx="5" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.16)"/>
-  <text x="173" y="55" class="mono-w">KILN</text>
-  <rect x="158" y="76" width="58" height="6" rx="3" fill="rgba(255,255,255,.14)"/>
-  <rect x="158" y="76" width="41" height="6" rx="3" fill="#35a05f"/><path d="M218 51h12" stroke="rgba(255,255,255,.3)" stroke-width="1.2"/><rect x="234" y="34" width="58" height="34" rx="5" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.16)"/>
-  <text x="242" y="55" class="mono-w">PLANER</text>
-  <rect x="234" y="76" width="58" height="6" rx="3" fill="rgba(255,255,255,.14)"/>
-  <rect x="234" y="76" width="34" height="6" rx="3" fill="#35a05f"/><rect x="310" y="34" width="46" height="34" rx="5" fill="rgba(53,160,95,.1)" stroke="rgba(53,160,95,.3)"/>
-  <text x="318" y="55" class="mono-g">OUT</text>
-  <path d="M294 51h10" stroke="rgba(255,255,255,.3)" stroke-width="1.2"/></svg>
-          <p class="cap">At one mill 78% of downtime sat on the trim line rather than the saw everybody was watching.</p>
-        </div>
-      </div>
-    </div>
-    <div class="modrow reveal" id="phase-3" style="border-top:1px solid var(--rule)">
-      <div class="mr-copy">
-        <div class="wf-stage"><span class="num">03</span></div>
-        <div class="mr-name"><h3>Inventory &amp; Lead time</h3></div>
-        <p class="stage-line">Stock &middot; state &middot; age &middot; cover</p>
-        <p>Stock is usually reported as a total, which is the least useful form of it. The same item changes identity as it moves through the plant, some of it stopped selling a year ago, and the lead times used for planning came from supplier terms rather than from what suppliers actually did.</p>
-        <div class="ph-opt">
-          <div class="ph-callout">
-            <span class="ph-opt-l">// Proactive cover</span>
-            <p class="ph-opt-line">Quarri tracks every item through each state it passes through and ages it against real demand, so stock is a position you can act on rather than a total you report.</p>
-          </div>
-          <ul class="mr-list"><li>Every item tracked through each state it passes</li><li>Ageing and dead stock flagged before it sets</li><li>Supplier lead times measured, not taken from terms</li><li>Cover calculated against real open demand</li></ul>
-          <div class="ph-caps"><span>Inventory by state</span><span>Aged and dead stock</span><span>Supplier lead times</span></div>
-        </div>
-      </div>
-      <div class="mr-vis">
-        <figure class="mr-photo"><img src="images/opt/pexels-tiger-lily-4483608.webp" width="1200" height="800" loading="lazy" decoding="async" alt="Aisles of pallet racking in a distribution warehouse"></figure>
-        <div class="wf-panel">
-          <div class="pt"><span>// Stock age</span><em>aged in view</em></div>
-          <svg viewBox="0 0 360 130" aria-hidden="true"><line x1="8" y1="40" x2="352" y2="40" stroke="rgba(255,255,255,.35)" stroke-dasharray="4 5"/>
-  <text x="10" y="34" class="mono-s">TARGET TURN</text><rect x="42" y="38" width="34" height="66" rx="3" fill="#35a05f" opacity=".75"/>
-  <text x="42" y="118" class="mono-s">0-3 MO</text><rect x="118" y="60" width="34" height="44" rx="3" fill="#35a05f" opacity=".75"/>
-  <text x="118" y="118" class="mono-s">3-6 MO</text><rect x="194" y="74" width="34" height="30" rx="3" fill="#35a05f" opacity=".75"/>
-  <text x="194" y="118" class="mono-s">6-12 MO</text><rect x="270" y="44" width="34" height="60" rx="3" fill="#c0392b" opacity=".9"/>
-  <text x="270" y="118" class="mono-s">12 MO+</text><text x="266" y="37" class="mono-r">FLAG</text></svg>
-          <p class="cap">Ageing stock read against demand rather than reported as a total, so what has stopped moving becomes somebody's number.</p>
-        </div>
-      </div>
-    </div>
-    <div class="modrow flip reveal" id="phase-4" style="border-top:1px solid var(--rule)">
-      <div class="mr-copy">
-        <div class="wf-stage"><span class="num">04</span></div>
-        <div class="mr-name"><h3>Schedule &amp; Deliver</h3></div>
-        <p class="stage-line">Schedule &middot; route &middot; promise &middot; deliver</p>
-        <p>Orders get scheduled one at a time, in the order they arrive or the order somebody shouts about. They compete for the same stock and the same machines, and a date promised without checking capacity is a date somebody else has to explain later.</p>
-        <div class="ph-opt">
-          <div class="ph-callout">
-            <span class="ph-opt-l">// Smart Scheduler</span>
-            <p class="ph-opt-line">Quarri re-solves the whole order book against real capacity in about a second, so the schedule you run is the one that hits the most promises rather than the loudest.</p>
-          </div>
-          <ul class="mr-list"><li>Whole order book re-solved against real capacity</li><li>Every route to fill an order costed and timed</li><li>On-time performance measured, not estimated</li><li>Same-product runs sequenced into one setup</li></ul>
-          <div class="ph-caps"><span>Order book against capacity</span><span>On-time delivery</span><span>Route selection</span></div>
-        </div>
-      </div>
-      <div class="mr-vis">
-        <figure class="mr-photo"><img src="images/opt/pexels-tiger-lily-4483860.webp" width="1200" height="800" loading="lazy" decoding="async" alt="Worker moving a pallet truck down a racking aisle in a warehouse"></figure>
-        <div class="wf-panel">
-          <div class="pt"><span>// Open orders, all routed</span><em>4 of 4 on time</em></div>
-          <svg viewBox="0 0 360 130" aria-hidden="true"><text x="6" y="12" class="mono-w">4 OPEN ORDERS &middot; ROUTED TOGETHER</text><line x1="6" y1="18" x2="354" y2="18" stroke="rgba(255,255,255,.14)"/><g class="dr-up" style="animation-delay:0.10s"><text x="6" y="38" class="mono-s">ORD-2291</text><text x="132" y="38" class="mono-g">FROM STOCK</text><rect x="196" y="31" width="18" height="9" rx="2" fill="#2d8a4e" class="dr-bar" style="animation-delay:0.16s"/><text x="308" y="38" class="mono-g">2d</text></g><g class="dr-up" style="animation-delay:0.20s"><text x="6" y="57" class="mono-s">ORD-2294</text><text x="132" y="57" class="mono-g">MAKE FROM ROUGH</text><rect x="196" y="50" width="37" height="9" rx="2" fill="#2d8a4e" class="dr-bar" style="animation-delay:0.26s"/><text x="308" y="57" class="mono-g">4d</text></g><g class="dr-up" style="animation-delay:0.30s"><text x="6" y="76" class="mono-s">ORD-2297</text><text x="132" y="76" class="mono-g">VIA REMAN</text><rect x="196" y="69" width="56" height="9" rx="2" fill="#2d8a4e" class="dr-bar" style="animation-delay:0.36s"/><text x="308" y="76" class="mono-g">6d</text></g><g class="dr-up" style="animation-delay:0.40s"><text x="6" y="95" class="mono-s">ORD-2301</text><text x="132" y="95" class="mono-g">BUY IN, THEN MAKE</text><rect x="196" y="88" width="104" height="9" rx="2" fill="#35a05f" class="dr-bar" style="animation-delay:0.46s"/><text x="308" y="95" class="mono-g">11d</text></g><text x="6" y="124" class="mono-s">ILLUSTRATIVE &middot; ROUTED TOGETHER, NOT ORDER BY ORDER</text></svg>
-          <p class="cap">Orders sent down different paths so they stop competing for the same stock. A re-solve takes about a second against a brute-force optimum it lands within two percent of.</p>
-        </div>
-      </div>
-    </div>
+    <div class="section-intro" style="margin-bottom:0"><span class="label reveal">// Optimisation</span><h2 class="reveal d1">Production and <span class="coral">shutdown planning.</span></h2></div>
+    <div class="t3"><div><div class="qs-box"><div class="qs is1 is2 is3" data-t="300,1300,2200" role="img" aria-label="Four runs resequenced to remove two changeovers"><div class="qs-win qs-soft" style="inset:9% 7%;padding:1.4em 1.6em"><div class="qs-ttl">Best running order</div><div class="sq qs-fade f1"><span>Now</span><div><s class="" style="width:16%">4/4</s><s class="x" style="width:7%"></s><s class="" style="width:16%">8/4</s><s class="x" style="width:7%"></s><s class="" style="width:16%">4/4</s><s class="x" style="width:7%"></s><s class="" style="width:16%">8/4</s></div></div><div class="sq qs-fade f2"><span>New</span><div><s class="" style="width:16%">4/4</s><s class="" style="width:16%">4/4</s><s class="x" style="width:7%"></s><s class="" style="width:16%">8/4</s><s class="" style="width:16%">8/4</s></div></div><div class="gl-k qs-fade f2"><span><i></i>Changeover</span></div></div><div class="qs-tag qs-fade f3" style="right:4%;bottom:5%">2 fewer changeovers</div></div></div><h3>Running order</h3><p>Jobs put in the order that loses least time to changeovers and still ships on time.</p></div><div><div class="qs-box"><div class="qs is1 is2 is3" data-t="300,1000,1700" role="img" aria-label="Days of logs with and without a planned shutdown"><div class="qs-win qs-soft" style="inset:9% 7%;padding:1.4em 1.6em;display:flex;flex-direction:column"><div class="qs-ttl">Days of logs, Mill B</div>
+<svg class="gl-c qs-fade f1" viewBox="0 0 400 190" preserveAspectRatio="none" aria-hidden="true"><path class="g" d="M0 40H400M0 95H400M0 150H400"/><path class="b" d="M0 58C60 50 110 64 160 92S240 156 290 150S360 102 400 84"/><path class="a" d="M0 72C60 64 110 70 160 82S240 110 290 108S360 88 400 74"/></svg>
+<div class="gl-k qs-fade f2"><span><i></i>With downtime</span><span><i class="bu"></i>Without</span></div></div><div class="qs-tag qs-fade f3" style="right:4%;bottom:5%">4 more days</div></div></div><h3>Planned downtime</h3><p>See how a shutdown changes the days of logs at each mill, before you book it.</p></div><div><div class="qs-box"><div class="qs is1 is2 is3 is4" data-t="300,900,1500,2300" role="img" aria-label="Three ways to fill an order, with the quickest picked out"><div class="qs-win qs-soft" style="inset:14% 8% 20%;padding:1.5em 1.7em"><div class="qs-ttl">Three ways to fill order 118</div><div class="qs-ln qs-fade f3 hot"><span style="width:7em">From stock</span><div style="flex:1"><em style="display:block;--v:16%"></em></div><b style="font-weight:400">3 days</b></div><div class="qs-ln qs-fade f1 d2"><span style="width:7em">Plane rough</span><div style="flex:1"><em style="display:block;--v:44%"></em></div><b style="font-weight:400">8 days</b></div><div class="qs-ln qs-fade f2 d0"><span style="width:7em">Dry first</span><div style="flex:1"><em style="display:block;--v:88%"></em></div><b style="font-weight:400">21 days</b></div></div><div class="qs-tag qs-fade f4" style="right:5%;bottom:13%">Ships this week</div></div></div><h3>Order routes</h3><p>Each order compared three ways: from stock, from rough lumber or from logs.</p></div></div>
   </div>
 </section>
 
-<!-- AI NATIVE, THE ARGUMENT -->
-<section class="bg-white bordered" id="ai-native">
+<section id="connected" class="bordered bg-white">
   <div class="container">
-    <div class="section-intro">
-      <span class="label reveal">// Why it can do this at all</span>
-      <h2 class="reveal d1">AI at the foundation. <span class="coral">Not retrofitted.</span></h2>
-      <p class="lead reveal d2">Most software for this chain was built as a form. Quarri was built as a model of your operation.</p>
-    </div>
-    <div class="ai-compare reveal d2">
-      <div class="aic rigid">
-        <span class="aic-t">A fixed platform</span>
-        <ul>
-          <li>Their fields, your words mapped in</li>
-          <li>Exceptions become change requests</li>
-          <li>Paper is a keying job</li>
-          <li>Every run costs a model call</li>
-          <li>New questions join the queue</li>
-          <li>Reports you wait to receive</li>
-          <li>Scale by hiring around the gaps</li>
-        </ul>
-      </div>
-      <div class="aic native">
-        <span class="aic-t">Quarri</span>
-        <ul>
-          <li>Your words, from day one</li>
-          <li>Exceptions become rules you edit</li>
-          <li>Paper read at volume, deterministically</li>
-          <li>100x cheaper per execution</li>
-          <li>Questions asked in plain English</li>
-          <li>Dashboards and scripts you build yourself</li>
-          <li>Scale by pointing it wider</li>
-        </ul>
-      </div>
-    </div>
+    <div class="section-intro" style="margin-bottom:0"><span class="label reveal">// Connected</span><h2 class="reveal d1">Your systems, <span class="coral">talking to each other.</span></h2></div>
+    <ul class="sy"><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="6.5"/><circle cx="12" cy="12" r="1.6"/><path d="M12 5.5V2M12 22v-3.5M5.5 12H2M22 12h-3.5M7.4 7.4 5 5M19 19l-2.4-2.4M16.600 7.400 19 5M5 19l2.400-2.400"/></svg><span>Mill system</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5.5" rx="8" ry="3"/><path d="M4 5.5v13c0 1.7 3.6 3 8 3s8-1.3 8-3v-13M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg><span>ERP</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 2.500h10l4 4v15H5zM15 2.500v4h4M8.500 11.500h7M8.500 15.500h7"/></svg><span>Shift reports</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v16H3zM3 9.300h18M3 14.600h18M9 4v16M15 4v16"/></svg><span>Maintenance</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17.500a4.200 4.200 0 1 1 .6-8.400 5.500 5.500 0 0 1 10.600 1.700 3.400 3.400 0 0 1-.6 6.700zM9 20.500l-.7 1.500M13 20.500l-.7 1.500M17 20.500l-.7 1.500"/></svg><span>Weather</span></li></ul>
+    <div class="t3"><div><div class="qs-box"><div class="qs is1 is2 is3" data-t="300,1000,1800" role="img" aria-label="Production compared between the mill and the yard, with one product short"><div class="qs-win qs-soft" style="inset:9% 7%;padding:1.3em 1.5em"><div class="ag h"><span></span><span>Mill</span><span>Yard</span><span></span></div><div class="ag qs-fade f1"><span>2x4 SPF</span><span>41.2</span><span>41.2</span><span><span class="ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4.500 12.500 5 5 10-11"/></svg></span></span></div><div class="ag qs-fade f1"><span>2x6 SPF</span><span>38.6</span><span>38.6</span><span><span class="ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4.500 12.500 5 5 10-11"/></svg></span></span></div><div class="ag qs-fade f2 bad"><span>1x6 pine</span><span>22.4</span><span>17.9</span><span></span></div><div class="ag qs-fade f2"><span>Hemlock</span><span>15.1</span><span>15.1</span><span><span class="ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4.500 12.500 5 5 10-11"/></svg></span></span></div></div><div class="qs-tag qs-fade f3" style="right:4%;bottom:5%">4.5 MBF difference</div></div></div><h3>Checked against each other</h3><p>What the mill says it made is compared with what the yard counted and what the ERP booked, every day.</p></div><div><div class="qs-box"><div class="qs is1 is2 is3 is4" data-t="300,900,1500,2100" role="img" aria-label="A line stop with its shift, part, lost output and late orders added"><div class="qs-win qs-soft" style="inset:9% 7%;padding:1.4em 1.6em"><div class="qs-ttl qs-fade f1">Trim stopped, 52 minutes</div><div class="en qs-fade f2"><span>Shift</span><span>Nights</span><span class="qs-mut">Report</span></div><div class="en qs-fade f3"><span>Part</span><span>Chain</span><span class="qs-mut">Maintenance</span></div><div class="en qs-fade f4"><span>Output lost</span><span>9 MBF</span><span class="qs-mut">Mill</span></div><div class="en qs-fade f4"><span>Orders late</span><span>2</span><span class="qs-mut">ERP</span></div></div></div></div><h3>See what each stop cost</h3><p>Each line stop is linked to its shift, the part that failed and the orders it held up.</p></div><div><div class="qs-box"><div class="qs is1 is2 is3" data-t="300,1000,1700" role="img" aria-label="Daily loads plotted against ground conditions"><div class="qs-win qs-soft" style="inset:9% 7%;padding:1.4em 1.6em;display:flex;flex-direction:column"><div class="qs-ttl">Loads a day and dry ground</div>
+<svg class="gl-c qs-fade f1" viewBox="0 0 400 190" preserveAspectRatio="none" aria-hidden="true"><path class="g" d="M0 40H400M0 95H400M0 150H400"/><path class="b" d="M0 58C60 50 110 64 160 92S240 156 290 150S360 102 400 84"/><path class="a" d="M0 72C60 64 110 70 160 82S240 110 290 108S360 88 400 74"/></svg>
+<div class="gl-k qs-fade f2"><span><i></i>Loads</span><span><i class="bu"></i>Dry ground</span></div></div><div class="qs-tag qs-fade f3" style="right:4%;bottom:5%">Rain from Thursday</div></div></div><h3>Deliveries planned around the weather</h3><p>Forecasts and public harvest data sit beside your deliveries, so you know how many logs are coming before the yard runs low.</p></div></div>
   </div>
 </section>
 
-<!-- ANALYTICS -->
-<section class="on-dark" id="analytics">
+<section id="process" class="bordered bg-white">
   <div class="container">
-    <div class="an-grid">
-      <div class="an-copy reveal">
-        <span class="label">// Across the whole cycle</span>
-        <h2>Ask it in plain English. <span class="coral">Act on it the same day.</span></h2>
-        <p class="lead">Because the shift report, the stock position, the order book and the ledger all sit in one governed layer, a question can cross the whole operation instead of stopping at a system boundary. That is a margin lever, not just a tidier way to operate.</p>
-        <ul class="an-list"><li>Any question across the cycle, in plain English</li><li>Numbers computed, so the answer matches the ledger</li><li>Dashboards and scripts your team builds and shares</li><li>Alerts when recovery slips or a promise is at risk</li></ul>
-        <div class="ph-caps an-caps"><span>Natural language queries</span><span>Shared dashboards</span><span>Alerts on exception</span></div>
-      </div>
-      <div class="an-vis reveal d1">
-        <div class="wf-panel">
-          <div class="pt"><span>// Recovery by line</span><em>one question</em></div>
-          <svg viewBox="0 0 360 130" aria-hidden="true"><rect x="4" y="8" width="352" height="26" rx="5" fill="rgba(255,255,255,.06)" stroke="rgba(255,255,255,.20)"/><text x="14" y="25" class="mono-w">&ldquo;Where did we lose output this week?&rdquo;</text><line x1="6" y1="46" x2="354" y2="46" stroke="rgba(255,255,255,.14)"/><g class="dr-up" style="animation-delay:0.15s"><text x="6" y="68" class="mono-s">TRIM</text><rect x="150" y="60" width="36" height="10" rx="2" fill="#c0392b" class="dr-bar" style="animation-delay:0.20s"/><text x="194" y="69" class="mono-r">&minus;18%</text></g><g class="dr-up" style="animation-delay:0.27s"><text x="6" y="88" class="mono-s">PLANER</text><rect x="150" y="80" width="106" height="10" rx="2" fill="#2d8a4e" class="dr-bar" style="animation-delay:0.32s"/><text x="264" y="89" class="mono-g">+2%</text></g><g class="dr-up" style="animation-delay:0.39s"><text x="6" y="108" class="mono-s">SAW 1</text><rect x="150" y="100" width="150" height="10" rx="2" fill="#2d8a4e" class="dr-bar" style="animation-delay:0.44s"/><text x="308" y="109" class="mono-g">+6%</text></g><text x="6" y="126" class="mono-s">ONE QUESTION, SPANNING SHIFT REPORT THROUGH LEDGER</text></svg>
-          <p class="cap">Output against plan by line, from the same shift records the floor already writes.</p>
-        </div>
-      </div>
-    </div>
+    <div class="section-intro" style="margin-bottom:0"><span class="label reveal">// Your week</span><h2 class="reveal d1">How a week runs <span class="coral">on Quarri.</span></h2></div>
+    <ol class="stk"><li class="sk" style="--i:0"><div class="sk-h"><span>Shift handover</span><b>Capture</b><i>1 of 4</i></div><div class="sk-b"><div class="dk-c"><h3>Shift reports you can use the same day</h3><p>Handwritten shift, maintenance and tally sheets are read as they come in and matched to your system data.</p><a class="qv-more" href="deployment-daily-mill-reports.html">Daily mill reports <span class="arw">&rarr;</span></a></div><div class="qs-box"><div class="qs is1 is2 is3" data-t="300,1300,2600" role="img" aria-label="A handwritten shift report read into fields"><div class="qs-page" style="left:7%;top:13%;width:33%"><svg viewBox="0 0 120 150" aria-hidden="true"><path d="M8 12c8-9 10 8 18 0s9 7 17-1 8 6 14 1M8 36c10-7 14 6 24 0s18 5 30-1M8 56c7-6 9 6 17 0s12 5 18-1M60 56c8-6 12 5 20 0s12 4 20 0M8 78c12-7 16 6 28 0s14 5 24-1 12 5 20 0M8 98c8-6 10 6 20 0M50 98c8-5 10 5 18 0"/><path d="M8 126c6-16 10 10 16-4s8 12 14-2 10 8 22 0" stroke="#da7756"/></svg><div class="qs-scan"></div></div><div class="qs-win qs-soft" style="left:48%;right:6%;top:20%;padding:1.2em .9em .6em"><div class="qs-tb"><div class="qs-fade f2 d0" style="grid-template-columns:1fr auto"><span class="qs-mut">Line</span><span>Trim</span></div><div class="qs-fade f2 d2" style="grid-template-columns:1fr auto"><span class="qs-mut">Output</span><span>41 MBF</span></div><div class="qs-fade f3 d0" style="grid-template-columns:1fr auto"><span class="qs-mut">Stopped</span><span>52 min</span></div><div class="qs-fade f3 d2" style="grid-template-columns:1fr auto"><span class="qs-mut">Reason</span><span>Chain</span></div></div></div></div></div></div></li><li class="sk" style="--i:1"><div class="sk-h"><span>During the shift</span><b>Throughput</b><i>2 of 4</i></div><div class="sk-b"><div class="dk-c"><h3>Track downtime by station</h3><p>Recovery and downtime are tracked by line, shift and product, and setup time is charged to the jobs that cause it.</p><a class="qv-more" href="deployment-daily-mill-reports.html">Daily mill reports <span class="arw">&rarr;</span></a></div><div class="qs-box"><div class="qs is1 is2 is3" data-t="200,1200,2300" role="img" aria-label="A mill line with boards queuing in front of the kiln"><div class="qs-mc qs-fade f1 d0" style="left:5%;width:14.5%">Log yard</div><div class="qs-mc qs-fade f1 d1" style="left:22.5%;width:14.5%">Head saw</div><div class="qs-mc qs-fade f1 d2" style="left:40%;width:14.5%">Edger</div><div class="qs-mc qs-fade f1 d3 hot" style="left:67%;width:13%">Kiln</div><div class="qs-mc qs-fade f1 d4" style="left:84%;width:13%">Planer</div><div class="qs-q" style="left:64.2%;transition-delay:0.00s"></div><div class="qs-q" style="left:61.9%;transition-delay:0.16s"></div><div class="qs-q" style="left:59.6%;transition-delay:0.32s"></div><div class="qs-q" style="left:57.3%;transition-delay:0.48s"></div><div class="qs-tag qs-fade f3" style="left:56%;top:62%">The kiln is the bottleneck</div></div></div></div></li><li class="sk" style="--i:2"><div class="sk-h"><span>Planning meeting</span><b>Schedule</b><i>3 of 4</i></div><div class="sk-b"><div class="dk-c"><h3>Run the plan with the fewest late orders</h3><p>Open orders are planned together against the stock and hours you have, and re-planned when something changes.</p><a class="qv-more" href="deployment-smart-scheduling.html">Smart scheduling <span class="arw">&rarr;</span></a></div><div class="qs-box"><div class="qs is1 is2 is3" data-t="300,1200,2100" role="img" aria-label="An order moved to the front of the production schedule"><div class="qs-win qs-soft" style="inset:16% 8% 23%;padding:1.4em 1.6em"><div class="qs-ttl">This week</div><div class="qs-gt"><span>Line 1</span><div><s class="sh" style="width:32%">Order 118</s><s class="mv">Order 121</s></div></div><div class="qs-gt"><span>Line 2</span><div><s style="left:0;width:46%">Order 119</s><s style="left:48%;width:30%">Order 122</s></div></div><div class="qs-gt"><span>Planer</span><div><s style="left:12%;width:52%">Order 120</s></div></div></div><div class="qs-tag qs-fade f3 d4" style="right:5%;bottom:17%">Ships two days sooner</div></div></div></div></li><li class="sk" style="--i:3"><div class="sk-h"><span>End of the week</span><b>Stock</b><i>4 of 4</i></div><div class="sk-b"><div class="dk-c"><h3>Find the stock that isn&rsquo;t moving</h3><p>Every item is tracked through each stage and aged against demand, using suppliers&rsquo; actual lead times.</p><a class="qv-more" href="deployment-live-inventory.html">Live inventory <span class="arw">&rarr;</span></a></div><div class="qs-box"><div class="qs is1 is2 is3 is4" data-t="300,900,1500,2300" role="img" aria-label="Stock by age, with the oldest picked out"><div class="qs-win qs-soft" style="inset:14% 8% 20%;padding:1.5em 1.7em"><div class="qs-ttl">How old is it?</div><div class="qs-ln qs-fade f1"><span style="width:8.2em">Under 90 days</span><div style="flex:1"><em style="display:block;--v:84%"></em></div></div><div class="qs-ln qs-fade f1 d2"><span style="width:8.2em">90 to 180</span><div style="flex:1"><em style="display:block;--v:46%"></em></div></div><div class="qs-ln qs-fade f2"><span style="width:8.2em">180 to 360</span><div style="flex:1"><em style="display:block;--v:30%"></em></div></div><div class="qs-ln qs-fade f3 hot"><span style="width:8.2em">Over a year</span><div style="flex:1"><em style="display:block;--v:62%"></em></div></div></div><div class="qs-tag qs-fade f4" style="right:5%;bottom:13%">Clear this first</div></div></div></div></li></ol>
+    <p class="qs-ill">Illustrative data.</p>
   </div>
 </section>
 
-<!-- PROOF -->
+<section class="on-dark tm-st">
+  <div class="container"><div class="qv-stats four"><div><b>4 a day</b><span>Updates to one mill&rsquo;s production tally</span></div><div><b>~1 sec</b><span>To re-plan a full order book</span></div><div><b>~3x</b><span>The stock a planning team could see</span></div><div><b>3 mills</b><span>Set up on one daily report</span></div></div></div>
+</section>
+
 <section class="bordered bg-white">
   <div class="container">
-    <div class="section-intro">
-      <span class="label reveal">// In practice</span>
-      <h2 class="reveal d1">A sawmill and remanufacturing operation</h2>
-    </div>
-    <div class="ex-grid reveal d2">
-      <div class="ex"><span class="who">// Before</span><p style="font-size:15.5px">Production tallies, shift reports and maintenance notes were written on paper and keyed once a month, so the plant was managed on numbers that were already several weeks old and the bottleneck was a matter of opinion.</p></div>
-      <div class="ex"><span class="who">// With Quarri</span><p style="font-size:15.5px">Quarri reads the daily tallies and shift reports as they are written and joins them to the order book. Reading downtime properly put <b>78% of it on the trim line</b> rather than the saw everybody was watching, and the full remanufacturing ledger showed <b>set-up and knife changes at 46% of mill cost</b> against <b>28% for the cutting that adds the value</b>. The order book now re-solves against real capacity in <b>about a second</b>. <a href="case-studies/inventory-and-remanufacturing.html">Read the case study</a>.</p></div>
-    </div>
+    <div class="section-intro" style="margin-bottom:0"><span class="label reveal">// Also built</span><h2 class="reveal d1">Other apps <span class="coral">for operations teams.</span></h2></div>
+    <div class="al"><div><h3>Days of logs</h3><p>What each yard holds, what&rsquo;s coming, and the day it runs out.</p></div><div><h3>Maintenance</h3><p>Jobs planned around production, with the history of every machine.</p></div><div><h3>Kilns</h3><p>What&rsquo;s in each kiln, how long it has been there and what comes next.</p></div></div>
   </div>
 </section>
 
-<!-- ON THE ROADMAP -->
-<section>
+<section id="alerts" class="on-dark al-s">
   <div class="container">
-    <div class="soon-block reveal">
-      <div>
-        <span class="sb-tag">Coming soon</span>
-        <h3>Agents that order and reschedule.</h3>
-        <p>Everything above works out the answer and hands it to you. The next step is letting it act. An agent that drafts the purchase order when cover runs short against the open book, and re-cuts the week when a run overruns or a late delivery changes the picture. You approve a decision instead of assembling one.</p>
-        <ul><li>Purchase orders drafted when cover runs short</li><li>The week re-cut when a run overruns</li><li>Every action proposed for approval, never taken quietly</li></ul>
-      </div>
-      <div class="sb-vis">
-        <div class="wf-panel">
-          <div class="pt"><span>// In design</span><em>not yet deployed</em></div>
-          <svg viewBox="0 0 360 130" aria-hidden="true"><text x="6" y="12" class="mono-s">THIS WEEK</text><text x="96" y="12" class="mono-s">MON</text><text x="274" y="12" class="mono-s">FRI</text><line x1="6" y1="18" x2="354" y2="18" stroke="rgba(255,255,255,.14)"/><g class="dr-up" style="animation-delay:0.10s"><text x="6" y="39" class="mono-s">LINE 1</text><rect x="96" y="30" width="200" height="12" rx="2" fill="rgba(255,255,255,.05)"/><rect x="116" y="30" width="68" height="12" rx="2" fill="none" stroke="rgba(255,255,255,.30)" stroke-dasharray="2 3"/><rect x="116" y="30" width="104" height="12" rx="2" fill="#c0392b" class="dr-bar" style="animation-delay:0.16s"/></g><g class="dr-up" style="animation-delay:0.20s"><text x="6" y="60" class="mono-s">ORD-2294</text><rect x="96" y="51" width="200" height="12" rx="2" fill="rgba(255,255,255,.05)"/><rect x="192" y="51" width="44" height="12" rx="2" fill="none" stroke="rgba(255,255,255,.30)" stroke-dasharray="2 3"/><rect x="132" y="51" width="44" height="12" rx="2" fill="#2d8a4e" class="dr-bar" style="animation-delay:0.26s"/></g><g class="dr-up" style="animation-delay:0.30s"><text x="6" y="81" class="mono-s">ORD-2297</text><rect x="96" y="72" width="200" height="12" rx="2" fill="rgba(255,255,255,.05)"/><rect x="220" y="72" width="52" height="12" rx="2" fill="none" stroke="rgba(255,255,255,.30)" stroke-dasharray="2 3"/><rect x="228" y="72" width="52" height="12" rx="2" fill="#2d8a4e" class="dr-bar" style="animation-delay:0.36s"/></g><g class="dr-up" style="animation-delay:0.40s"><text x="6" y="102" class="mono-s">ORD-2291</text><rect x="96" y="93" width="200" height="12" rx="2" fill="rgba(255,255,255,.05)"/><rect x="104" y="93" width="24" height="12" rx="2" fill="#2d8a4e" class="dr-bar" style="animation-delay:0.46s"/></g><text x="6" y="124" class="mono-s">DASHED IS WHERE IT SAT &middot; SOLID IS WHAT THE AGENT PROPOSES</text></svg>
-          <p class="cap">A run overruns and the week is re-cut around it. A design sketch rather than a screenshot: not deployed today, and every action would come to you for approval.</p>
-        </div>
-      </div>
-    </div>
+    <div><span class="label">// Alerts</span><h2>An email when <span class="coral">something changes.</span></h2><p>You choose what to watch and who gets told. Each alert links to the page behind it.</p></div>
+    <ol class="al-f"><li class="reveal"><span>05:50</span><div><b>Hemlock below five days at Mill B</b><small>Next delivery is due on Friday</small></div></li><li class="reveal"><span>08:40</span><div><b>Debarker chain is three days overdue</b><small>Planned for tonight&rsquo;s crew</small></div></li><li class="reveal"><span>11:45</span><div><b>Trim line stopped for 20 minutes</b><small>Third time this week</small></div></li><li class="reveal"><span>14:30</span><div><b>Kiln 3 finishes tomorrow</b><small>Two charges ready to load</small></div></li></ol>
   </div>
 </section>
 
-<!-- ADJACENT LINKS -->
-<section>
+<section class="bordered bg-white">
   <div class="container">
-    <div class="section-intro" style="margin-bottom:clamp(24px,3vw,40px)">
-      <span class="label reveal">// Where to next</span>
-      <h2 class="reveal d1">The rest of <span class="coral">the picture.</span></h2>
-    </div>
-    <div class="xlinks reveal d1">
-      <a href="finance-and-strategy-teams.html" class="xlink" style="background-image:url(images/opt/pexels-nc-farm-bureau-mark-12278572-sm.webp)">
-        <div class="xin"><span class="xd">// The other side of the house</span><h3>Finance &amp; Strategy</h3><span class="xgo">Explore &rarr;</span></div>
-      </a>
-      <a href="how-it-works.html" class="xlink" style="background-image:url(images/opt/forestry-vertical-page-1-sm.webp)">
-        <div class="xin"><span class="xd">// Under the hood</span><h3>How it works</h3><span class="xgo">Explore &rarr;</span></div>
-      </a>
-    </div>
+    <article class="qs-row alt" style="margin-top:0">
+      <div class="qs-copy"><span class="label">// Ask it anything</span><h3 style="margin-top:14px">Questions it answers</h3><ul class="tl-q"><li>What stopped the line most this week?</li><li>What has been in the yard too long?</li><li>Which orders are at risk?</li><li>How did nights compare with days?</li></ul></div>
+      <div class="qs-box"><div class="qs is1 is2 is3" data-t="300,2100,2700" role="img" aria-label="The three biggest causes of lost time this week"><div class="qs-win qs-soft" style="left:8%;top:10%;padding:.95em 1.2em;font-size:1.06em"><span class="qs-type t1">What stopped the line most this week?</span></div><div class="qs-win qs-soft" style="left:8%;right:8%;top:30%;bottom:12%;padding:1.5em 1.7em"><div class="qs-ttl">Minutes lost</div><div class="qs-ln qs-fade f3 hot"><span style="width:7.500em">Trim chain</span><div style="flex:1"><em style="display:block;--v:86%"></em></div><b style="font-weight:400">212</b></div><div class="qs-ln qs-fade f2 d1"><span style="width:7.500em">Blade change</span><div style="flex:1"><em style="display:block;--v:46%"></em></div><b style="font-weight:400">118</b></div><div class="qs-ln qs-fade f2 d2"><span style="width:7.500em">No logs</span><div style="flex:1"><em style="display:block;--v:30%"></em></div><b style="font-weight:400">74</b></div></div></div></div>
+    </article>
   </div>
 </section>
 
-<!-- CTA -->
-<!-- READING:START, generated by _sync_corpus.py, do not hand-edit -->
-<section class="bordered reading-for">
+<section class="bordered">
   <div class="container">
-    <span class="label">// Reading for operations</span>
-    <div class="hub-grid" style="margin-top:22px"><a class="hub-card" href="insights/how-are-forestry-and-lumber-companies-using-ai-in-2026.html" data-aud="Operations"><span class="hc-t">How are forestry and lumber companies using AI in 2026?</span><span class="hc-d">On machines and imagery, and in decisions such as matching production to demand. What 2026&#x27;s public record lacks is a measured result.</span></a><a class="hub-card" href="insights/what-is-the-difference-between-an-erp-a-wms-and-a-data-platform.html" data-aud="Operations"><span class="hc-t">What is the difference between an ERP, a WMS and a data platform?</span><span class="hc-d">They record the same stock at different grains. The WMS knows where it is, the ERP what it is worth, and a data platform keeps both over time.</span></a><a class="hub-card" href="insights/how-do-you-check-that-ai-read-a-document-correctly.html" data-aud="Operations"><span class="hc-t">How do you check that AI read a document correctly?</span><span class="hc-d">With checks that don&#x27;t depend on a person spotting the error: the document&#x27;s own arithmetic, a match to other records, and review against the source image.</span></a><a class="hub-card" href="insights/what-should-happen-when-ai-cant-read-a-document.html" data-aud="Operations"><span class="hc-t">What should happen when AI can&#x27;t read a document?</span><span class="hc-d">It should say so, give a reason and send the document to a queue, never guess. Then the reasons become data that shows which senders and forms to fix.</span></a><a class="hub-card" href="insights/can-ai-optimise-purchase-orders-across-suppliers.html" data-aud="Operations"><span class="hc-t">Can AI optimise purchase orders across suppliers?</span><span class="hc-d">Yes, where there is a choice and the data compares. At one lumber manufacturer about 7 in 10 stocked items had one supplier; start with the data.</span></a><a class="hub-card" href="insights/how-clean-does-data-need-to-be-before-ai-is-useful.html" data-aud="Operations"><span class="hc-t">How clean does data need to be before AI is useful?</span><span class="hc-d">Clean enough for the question. For totals, systematic errors across many rows matter more than typos, and automated cleaning handles them worst.</span></a></div>
-    <a class="hub-more" href="insights.html">All insights &rarr;</a>
+    <article class="qs-row" style="margin-top:0">
+      <div class="qs-copy"><span class="label">// In practice</span><h3 style="margin-top:14px">Connected stock planning</h3><p>We replaced a hand-loaded stock count with a connected feed for one planning team. Their board now shows around three times as much stock.</p>
+        <div class="qs-btns" style="margin-top:28px"><a href="case-studies/inventory-and-remanufacturing.html" class="btn btn-primary">Read the case study <span class="arw">&rarr;</span></a></div></div>
+      <div class="tl-ph" role="img" aria-label="Packs of lumber in a warehouse" style="background-image:url('images/opt/lumber-warehouse-packs.webp')"></div>
+    </article>
   </div>
 </section>
-<!-- READING:END -->
 
-<section class="on-dark cta cta-forest" style="background-image:url('images/opt/stacked-logs-2.webp')">
+<section class="bordered bg-white">
+  <div class="container">
+    <div class="section-intro" style="margin-bottom:0"><span class="label reveal">// By operation</span><h2 class="reveal d1">Who we <span class="coral">work with.</span></h2></div>
+    <div class="vcs fourup"><a href="forest-management.html" class="vc"><div class="vp" role="img" aria-label="Dense stand of tall conifers" style="background-image:url('images/opt/forestry-vertical-page-1.webp')"><h3>Forest Management</h3></div></a><a href="sawmills.html" class="vc"><div class="vp" role="img" aria-label="Packs of sawn lumber in a mill yard" style="background-image:url('images/opt/oak-packs-grade-tag.webp')"><h3>Sawmills</h3></div></a><a href="wood-products.html" class="vc"><div class="vp" role="img" aria-label="Operator running a CNC milling machine" style="background-image:url('images/opt/pexels-mandiri-abadi-396768996-14805033.webp')"><h3>Wood Products</h3></div></a><a href="pulp-paper-packaging.html" class="vc"><div class="vp" role="img" aria-label="Rolls of kraft paper" style="background-image:url('images/opt/kraft-paper-rolls.webp')"><h3>Pulp, Paper &amp; Packaging</h3></div></a></div>
+  </div>
+</section>
+
+<section class="bordered bg-white">
+  <div class="container">
+    <div class="section-intro" style="margin-bottom:0"><span class="label reveal">// Reading</span><h2 class="reveal d1">For operations <span class="coral">teams.</span></h2></div>
+    <div class="qv-list rd" style="margin-top:34px"><a href="insights/how-are-forestry-and-lumber-companies-using-ai-in-2026.html"><span>How are forestry and lumber companies using AI in 2026?</span><span class="arw">&rarr;</span></a><a href="insights/what-is-the-difference-between-an-erp-a-wms-and-a-data-platform.html"><span>What is the difference between an ERP, a WMS and a data platform?</span><span class="arw">&rarr;</span></a><a href="insights/how-do-you-check-that-ai-read-a-document-correctly.html"><span>How do you check that AI read a document correctly?</span><span class="arw">&rarr;</span></a><a href="insights/what-should-happen-when-ai-cant-read-a-document.html"><span>What should happen when AI can&#x27;t read a document?</span><span class="arw">&rarr;</span></a><a href="insights/can-ai-optimise-purchase-orders-across-suppliers.html"><span>Can AI optimise purchase orders across suppliers?</span><span class="arw">&rarr;</span></a><a href="insights/how-clean-does-data-need-to-be-before-ai-is-useful.html"><span>How clean does data need to be before AI is useful?</span><span class="arw">&rarr;</span></a></div>
+  </div>
+</section>
+
+<section class="on-dark cta cta-forest" style="background-image:url('images/opt/lumber-packs-timber-shed.webp')">
   <div class="container">
     <h2 class="display reveal">See it on <span class="coral">your own data.</span></h2>
-    <p class="lead reveal d1">Live in two weeks, on the systems you already run.</p>
+    <p class="lead reveal d1">Quarri live on your ERP within 30 days.</p>
     <div class="hero-cta reveal d2">
-      <a href="book-a-demo.html" class="btn btn-primary">Request a demo <span class="arw">&rarr;</span></a>
+      <a href="book-a-demo.html" class="btn btn-primary">Book a call <span class="arw">&rarr;</span></a>
       <a href="how-it-works.html" class="btn btn-ghost">How it works <span class="arw">&rarr;</span></a>
     </div>
   </div>
@@ -509,7 +301,7 @@
       <div>
         <h4>Platform</h4>
         <ul>
-          <li><a href="index.html#platform">Quarri Platform</a></li>
+          <li><a href="platform.html">Quarri Platform</a></li>
           <li><a href="how-it-works.html">How We Work</a></li>
           <li><a href="security.html">Security</a></li>
           <li><a href="pricing.html">Pricing</a></li>
@@ -533,10 +325,12 @@
           <li><a href="case-studies.html">Case studies</a></li>
           <li><a href="insights.html">Insights</a></li>
           <li><a href="faq.html">FAQ</a></li>
-          <li><a href="book-a-demo.html">Request a demo</a></li>
-          <li><a href="https://app.quarri.ai/signup">Start free</a></li>
+          <li><a href="support.html">Support</a></li>
+          <li><a href="book-a-demo.html">Book a call</a></li>
+          <li><a href="https://app.quarri.ai/signup">Try Quarri free</a></li>
           <li><a href="privacy.html">Privacy</a></li>
           <li><a href="terms.html">Terms</a></li>
+          <li><a href="free-tier-terms.html">Free tier terms</a></li>
           <li><a href="https://www.linkedin.com/company/quarri" rel="me noopener" target="_blank">LinkedIn</a></li>
         </ul>
       </div>
@@ -594,7 +388,8 @@
   }
 })();
 </script>
-<script src="assets/consent.js?v=153" defer></script>
-<script src="assets/blueprint.js?v=153" defer></script>
+<script src="assets/scenes.js?v=245" defer></script>
+<script src="assets/consent.js?v=245" defer></script>
+<script src="assets/blueprint.js?v=245" defer></script>
 </body>
 </html>

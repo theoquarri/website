@@ -35,8 +35,9 @@
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap"></noscript>
-<link rel="stylesheet" href="../styles.css?v=153">
-<link rel="stylesheet" href="../components.css?v=153">
+<link rel="stylesheet" href="../styles.css?v=245">
+<link rel="stylesheet" href="../components.css?v=245">
+<meta name="quarri-modified" content="2026-12-17">
 <meta name="quarri-corpus" content="article">
 <meta name="quarri-section" content="Research through a data lens">
 <meta name="quarri-section-url" content="https://quarri.ai/insights/research-through-a-data-lens.html">
@@ -46,6 +47,7 @@
 <meta name="quarri-hero" content="https://quarri.ai/images/opt/long-log-deck.webp">
 <meta name="quarri-hero-alt" content="A long deck of logs running beside a track in a mill yard">
 <link rel="preload" as="image" href="../images/opt/long-log-deck.webp" fetchpriority="high">
+<script src="../assets/slide.js?v=245"></script>
 
 <script type="application/ld+json" id="quarri-schema">
 {
@@ -155,7 +157,8 @@
       "breadcrumb": {
         "@id": "https://quarri.ai/insights/what-has-computer-vision-achieved-in-log-yards.html#breadcrumb"
       },
-      "datePublished": "2026-09-28"
+      "datePublished": "2026-09-28",
+      "dateModified": "2026-12-17"
     },
     {
       "@type": "Person",
@@ -211,8 +214,8 @@
       <div class="nav-group">
         <a href="../how-it-works.html" tabindex="0" data-t="open" onclick="if(innerWidth<=1080){event.preventDefault();this.parentNode.classList.toggle(this.dataset.t)}">How it works</a>
         <div class="nav-pop">
-          <a class="np-ic" href="../index.html#platform"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
-          <a class="np-ic" href="../how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">A layer, not a migration</span></a>
+          <a class="np-ic" href="../platform.html"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
+          <a class="np-ic" href="../how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">From first connection to training</span></a>
         </div>
       </div>
       <div class="nav-group">
@@ -239,15 +242,15 @@
         </div>
       </div>
       <a href="../about.html">About</a>
-      <a href="https://app.quarri.ai/signup" class="nav-login">Sign in</a>
-      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Start free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="../book-a-demo.html">Request a demo <span class="arw" aria-hidden="true">&rarr;</span></a></span>
+      <a href="https://app.quarri.ai/login" class="nav-login">Sign in</a>
+      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Try Quarri free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="../book-a-demo.html">Book a call <span class="arw" aria-hidden="true">&rarr;</span></a></span>
     </nav>
   </div>
 </header>
 
 <div role="img" aria-label="A long deck of logs running beside a track in a mill yard" class="art-hero" style="background-image:url('../images/opt/long-log-deck.webp')">
   <div class="in">
-    <span class="meta">Research through a data lens &middot; 28 Sep 2026</span>
+    <span class="meta">Research through a data lens &middot; 28 Sep 2026 &middot; Updated Dec 2026</span>
     <h1>What has computer vision achieved in log yards?</h1>
     <p class="byline">Theo Leslie &middot; 4 min read</p>
   </div>
@@ -257,8 +260,8 @@
   <a class="art-back" href="research-through-a-data-lens.html">&larr; Research through a data lens</a>
 
   <p class="standfirst">Accurate measurement where the images are controlled, and weak detection where they aren't. A 2024 study that photographed log ends with reference markers measured a whole truckload's volume within 1.20% and single diameters within 0.73% in a forestry test. Another 2024 study built a machine-vision sorting line for small logs, with diameter errors averaging 1.12 mm and sorting accuracy above 95%. By contrast, a low-cost 2025 model working from ordinary forest and trailer photographs found under 60% of the logs in its test images and reported no measured diameter error. We read the two 2024 studies from their abstracts.</p>
-  <h2>What the usual answer says</h2>
-  <p>Searching the exact question returns pages about computer vision in container and truck yards: licence plates, trailer IDs and safety. Log yards barely appear. The general claim is that vision counts, measures and scales logs. The research supports that for some set-ups and not others.</p>
+  <h2>Claims for vision in log yards</h2>
+  <p>Little is published about log yards specifically. The general claim is that vision counts, measures and scales logs. The research supports that for some set-ups and not others.</p>
   <figure class="art-fig">
   <svg viewBox="0 0 720 360" role="img" aria-label="Three computer vision results: log ends with markers (truckload volume error 1.20%, diameter error 0.73%), a sorting line (diameter error 1.12 mm, sorting accuracy above 95%), and ordinary photographs (recall 0.577, no measured diameter error)">
     <defs><marker id="ah-154" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#888888"/></marker><marker id="ahc-154" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#da7756"/></marker></defs>
@@ -293,18 +296,18 @@
   </svg>
   <figcaption>Where capture is controlled, by markers or a fixed station, errors sit near 1%. From ordinary photographs, the model found under 60% of the logs and reported no diameter error at all. Diagram: Quarri.</figcaption>
 </figure>
-  <h2>Controlled capture: log ends and sorting lines</h2>
+  <h2>Results with fixed cameras and markers</h2>
   <p>Lu and colleagues, in <a href="https://doi.org/10.3390/f15050755" target="_blank" rel="noopener">Forests in 2024</a>, combined two networks to find and segment log ends in photographs. They added a visual marker system "to estimate the camera position during image acquisition", reducing distortion from the shooting angle. In a forestry test, "the measurement errors for the volume of an entire truckload of logs and a single log diameter are 1.20% and 0.73%, respectively". The authors say these are within the industry standards they used.</p>
   <p>Ding and colleagues, also in <a href="https://doi.org/10.3390/f15020387" target="_blank" rel="noopener">Forests in 2024</a>, built a sorting line where logs pass fixed cameras. The paper reports that "The absolute error in diameter detection for the sorting line averages 1.12 mm". Sorting accuracy exceeds 95%, and the line handles logs from 60 to 300 mm across, at 120,000 to 130,000 cubic metres a year.</p>
-  <h2>Uncontrolled capture: ordinary photographs</h2>
+  <h2>Results from ordinary photographs</h2>
   <p>A <a href="https://arxiv.org/abs/2507.17219" target="_blank" rel="noopener">July 2025 preprint</a> by Hasanzadeh Fard, Hasanzadeh Fard and Jonoobi set out to estimate "timber log diameter using standard RGB images captured under real-world working conditions", without "expensive sensors or controlled environments". The model was fine-tuned on a subset of a public dataset whose images come from dashcams in forests, at roadsides and on trailers. On a test of 21 images with 208 logs, it reached "a precision of 0.656, recall of 0.577", so it found under 60% of the logs present. On the stricter localisation measure, mAP@0.5:0.95, it scored 0.356.</p>
   <p>The paper contradicts itself on this. Its results call the performance "strong" and describe "minimal false positives or missed detections", beside a recall that misses four logs in ten. Its methods promise diameter "bin accuracy" against manual labels, but the results report none. Diameter ranges only "appeared visually consistent".</p>
   <p>Better-resourced work on ordinary imagery is growing. <a href="https://arxiv.org/abs/2501.07360" target="_blank" rel="noopener">TimberVision</a>, released in 2025, has "more than 2k annotated RGB images containing a total of 51k trunk components", aimed at forestry machines rather than yards.</p>
-  <h2>Reading it through a data lens</h2>
+  <h2>Why the camera set-up decides accuracy</h2>
   <p>The pattern is about capture. Where the camera sees log ends at a known pose, or logs pass a fixed station, measurement reaches errors near 1%. Where it sees piles and trailers from wherever the camera happens to be, detection itself is unreliable. The reason is scale. A marker or a fixed station tells the model how many pixels make a centimetre. An ordinary photograph doesn't, and the 2025 authors note that box-based diameters "can be affected by camera angles, overlapping objects, or inconsistent scaling, which may reduce accuracy in real-world use". Better models don't remove that problem; better capture does. A <a href="https://doi.org/10.3390/f15071243" target="_blank" rel="noopener">2024 review of 33 studies</a> adds a warning: "comparing performance across studies proved challenging due to varying goals and metrics". A yard should compare any system on its own logs, with measured error.</p>
-  <h2>Where it touches an operation</h2>
+  <h2>Check camera counts against scale tickets</h2>
   <p>The check is reconciliation. Where scale tickets carry piece counts and volumes, a camera system's counts and volumes can be set against them load by load. Differences show whether the system misses logs or mismeasures them, and on which loads.</p>
-  <h2>What we cannot take from it</h2>
+  <h2>How far these results transfer</h2>
   <p>We read the two 2024 studies from their abstracts. Both used conditions of their own choosing, small logs in one case, and neither result transfers directly to a different yard, species or camera. The 2025 preprint is a single small test.</p>
   <p><a href="../sawmills.html">Quarri for sawmills</a> is built around how a sawmill runs, from log intake to shipped order.</p>
 
@@ -334,8 +337,8 @@
 <section class="on-dark cta cta-forest" style="background-image:url('../images/opt/pexels-nc-farm-bureau-mark-12278574.webp')">
   <div class="container">
     <h2 class="display reveal">See it on <span class="coral">your own data.</span></h2>
-    <p class="lead reveal d1">Live in two weeks, on the systems you already run.</p>
-    <div class="hero-cta reveal d2"><a href="../book-a-demo.html" class="btn btn-primary">Request a demo <span class="arw">&rarr;</span></a></div>
+    <p class="lead reveal d1">Quarri live on your ERP within 30 days.</p>
+    <div class="hero-cta reveal d2"><a href="../book-a-demo.html" class="btn btn-primary">Book a call <span class="arw">&rarr;</span></a></div>
   </div>
 </section>
 
@@ -349,9 +352,10 @@
       <div>
         <h4>Platform</h4>
         <ul>
-          <li><a href="../index.html#platform">Modules</a></li>
+          <li><a href="../platform.html">Quarri Platform</a></li>
           <li><a href="../how-it-works.html">How We Work</a></li>
           <li><a href="../security.html">Security</a></li>
+          <li><a href="../pricing.html">Pricing</a></li>
         </ul>
       </div>
       <div>
@@ -360,17 +364,24 @@
           <li><a href="../forest-management.html">Forest Management</a></li>
           <li><a href="../sawmills.html">Sawmills</a></li>
           <li><a href="../wood-products.html">Wood Products</a></li>
+          <li><a href="../pulp-paper-packaging.html">Pulp, Paper &amp; Packaging</a></li>
+          <li><a href="../finance-and-strategy-teams.html">Finance &amp; Strategy</a></li>
+          <li><a href="../operations-teams.html">Operations</a></li>
         </ul>
       </div>
       <div>
         <h4>Company</h4>
         <ul>
           <li><a href="../about.html">About</a></li>
+          <li><a href="../case-studies.html">Case studies</a></li>
           <li><a href="../insights.html">Insights</a></li>
-          <li><a href="../pricing.html">Pricing</a></li>
           <li><a href="../faq.html">FAQ</a></li>
-          <li><a href="../book-a-demo.html">Request a demo</a></li>
-          <li><a href="https://app.quarri.ai/signup">Start free</a></li>
+          <li><a href="../support.html">Support</a></li>
+          <li><a href="../book-a-demo.html">Book a call</a></li>
+          <li><a href="https://app.quarri.ai/signup">Try Quarri free</a></li>
+          <li><a href="../privacy.html">Privacy</a></li>
+          <li><a href="../terms.html">Terms</a></li>
+          <li><a href="../free-tier-terms.html">Free tier terms</a></li>
           <li><a href="https://www.linkedin.com/company/quarri" rel="me noopener" target="_blank">LinkedIn</a></li>
         </ul>
       </div>
@@ -393,7 +404,7 @@
   } else { els.forEach(function(e){e.classList.add('in')}); }
 })();
 </script>
-<script src="../assets/consent.js?v=153" defer></script>
-<script src="../assets/blueprint.js?v=153" defer></script>
+<script src="../assets/consent.js?v=245" defer></script>
+<script src="../assets/blueprint.js?v=245" defer></script>
 </body>
 </html>

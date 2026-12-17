@@ -35,8 +35,9 @@
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap"></noscript>
-<link rel="stylesheet" href="../styles.css?v=153">
-<link rel="stylesheet" href="../components.css?v=153">
+<link rel="stylesheet" href="../styles.css?v=245">
+<link rel="stylesheet" href="../components.css?v=245">
+<meta name="quarri-modified" content="2026-12-17">
 <meta name="quarri-corpus" content="article">
 <meta name="quarri-section" content="AI in forestry and lumber">
 <meta name="quarri-section-url" content="https://quarri.ai/insights/ai-in-forestry-and-lumber.html">
@@ -46,6 +47,7 @@
 <meta name="quarri-hero" content="https://quarri.ai/images/opt/log-deck-rows-aerial.webp">
 <meta name="quarri-hero-alt" content="Aerial view of long rows of log decks in a forested valley">
 <link rel="preload" as="image" href="../images/opt/log-deck-rows-aerial.webp" fetchpriority="high">
+<script src="../assets/slide.js?v=245"></script>
 
 <script type="application/ld+json" id="quarri-schema">
 {
@@ -155,7 +157,8 @@
       "breadcrumb": {
         "@id": "https://quarri.ai/insights/what-does-deterministic-mean-for-ai-on-financial-data.html#breadcrumb"
       },
-      "datePublished": "2026-09-28"
+      "datePublished": "2026-09-28",
+      "dateModified": "2026-12-17"
     },
     {
       "@type": "Person",
@@ -211,8 +214,8 @@
       <div class="nav-group">
         <a href="../how-it-works.html" tabindex="0" data-t="open" onclick="if(innerWidth<=1080){event.preventDefault();this.parentNode.classList.toggle(this.dataset.t)}">How it works</a>
         <div class="nav-pop">
-          <a class="np-ic" href="../index.html#platform"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
-          <a class="np-ic" href="../how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">A layer, not a migration</span></a>
+          <a class="np-ic" href="../platform.html"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
+          <a class="np-ic" href="../how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">From first connection to training</span></a>
         </div>
       </div>
       <div class="nav-group">
@@ -239,15 +242,15 @@
         </div>
       </div>
       <a href="../about.html">About</a>
-      <a href="https://app.quarri.ai/signup" class="nav-login">Sign in</a>
-      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Start free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="../book-a-demo.html">Request a demo <span class="arw" aria-hidden="true">&rarr;</span></a></span>
+      <a href="https://app.quarri.ai/login" class="nav-login">Sign in</a>
+      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Try Quarri free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="../book-a-demo.html">Book a call <span class="arw" aria-hidden="true">&rarr;</span></a></span>
     </nav>
   </div>
 </header>
 
 <div role="img" aria-label="Aerial view of long rows of log decks in a forested valley" class="art-hero" style="background-image:url('../images/opt/log-deck-rows-aerial.webp')">
   <div class="in">
-    <span class="meta">AI in forestry and lumber &middot; 28 Sep 2026</span>
+    <span class="meta">AI in forestry and lumber &middot; 28 Sep 2026 &middot; Updated Dec 2026</span>
     <h1>What does &quot;deterministic&quot; mean, and why does it matter for AI on financial data?</h1>
     <p class="byline">Theo Leslie &middot; 4 min read</p>
   </div>
@@ -257,8 +260,8 @@
   <a class="art-back" href="ai-in-forestry-and-lumber.html">&larr; AI in forestry and lumber</a>
 
   <p class="standfirst">A deterministic system gives the same output every time it is given the same input. A spreadsheet formula is deterministic, and so is a saved database query. A language model, as usually served, is not, even at the setting meant to make it so. For financial data this matters because a figure that can change between two identical requests can't be reproduced for an auditor, a lender or a finance lead. The fix is to keep each reportable figure in a defined, stored calculation that the AI selects and explains. A query the AI writes fresh each time is only as repeatable as its text, so that text has to be saved and reused too.</p>
-  <h2>What the usual answer says</h2>
-  <p>The pages that rank for this question are mostly vendors arguing for governed, rule-based calculation. <a href="https://chata.ai/resources/blog/the-complete-guide-to-deterministic-ai-analytics" target="_blank" rel="noopener">One analytics vendor's guide</a> contrasts generative AI, whose output it describes as variable from run to run, with its own "Same answer every time" and "Full query traceability". That is the right direction. None of the top results shows how far a model's own output varies, or separates repeatable from correct.</p>
+  <h2>Vendors' case for rule-based calculation</h2>
+  <p>Most published explanations are vendors arguing for governed, rule-based calculation. <a href="https://chata.ai/resources/blog/the-complete-guide-to-deterministic-ai-analytics" target="_blank" rel="noopener">One analytics vendor's guide</a> contrasts generative AI, whose output it describes as variable from run to run, with its own "Same answer every time" and "Full query traceability". That is the right direction, but none of those we read shows how far a model's own output varies, or separates repeatable from correct.</p>
   <figure class="art-fig">
   <svg viewBox="0 0 720 284" role="img" aria-label="Two paths for one question: the model writes the figure in text and it can vary between runs, or the model chooses a defined metric that a stored query computes, giving the same figure every run">
     <defs><marker id="ah-033" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#888888"/></marker><marker id="ahc-033" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#da7756"/></marker></defs>
@@ -294,14 +297,14 @@
 </figure>
   <h2>What happens in practice</h2>
   <p>Horace He and colleagues at Thinking Machines Lab <a href="https://thinkingmachines.ai/blog/defeating-nondeterminism-in-llm-inference/" target="_blank" rel="noopener">published a test in September 2025</a>. They note that even at temperature zero, the setting meant to make a model pick its most likely word every time, "LLM APIs are still not deterministic in practice". They sampled 1,000 completions of a single prompt from a large open model at temperature zero. The result: "we generate 80 unique completions, with the most common of these occuring 78 times". The completions were identical for the first 102 tokens and then began to diverge.</p>
-  <p>The cause lies in how the inference software adds numbers. The order of additions changes with how requests are batched together on the server, and floating-point sums depend slightly on order. The authors show it can be fixed with batch-invariant settings, at a cost in speed, and open inference engines can offer that. Whether a hosted AI service exposes such a setting is a question to ask its provider.</p>
+  <p>The cause is how the inference software adds numbers. The order of additions changes with how requests are batched together on the server, and floating-point sums depend slightly on order. The authors show it can be fixed with batch-invariant settings, at a cost in speed, and open inference engines can offer that. Whether a hosted AI service exposes such a setting is a question to ask its provider.</p>
   <p>A prompt about a historical figure is not a margin report, and a short numeric answer has fewer tokens in which to drift than a long essay. The mechanism is the same, though, and a figure written out in text could drift.</p>
-  <h2>Repeatable is not the same as right</h2>
+  <h2>Repeatable answers can still be wrong</h2>
   <p>A deterministic model would still not make its numbers correct. A <a href="https://docs.getdbt.com/blog/semantic-layer-vs-text-to-sql-2026" target="_blank" rel="noopener">2026 benchmark from dbt Labs</a>, which sells a semantic layer, compared models writing their own SQL with models choosing from defined metrics. The authors wrote that with defined metrics the model "can't produce correct-looking numbers that are subtly different across runs : the logic is codified and deterministic". The same benchmark found accuracy higher with defined metrics, between 98.2% and 100% against 84.1% to 90.0% for SQL the models wrote themselves. The property a finance team needs is that each figure is defined and traceable. Repeatability follows from that.</p>
   <p>The trade-off, in dbt's words, is coverage: defined metrics "can only answer questions that fall within the scope of what's been modeled". A question outside them needs a new definition, or an ad-hoc query that is saved with its answer.</p>
   <h2>What to ask for</h2>
   <p>A figure meant to tie to another record is where this shows. From Quarri's own work with a sawmill: a daily production tally that took about a quarter of an hour by hand now takes a couple of minutes, and ties to the dollar against the manager's own sheet. For any figure like that, the questions to ask of an AI tool are which defined calculation produced it, and whether running it again on the same records gives the same result.</p>
-  <h2>When it doesn't apply</h2>
+  <h2>Drafting and exploratory questions</h2>
   <p>Drafting text, such as a summary of a contract or a first version of a supplier email, does not need determinism. Variation between drafts is harmless, and a person reads the result. Exploratory questions, where the aim is ideas rather than figures, don't need it either. And deterministic code can still be wrong, consistently, so it needs the same checks against control totals and record counts as any other figure.</p>
   <p><a href="../how-it-works.html">How Quarri works</a> explains the platform as a layer over existing systems, not a migration.</p>
 
@@ -309,7 +312,7 @@
 
   <div class="art-sources">
     <h2>Sources</h2>
-    <ol><li>He, Horace and Thinking Machines Lab, "Defeating Nondeterminism in LLM Inference", Connectionism, 10 September 2025: <a href="https://thinkingmachines.ai/blog/defeating-nondeterminism-in-llm-inference/" target="_blank" rel="noopener">thinkingmachines.ai</a></li><li>Ganz and Perigaud, "Semantic Layer vs. Text-to-SQL: 2026 Benchmark Update", dbt Labs, 7 April 2026: <a href="https://docs.getdbt.com/blog/semantic-layer-vs-text-to-sql-2026" target="_blank" rel="noopener">docs.getdbt.com</a></li><li>Chata.ai, "The Complete Guide to Deterministic AI Analytics", 8 June 2026: <a href="https://chata.ai/resources/blog/the-complete-guide-to-deterministic-ai-analytics" target="_blank" rel="noopener">chata.ai</a></li><li>Quarri evidence ledger, E18 (proven)</li></ol>
+    <ol><li>He, Horace and Thinking Machines Lab, "Defeating Nondeterminism in LLM Inference", Connectionism, 10 September 2025: <a href="https://thinkingmachines.ai/blog/defeating-nondeterminism-in-llm-inference/" target="_blank" rel="noopener">thinkingmachines.ai</a></li><li>Ganz and Perigaud, "Semantic Layer vs. Text-to-SQL: 2026 Benchmark Update", dbt Labs, 7 April 2026: <a href="https://docs.getdbt.com/blog/semantic-layer-vs-text-to-sql-2026" target="_blank" rel="noopener">docs.getdbt.com</a></li><li>Chata.ai, "The Complete Guide to Deterministic AI Analytics", 8 June 2026: <a href="https://chata.ai/resources/blog/the-complete-guide-to-deterministic-ai-analytics" target="_blank" rel="noopener">chata.ai</a></li></ol>
   </div>
 
   <p class="art-about">Quarri is an AI-native data platform for the timber supply chain. It connects buying, production, sales and inventory for forest management, sawmill, wood products and pulp, paper and packaging operators.</p>
@@ -331,8 +334,8 @@
 <section class="on-dark cta cta-forest" style="background-image:url('../images/opt/pexels-nc-farm-bureau-mark-12278574.webp')">
   <div class="container">
     <h2 class="display reveal">See it on <span class="coral">your own data.</span></h2>
-    <p class="lead reveal d1">Live in two weeks, on the systems you already run.</p>
-    <div class="hero-cta reveal d2"><a href="../book-a-demo.html" class="btn btn-primary">Request a demo <span class="arw">&rarr;</span></a></div>
+    <p class="lead reveal d1">Quarri live on your ERP within 30 days.</p>
+    <div class="hero-cta reveal d2"><a href="../book-a-demo.html" class="btn btn-primary">Book a call <span class="arw">&rarr;</span></a></div>
   </div>
 </section>
 
@@ -346,9 +349,10 @@
       <div>
         <h4>Platform</h4>
         <ul>
-          <li><a href="../index.html#platform">Modules</a></li>
+          <li><a href="../platform.html">Quarri Platform</a></li>
           <li><a href="../how-it-works.html">How We Work</a></li>
           <li><a href="../security.html">Security</a></li>
+          <li><a href="../pricing.html">Pricing</a></li>
         </ul>
       </div>
       <div>
@@ -357,17 +361,24 @@
           <li><a href="../forest-management.html">Forest Management</a></li>
           <li><a href="../sawmills.html">Sawmills</a></li>
           <li><a href="../wood-products.html">Wood Products</a></li>
+          <li><a href="../pulp-paper-packaging.html">Pulp, Paper &amp; Packaging</a></li>
+          <li><a href="../finance-and-strategy-teams.html">Finance &amp; Strategy</a></li>
+          <li><a href="../operations-teams.html">Operations</a></li>
         </ul>
       </div>
       <div>
         <h4>Company</h4>
         <ul>
           <li><a href="../about.html">About</a></li>
+          <li><a href="../case-studies.html">Case studies</a></li>
           <li><a href="../insights.html">Insights</a></li>
-          <li><a href="../pricing.html">Pricing</a></li>
           <li><a href="../faq.html">FAQ</a></li>
-          <li><a href="../book-a-demo.html">Request a demo</a></li>
-          <li><a href="https://app.quarri.ai/signup">Start free</a></li>
+          <li><a href="../support.html">Support</a></li>
+          <li><a href="../book-a-demo.html">Book a call</a></li>
+          <li><a href="https://app.quarri.ai/signup">Try Quarri free</a></li>
+          <li><a href="../privacy.html">Privacy</a></li>
+          <li><a href="../terms.html">Terms</a></li>
+          <li><a href="../free-tier-terms.html">Free tier terms</a></li>
           <li><a href="https://www.linkedin.com/company/quarri" rel="me noopener" target="_blank">LinkedIn</a></li>
         </ul>
       </div>
@@ -390,7 +401,7 @@
   } else { els.forEach(function(e){e.classList.add('in')}); }
 })();
 </script>
-<script src="../assets/consent.js?v=153" defer></script>
-<script src="../assets/blueprint.js?v=153" defer></script>
+<script src="../assets/consent.js?v=245" defer></script>
+<script src="../assets/blueprint.js?v=245" defer></script>
 </body>
 </html>

@@ -35,8 +35,9 @@
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap"></noscript>
-<link rel="stylesheet" href="../styles.css?v=153">
-<link rel="stylesheet" href="../components.css?v=153">
+<link rel="stylesheet" href="../styles.css?v=245">
+<link rel="stylesheet" href="../components.css?v=245">
+<meta name="quarri-modified" content="2026-12-17">
 <meta name="quarri-corpus" content="article">
 <meta name="quarri-section" content="Software and systems">
 <meta name="quarri-section-url" content="https://quarri.ai/insights/software-and-systems.html">
@@ -46,6 +47,7 @@
 <meta name="quarri-hero" content="https://quarri.ai/images/opt/ring-binders-paperwork.webp">
 <meta name="quarri-hero-alt" content="Overfull ring binders of printed paperwork stacked on a desk">
 <link rel="preload" as="image" href="../images/opt/ring-binders-paperwork.webp" fetchpriority="high">
+<script src="../assets/slide.js?v=245"></script>
 
 <script type="application/ld+json" id="quarri-schema">
 {
@@ -155,7 +157,8 @@
       "breadcrumb": {
         "@id": "https://quarri.ai/insights/what-is-the-difference-between-an-erp-a-wms-and-a-data-platform.html#breadcrumb"
       },
-      "datePublished": "2026-09-28"
+      "datePublished": "2026-09-28",
+      "dateModified": "2026-12-17"
     },
     {
       "@type": "Person",
@@ -211,8 +214,8 @@
       <div class="nav-group">
         <a href="../how-it-works.html" tabindex="0" data-t="open" onclick="if(innerWidth<=1080){event.preventDefault();this.parentNode.classList.toggle(this.dataset.t)}">How it works</a>
         <div class="nav-pop">
-          <a class="np-ic" href="../index.html#platform"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
-          <a class="np-ic" href="../how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">A layer, not a migration</span></a>
+          <a class="np-ic" href="../platform.html"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
+          <a class="np-ic" href="../how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">From first connection to training</span></a>
         </div>
       </div>
       <div class="nav-group">
@@ -239,15 +242,15 @@
         </div>
       </div>
       <a href="../about.html">About</a>
-      <a href="https://app.quarri.ai/signup" class="nav-login">Sign in</a>
-      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Start free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="../book-a-demo.html">Request a demo <span class="arw" aria-hidden="true">&rarr;</span></a></span>
+      <a href="https://app.quarri.ai/login" class="nav-login">Sign in</a>
+      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Try Quarri free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="../book-a-demo.html">Book a call <span class="arw" aria-hidden="true">&rarr;</span></a></span>
     </nav>
   </div>
 </header>
 
 <div role="img" aria-label="Overfull ring binders of printed paperwork stacked on a desk" class="art-hero" style="background-image:url('../images/opt/ring-binders-paperwork.webp')">
   <div class="in">
-    <span class="meta">Software and systems &middot; 28 Sep 2026</span>
+    <span class="meta">Software and systems &middot; 28 Sep 2026 &middot; Updated Dec 2026</span>
     <h1>What is the difference between an ERP, a WMS and a data platform?</h1>
     <p class="byline">Theo Leslie &middot; 4 min read</p>
   </div>
@@ -257,8 +260,8 @@
   <a class="art-back" href="software-and-systems.html">&larr; Software and systems</a>
 
   <p class="standfirst">They record the same stock at different grains. A warehouse management system (WMS) records where each unit is and every move it makes: dock, bay, pick, load. An ERP records what the stock is worth and which orders, receipts and invoices it belongs to. A data platform keeps copies of both, and of other systems, over time, so questions that span them can be answered. The difference that matters in practice is where two of them record the same event, and disagree. Many yards and mills have no separate WMS, and for them the same logic applies to the ERP and the mill or scale system.</p>
-  <h2>What the usual answer says</h2>
-  <p>Explanations of the three define them by function. The ERP runs finance, orders and purchasing. The WMS runs receiving, putaway, picking and shipping. The data platform stores and analyses data from many systems for reporting and AI. Those definitions are right, and some explainers note that the ERP holds inventory at a higher level than the warehouse system. They leave out why a business with several systems can still get a simple number wrong.</p>
+  <h2>The three systems by function</h2>
+  <p>Explanations of the three define them by function. The ERP runs finance, orders and purchasing. The WMS runs receiving, putaway, picking and shipping. The data platform stores and analyses data from many systems for reporting and AI. Some explainers add that the ERP holds inventory at a higher level than the warehouse system. They don't say why a business with several systems can still get a simple number wrong.</p>
   <figure class="art-fig">
   <svg viewBox="0 0 720 300" role="img" aria-label="One unit of lumber moving from a receiving dock to a bay to another branch and on to a sale, shown as three rows: what the WMS records, what the ERP records, and what the data platform keeps">
     <defs><marker id="ah-055" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#888888"/></marker><marker id="ahc-055" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#da7756"/></marker></defs>
@@ -305,7 +308,7 @@
   </svg>
   <figcaption>The WMS records places and moves, the ERP records value and documents, and the data platform keeps both over time and joins them. The transfer is where the two can disagree. Diagram: Quarri.</figcaption>
 </figure>
-  <h2>Three grains of one record</h2>
+  <h2>What each system records about the same stock</h2>
   <p>Vendor documentation shows the difference in grain. Microsoft's description of its <a href="https://learn.microsoft.com/en-us/dynamics365/supply-chain/warehousing/warehouse-management-overview" target="_blank" rel="noopener">warehouse management module</a>, as an example of the category, lists "full control of location stocking limits and location volumetrics" and "full traceability of workers' material handling". That is a record of places and movements, at the level of the bay and the scan.</p>
   <p>An ERP's inventory record is coarser in place and richer in money. It holds quantity by item and site, the value of each receipt, and the link to the order and the invoice. It is the record the accounts close on.</p>
   <p>A data platform sits beside both. The same vendor describes its <a href="https://learn.microsoft.com/en-us/fabric/fundamentals/microsoft-fabric-overview" target="_blank" rel="noopener">analytics platform</a> as one that "supports end‑to‑end data workflows, including data ingestion, transformation, real‑time stream processing, analytics, and reporting." Its job is to keep history from several systems and join them. Apart from reference tables, mappings and adjustments that people add, it mostly holds copies of records made elsewhere.</p>
@@ -317,7 +320,7 @@
   <h2>How to use the difference</h2>
   <p>Match each question to the grain that answers it: location and movement from the WMS or mill system, value and margin from the ERP, change over time across both from the data platform.</p>
   <p>Then, for every event recorded in more than one system, write down which system is the record for quantity and which for value, and how the other should agree with it. In our view that list is short, and it is where unexplained numbers are worth looking first.</p>
-  <h2>When it doesn't apply</h2>
+  <h2>Businesses with one or two systems</h2>
   <p>Small yards and mills without a WMS keep locations in the ERP or not at all, so the ERP is the only record and the question of disagreement does not arise. Some ERPs include warehouse modules, which reduces the number of systems without changing the grains. And a data platform is unnecessary where one system answers every question the business asks.</p>
   <p><a href="../operations-teams.html">Quarri for operations teams</a> is built for the people running the crews, the lines and the yard.</p>
 
@@ -325,7 +328,7 @@
 
   <div class="art-sources">
     <h2>Sources</h2>
-    <ol><li>Microsoft Learn, "Warehouse management overview", Dynamics 365 Supply Chain Management, updated 20 November 2025: <a href="https://learn.microsoft.com/en-us/dynamics365/supply-chain/warehousing/warehouse-management-overview" target="_blank" rel="noopener">learn.microsoft.com</a></li><li>Microsoft Learn, "What is Microsoft Fabric?", updated 31 March 2026: <a href="https://learn.microsoft.com/en-us/fabric/fundamentals/microsoft-fabric-overview" target="_blank" rel="noopener">learn.microsoft.com</a></li><li>Panorama Consulting Group, "The 2026 ERP Report": <a href="https://4439340.fs1.hubspotusercontent-na1.net/hubfs/4439340/Reports/ERP%20Report/2026-erp-report-panorama-consulting-group.pdf" target="_blank" rel="noopener">4439340.fs1.hubspotusercontent-na1.net</a></li><li>Quarri evidence ledger, E7 (proven)</li></ol>
+    <ol><li>Microsoft Learn, "Warehouse management overview", Dynamics 365 Supply Chain Management, updated 20 November 2025: <a href="https://learn.microsoft.com/en-us/dynamics365/supply-chain/warehousing/warehouse-management-overview" target="_blank" rel="noopener">learn.microsoft.com</a></li><li>Microsoft Learn, "What is Microsoft Fabric?", updated 31 March 2026: <a href="https://learn.microsoft.com/en-us/fabric/fundamentals/microsoft-fabric-overview" target="_blank" rel="noopener">learn.microsoft.com</a></li><li>Panorama Consulting Group, "The 2026 ERP Report": <a href="https://4439340.fs1.hubspotusercontent-na1.net/hubfs/4439340/Reports/ERP%20Report/2026-erp-report-panorama-consulting-group.pdf" target="_blank" rel="noopener">4439340.fs1.hubspotusercontent-na1.net</a></li></ol>
   </div>
 
   <p class="art-about">Quarri is an AI-native data platform for the timber supply chain. It connects buying, production, sales and inventory for forest management, sawmill, wood products and pulp, paper and packaging operators.</p>
@@ -347,8 +350,8 @@
 <section class="on-dark cta cta-forest" style="background-image:url('../images/opt/pexels-nc-farm-bureau-mark-12278574.webp')">
   <div class="container">
     <h2 class="display reveal">See it on <span class="coral">your own data.</span></h2>
-    <p class="lead reveal d1">Live in two weeks, on the systems you already run.</p>
-    <div class="hero-cta reveal d2"><a href="../book-a-demo.html" class="btn btn-primary">Request a demo <span class="arw">&rarr;</span></a></div>
+    <p class="lead reveal d1">Quarri live on your ERP within 30 days.</p>
+    <div class="hero-cta reveal d2"><a href="../book-a-demo.html" class="btn btn-primary">Book a call <span class="arw">&rarr;</span></a></div>
   </div>
 </section>
 
@@ -362,9 +365,10 @@
       <div>
         <h4>Platform</h4>
         <ul>
-          <li><a href="../index.html#platform">Modules</a></li>
+          <li><a href="../platform.html">Quarri Platform</a></li>
           <li><a href="../how-it-works.html">How We Work</a></li>
           <li><a href="../security.html">Security</a></li>
+          <li><a href="../pricing.html">Pricing</a></li>
         </ul>
       </div>
       <div>
@@ -373,17 +377,24 @@
           <li><a href="../forest-management.html">Forest Management</a></li>
           <li><a href="../sawmills.html">Sawmills</a></li>
           <li><a href="../wood-products.html">Wood Products</a></li>
+          <li><a href="../pulp-paper-packaging.html">Pulp, Paper &amp; Packaging</a></li>
+          <li><a href="../finance-and-strategy-teams.html">Finance &amp; Strategy</a></li>
+          <li><a href="../operations-teams.html">Operations</a></li>
         </ul>
       </div>
       <div>
         <h4>Company</h4>
         <ul>
           <li><a href="../about.html">About</a></li>
+          <li><a href="../case-studies.html">Case studies</a></li>
           <li><a href="../insights.html">Insights</a></li>
-          <li><a href="../pricing.html">Pricing</a></li>
           <li><a href="../faq.html">FAQ</a></li>
-          <li><a href="../book-a-demo.html">Request a demo</a></li>
-          <li><a href="https://app.quarri.ai/signup">Start free</a></li>
+          <li><a href="../support.html">Support</a></li>
+          <li><a href="../book-a-demo.html">Book a call</a></li>
+          <li><a href="https://app.quarri.ai/signup">Try Quarri free</a></li>
+          <li><a href="../privacy.html">Privacy</a></li>
+          <li><a href="../terms.html">Terms</a></li>
+          <li><a href="../free-tier-terms.html">Free tier terms</a></li>
           <li><a href="https://www.linkedin.com/company/quarri" rel="me noopener" target="_blank">LinkedIn</a></li>
         </ul>
       </div>
@@ -406,7 +417,7 @@
   } else { els.forEach(function(e){e.classList.add('in')}); }
 })();
 </script>
-<script src="../assets/consent.js?v=153" defer></script>
-<script src="../assets/blueprint.js?v=153" defer></script>
+<script src="../assets/consent.js?v=245" defer></script>
+<script src="../assets/blueprint.js?v=245" defer></script>
 </body>
 </html>

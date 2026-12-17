@@ -35,8 +35,9 @@
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap"></noscript>
-<link rel="stylesheet" href="../styles.css?v=153">
-<link rel="stylesheet" href="../components.css?v=153">
+<link rel="stylesheet" href="../styles.css?v=245">
+<link rel="stylesheet" href="../components.css?v=245">
+<meta name="quarri-modified" content="2026-12-17">
 <meta name="quarri-corpus" content="article">
 <meta name="quarri-section" content="Research through a data lens">
 <meta name="quarri-section-url" content="https://quarri.ai/insights/research-through-a-data-lens.html">
@@ -46,6 +47,7 @@
 <meta name="quarri-hero" content="https://quarri.ai/images/opt/paper-stack-clips.webp">
 <meta name="quarri-hero-alt" content="A tall stack of paper-clipped documents on a desk beside reading glasses">
 <link rel="preload" as="image" href="../images/opt/paper-stack-clips.webp" fetchpriority="high">
+<script src="../assets/slide.js?v=245"></script>
 
 <script type="application/ld+json" id="quarri-schema">
 {
@@ -155,7 +157,8 @@
       "breadcrumb": {
         "@id": "https://quarri.ai/insights/how-accurately-does-document-ai-read-handwritten-forms.html#breadcrumb"
       },
-      "datePublished": "2026-09-28"
+      "datePublished": "2026-09-28",
+      "dateModified": "2026-12-17"
     },
     {
       "@type": "Person",
@@ -211,8 +214,8 @@
       <div class="nav-group">
         <a href="../how-it-works.html" tabindex="0" data-t="open" onclick="if(innerWidth<=1080){event.preventDefault();this.parentNode.classList.toggle(this.dataset.t)}">How it works</a>
         <div class="nav-pop">
-          <a class="np-ic" href="../index.html#platform"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
-          <a class="np-ic" href="../how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">A layer, not a migration</span></a>
+          <a class="np-ic" href="../platform.html"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
+          <a class="np-ic" href="../how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">From first connection to training</span></a>
         </div>
       </div>
       <div class="nav-group">
@@ -239,15 +242,15 @@
         </div>
       </div>
       <a href="../about.html">About</a>
-      <a href="https://app.quarri.ai/signup" class="nav-login">Sign in</a>
-      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Start free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="../book-a-demo.html">Request a demo <span class="arw" aria-hidden="true">&rarr;</span></a></span>
+      <a href="https://app.quarri.ai/login" class="nav-login">Sign in</a>
+      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Try Quarri free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="../book-a-demo.html">Book a call <span class="arw" aria-hidden="true">&rarr;</span></a></span>
     </nav>
   </div>
 </header>
 
 <div role="img" aria-label="A tall stack of paper-clipped documents on a desk beside reading glasses" class="art-hero" style="background-image:url('../images/opt/paper-stack-clips.webp')">
   <div class="in">
-    <span class="meta">Research through a data lens &middot; 28 Sep 2026</span>
+    <span class="meta">Research through a data lens &middot; 28 Sep 2026 &middot; Updated Dec 2026</span>
     <h1>How accurately does document AI read handwritten forms?</h1>
     <p class="byline">Theo Leslie &middot; 4 min read</p>
   </div>
@@ -257,8 +260,8 @@
   <a class="art-back" href="research-through-a-data-lens.html">&larr; Research through a data lens</a>
 
   <p class="standfirst">Close to a careful person on free text, less well on handwritten tables, and wrong in ways that are harder to spot. An August 2026 benchmark tested 18 models on 500 real handwritten documents. The best scored 71.85 on a composite of text, table and formula measures, against 77.09 for people transcribing the same pages in one pass. It beat them on text and trailed them by over 14 points on tables. More of its errors were plausible substitutions: 66.56% of its table errors, against 34.48% of the humans'.</p>
-  <h2>What the usual answer says</h2>
-  <p>The usual answer gives 80 to 99% accuracy for handwritten forms, depending on legibility, with human review of low-confidence fields. Vendor pages at the top of the search repeat figures in that range, usually without saying what was counted or how. The research is more useful because it says both.</p>
+  <h2>Vendor accuracy figures of 80 to 99%</h2>
+  <p>Most pages give 80 to 99% accuracy for handwritten forms, depending on legibility, with human review of low-confidence fields. Vendors repeat figures in that range, usually without saying what they counted or how. The research is more useful because it says both.</p>
   <figure class="art-fig">
   <svg viewBox="0 0 720 250" role="img" aria-label="Two panels from the 2026 benchmark: the best model scored 71.85 overall against 77.09 for single-pass humans, ahead on text and behind on tables by over 14 points; 66.56% of its table errors were prior-driven against 34.48% for humans">
     <g font-family="Archivo, sans-serif">
@@ -287,19 +290,19 @@
 </figure>
   <h2>What the 2026 benchmark found</h2>
   <p>WildHandBench, by Zhang and colleagues (<a href="https://arxiv.org/abs/2608.22959" target="_blank" rel="noopener">arXiv 2608.22959</a>), covers free text, tables and formulas from nine real-world settings, forms among them. Its documents are 66.6% Simplified Chinese and 28.6% English. The authors say it "should not be interpreted as a population-level estimate of handwritten OCR performance".</p>
-  <p>The 71.85 is an average of three scores: a text edit-distance score, a table similarity score and a formula score. It is not a share of fields read correctly. The paper contrasts it with 96.34% for the top model on a separate printed-document benchmark, a different set of pages.</p>
-  <p>Against people, "the relatively modest gap indicates that wild handwriting challenges humans and models alike". On text, "the best model actually surpasses humans". Tables were the weak point. The best table score "indicates nearly 40% structural and content mismatch", and humans led on tables by more than 14 points.</p>
+  <p>The 71.85 is an average of three scores: a text edit-distance score, a table similarity score and a formula score. So it doesn't give the share of fields read correctly. The paper contrasts it with 96.34% for the top model on a separate printed-document benchmark, a different set of pages.</p>
+  <p>Against people, "the relatively modest gap indicates that wild handwriting challenges humans and models alike". On text, "the best model actually surpasses humans". The models did worst on tables. The best table score "indicates nearly 40% structural and content mismatch", and humans led on tables by more than 14 points.</p>
   <p>The authors also classified each error by whether it came from the image or from the model's expectations. Models tend toward "generating fluent but visually unsupported output where humans tend toward conservative partial transcriptions". They add a caution: a high prior-driven rate "does not mean a model is less reliable, only that its errors are more systematic". Compact, OCR-focused models had the lowest rates and made more visible misreadings.</p>
   <h2>A test on real forms</h2>
   <p>Businessware Technologies, a document-processing developer with an interest in the result, published a <a href="https://www.businesswaretech.com/blog/handwritten-form-recognition-benchmark-accuracy-cost-and-performance-comparison-of-leading-ai-models" target="_blank" rel="noopener">January 2026 benchmark</a> scored field by field on 10 real hand-filled forms. A field counted as correct at 80% text similarity, but was marked wrong when errors hit names, dates, IDs or phone numbers. Its conclusion: "Even the best models rarely exceed 95% business-level accuracy". Ten forms is a small sample, and the company doesn't publish per-field results.</p>
   <h2>The 2025 study</h2>
   <p>A <a href="https://arxiv.org/abs/2503.15195" target="_blank" rel="noopener">2025 benchmark by Crosilla, Klic and Colavizza</a> found general models "achieve excellent results in recognizing modern handwriting", mostly clean lines of European-language text. It also found that the models, the 2024 generation, "demonstrate limited ability to autonomously correct errors in zero-shot transcriptions". Clean modern lines are easier than degraded pages with ruled tables, which is how the two benchmarks can both be right.</p>
-  <h2>Reading it through a data lens</h2>
-  <p>Timber forms are mostly tables of numbers, which is the harder case in the 2026 results. The error type matters. A garbled field gets noticed. A 7 read as a 1 in a column of diameters, or a volume that fits the rows above, does not. For numbers, a plain similarity threshold is too lenient: one wrong digit in a five-digit number still scores 80%.</p>
-  <p>In our view, the useful checks sit outside the page. Columns should add to the written totals and stay within physical ranges. Better still, each form should agree with another record of the same load, such as its weighbridge weight.</p>
+  <h2>What this means for timber forms</h2>
+  <p>Timber forms are mostly tables of numbers, which is the harder case in the 2026 results. People notice a garbled field. They are much less likely to notice a 7 read as a 1 in a column of diameters, or a wrong volume that fits the rows above. For numbers, a plain similarity threshold is too lenient: one wrong digit in a five-digit number still scores 80%.</p>
+  <p>In our view, the useful checks use records outside the page. Columns should add to the written totals and stay within physical ranges. Better still, each form should agree with another record of the same load, such as its weighbridge weight.</p>
   <p>The strongest objection is that timber forms are the easy case: labelled fields, digits only, a small vocabulary and known ranges. That may be right. Neither benchmark tested timber forms, so the only way to know is to key a sample of a business's own sheets by hand and compare field by field, scoring numbers exactly.</p>
-  <h2>When it doesn't apply</h2>
-  <p>Forms typed or filled in on screen sit in the printed range, where accuracy is far higher. In our judgement, tick boxes and single-digit boxes are easier than free handwriting or ruled tables.</p>
+  <h2>Typed forms and tick boxes</h2>
+  <p>Forms typed or filled in on screen fall in the printed range, where accuracy is far higher. In our judgement, tick boxes and single-digit boxes are easier than free handwriting or ruled tables.</p>
   <p><a href="../operations-teams.html">Quarri for operations teams</a> is built for the people running the crews, the lines and the yard.</p>
 
   <aside class="art-related"><h2>Related reading</h2><ul><li><a href="../insights/can-harvester-data-predict-productivity-what-the-studies-found.html">Can harvester data predict productivity? What the studies found</a></li><li><a href="../insights/what-is-data-integration-worth-to-a-manufacturer-what-studies-measured.html">What is data integration worth to a manufacturer? What studies measured</a></li><li><a href="../insights/how-do-you-keep-reports-trustworthy-when-the-underlying-data-changes.html">How do you keep reports trustworthy when the underlying data changes?</a></li></ul></aside>
@@ -328,8 +331,8 @@
 <section class="on-dark cta cta-forest" style="background-image:url('../images/opt/pexels-nc-farm-bureau-mark-12278574.webp')">
   <div class="container">
     <h2 class="display reveal">See it on <span class="coral">your own data.</span></h2>
-    <p class="lead reveal d1">Live in two weeks, on the systems you already run.</p>
-    <div class="hero-cta reveal d2"><a href="../book-a-demo.html" class="btn btn-primary">Request a demo <span class="arw">&rarr;</span></a></div>
+    <p class="lead reveal d1">Quarri live on your ERP within 30 days.</p>
+    <div class="hero-cta reveal d2"><a href="../book-a-demo.html" class="btn btn-primary">Book a call <span class="arw">&rarr;</span></a></div>
   </div>
 </section>
 
@@ -343,9 +346,10 @@
       <div>
         <h4>Platform</h4>
         <ul>
-          <li><a href="../index.html#platform">Modules</a></li>
+          <li><a href="../platform.html">Quarri Platform</a></li>
           <li><a href="../how-it-works.html">How We Work</a></li>
           <li><a href="../security.html">Security</a></li>
+          <li><a href="../pricing.html">Pricing</a></li>
         </ul>
       </div>
       <div>
@@ -354,17 +358,24 @@
           <li><a href="../forest-management.html">Forest Management</a></li>
           <li><a href="../sawmills.html">Sawmills</a></li>
           <li><a href="../wood-products.html">Wood Products</a></li>
+          <li><a href="../pulp-paper-packaging.html">Pulp, Paper &amp; Packaging</a></li>
+          <li><a href="../finance-and-strategy-teams.html">Finance &amp; Strategy</a></li>
+          <li><a href="../operations-teams.html">Operations</a></li>
         </ul>
       </div>
       <div>
         <h4>Company</h4>
         <ul>
           <li><a href="../about.html">About</a></li>
+          <li><a href="../case-studies.html">Case studies</a></li>
           <li><a href="../insights.html">Insights</a></li>
-          <li><a href="../pricing.html">Pricing</a></li>
           <li><a href="../faq.html">FAQ</a></li>
-          <li><a href="../book-a-demo.html">Request a demo</a></li>
-          <li><a href="https://app.quarri.ai/signup">Start free</a></li>
+          <li><a href="../support.html">Support</a></li>
+          <li><a href="../book-a-demo.html">Book a call</a></li>
+          <li><a href="https://app.quarri.ai/signup">Try Quarri free</a></li>
+          <li><a href="../privacy.html">Privacy</a></li>
+          <li><a href="../terms.html">Terms</a></li>
+          <li><a href="../free-tier-terms.html">Free tier terms</a></li>
           <li><a href="https://www.linkedin.com/company/quarri" rel="me noopener" target="_blank">LinkedIn</a></li>
         </ul>
       </div>
@@ -387,7 +398,7 @@
   } else { els.forEach(function(e){e.classList.add('in')}); }
 })();
 </script>
-<script src="../assets/consent.js?v=153" defer></script>
-<script src="../assets/blueprint.js?v=153" defer></script>
+<script src="../assets/consent.js?v=245" defer></script>
+<script src="../assets/blueprint.js?v=245" defer></script>
 </body>
 </html>

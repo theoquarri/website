@@ -35,8 +35,9 @@
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap"></noscript>
-<link rel="stylesheet" href="../styles.css?v=153">
-<link rel="stylesheet" href="../components.css?v=153">
+<link rel="stylesheet" href="../styles.css?v=245">
+<link rel="stylesheet" href="../components.css?v=245">
+<meta name="quarri-modified" content="2026-12-17">
 <meta name="quarri-corpus" content="article">
 <meta name="quarri-section" content="Data practice">
 <meta name="quarri-section-url" content="https://quarri.ai/insights/data-practice.html">
@@ -46,6 +47,7 @@
 <meta name="quarri-hero" content="https://quarri.ai/images/opt/stump-growth-rings.webp">
 <meta name="quarri-hero-alt" content="Weathered tree stump showing its annual growth rings">
 <link rel="preload" as="image" href="../images/opt/stump-growth-rings.webp" fetchpriority="high">
+<script src="../assets/slide.js?v=245"></script>
 
 <script type="application/ld+json" id="quarri-schema">
 {
@@ -155,7 +157,8 @@
       "breadcrumb": {
         "@id": "https://quarri.ai/insights/how-do-you-keep-reports-trustworthy-when-the-underlying-data-changes.html#breadcrumb"
       },
-      "datePublished": "2026-09-28"
+      "datePublished": "2026-09-28",
+      "dateModified": "2026-12-17"
     },
     {
       "@type": "Person",
@@ -211,8 +214,8 @@
       <div class="nav-group">
         <a href="../how-it-works.html" tabindex="0" data-t="open" onclick="if(innerWidth<=1080){event.preventDefault();this.parentNode.classList.toggle(this.dataset.t)}">How it works</a>
         <div class="nav-pop">
-          <a class="np-ic" href="../index.html#platform"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
-          <a class="np-ic" href="../how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">A layer, not a migration</span></a>
+          <a class="np-ic" href="../platform.html"><span class="ic ic-quarri-platform" aria-hidden="true"></span><span class="np-t">Quarri Platform</span><span class="np-s">What Quarri does</span></a>
+          <a class="np-ic" href="../how-it-works.html"><span class="ic ic-how-we-work" aria-hidden="true"></span><span class="np-t">How We Work</span><span class="np-s">From first connection to training</span></a>
         </div>
       </div>
       <div class="nav-group">
@@ -239,15 +242,15 @@
         </div>
       </div>
       <a href="../about.html">About</a>
-      <a href="https://app.quarri.ai/signup" class="nav-login">Sign in</a>
-      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Start free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="../book-a-demo.html">Request a demo <span class="arw" aria-hidden="true">&rarr;</span></a></span>
+      <a href="https://app.quarri.ai/login" class="nav-login">Sign in</a>
+      <span class="nav-pair"><a href="https://app.quarri.ai/signup">Try Quarri free <span class="arw" aria-hidden="true">&rarr;</span></a><a href="../book-a-demo.html">Book a call <span class="arw" aria-hidden="true">&rarr;</span></a></span>
     </nav>
   </div>
 </header>
 
 <div role="img" aria-label="Weathered tree stump showing its annual growth rings" class="art-hero" style="background-image:url('../images/opt/stump-growth-rings.webp')">
   <div class="in">
-    <span class="meta">Data practice &middot; 28 Sep 2026</span>
+    <span class="meta">Data practice &middot; 28 Sep 2026 &middot; Updated Dec 2026</span>
     <h1>How do you keep reports trustworthy when the underlying data changes?</h1>
     <p class="byline">Theo Leslie &middot; 4 min read</p>
   </div>
@@ -257,8 +260,8 @@
   <a class="art-back" href="data-practice.html">&larr; Data practice</a>
 
   <p class="standfirst">Say what each report knew and when, and mark which figures are settled and which are still provisional. Keep enough history to reproduce a past report as issued, and explain every difference since. The accounts have period close for this: once a month is closed, late items go into the current period. Management reports on operational data, such as the last few days' harvest, the current month's stumpage or accruals waiting for invoices, move legitimately as documents arrive. A report that silently shows a different figure for last month than it did last week loses trust, even when the new figure is right. A line such as <em>as at 5 September; up since last issue, from late tickets and a rate correction</em> keeps it.</p>
-  <h2>What the usual answer says</h2>
-  <p>The usual advice is to validate data quality, keep audit trails, give each metric an owner and a definition, and flag metrics that moved more than expected. One guide adds the right instinct: distinguish corrected numbers from figures that remain uncertain. All useful. It rarely says how to do that in a report people read every week.</p>
+  <h2>Data quality checks and audit trails</h2>
+  <p>The usual advice is to validate data quality, keep audit trails, give each metric an owner and a definition, and flag metrics that moved more than expected. One guide adds the right instinct: distinguish corrected numbers from figures that remain uncertain. They rarely say how to do that in a report people read every week.</p>
   <figure class="art-fig">
   <svg viewBox="0 0 720 280" role="img" aria-label="Illustrative: a monthly stumpage figure as first issued, provisional, and as it stands today, settled, with the difference explained by dated changes: late tickets, a rate correction and a late settlement">
     <defs><marker id="ah-105" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#888888"/></marker></defs>
@@ -296,13 +299,13 @@
   <h2>Keep history, and know how long</h2>
   <p>Not every source system keeps old values. The company behind dbt, which sells data transformation software, notes in its <a href="https://docs.getdbt.com/docs/build/snapshots" target="_blank" rel="noopener">documentation on snapshots</a>: "While some source data systems are built in a way that makes accessing historical data possible, this is not always the case." Its snapshots exist because "Analysts often need to 'look back in time' at previous data states in their mutable tables", and record each version of a row with the dates it was valid.</p>
   <p>Open table formats go further. The Apache Iceberg <a href="https://iceberg.apache.org/docs/latest/spark-queries/" target="_blank" rel="noopener">documentation</a> describes "time travel in SQL queries using TIMESTAMP AS OF or VERSION AS OF clauses". A report can then be rerun against the data as it stood when it was issued. That lasts only while the old snapshots are kept; they are commonly expired to save storage, so set the retention to match how long reports need to be reproducible.</p>
-  <h2>Settled or provisional</h2>
+  <h2>Mark figures as settled or provisional</h2>
   <p>Mark each figure in a report as settled or provisional, based on whether all its expected documents have arrived. Harvest volumes for the last few days, stumpage for the current month and costs still carried as accruals will usually be provisional; closed months should be settled. Readers then know which numbers to act on and which to watch, and whoever prepares the next issue knows where to look for changes.</p>
   <p>The flag needs a rule for what counts as expected. For harvest, it can be a ticket for every load in the trip record. For stumpage, a settlement for every active contract in the month. For costs, an invoice for every accrual. When the last expected document arrives and matches, the figure turns settled. Documents that arrive after that are the ones worth a line in the difference section.</p>
   <p>Then add a short section to each issue on what changed since the last one. Say which figures moved, by how much, and why: late tickets, a correction, a rate change or a reclassification.</p>
-  <h2>Where AI helps</h2>
+  <h2>Using AI to explain what moved</h2>
   <p>Given the report as issued, the report now and the data history, AI can list what moved and trace each change to the records behind it. That is the tedious part of writing the difference section. It works for changes that come from records. It can't explain a change that comes from a revised definition unless the definitions are versioned too.</p>
-  <h2>When it doesn't apply</h2>
+  <h2>Reports that don't need a difference section</h2>
   <p>One-off analyses that no one will compare with a later version need less of this. Figures from closed and audited periods need only the cut-off. And a business whose management reports come only from the closed accounts can rely on period close. A locked PDF of each issue reproduces those reports well enough. It can't explain the differences.</p>
   <p><a href="../finance-and-strategy-teams.html">Quarri for finance and strategy teams</a> is built for the people who close the month, explain the margin and answer the board.</p>
 
@@ -332,8 +335,8 @@
 <section class="on-dark cta cta-forest" style="background-image:url('../images/opt/pexels-nc-farm-bureau-mark-12278574.webp')">
   <div class="container">
     <h2 class="display reveal">See it on <span class="coral">your own data.</span></h2>
-    <p class="lead reveal d1">Live in two weeks, on the systems you already run.</p>
-    <div class="hero-cta reveal d2"><a href="../book-a-demo.html" class="btn btn-primary">Request a demo <span class="arw">&rarr;</span></a></div>
+    <p class="lead reveal d1">Quarri live on your ERP within 30 days.</p>
+    <div class="hero-cta reveal d2"><a href="../book-a-demo.html" class="btn btn-primary">Book a call <span class="arw">&rarr;</span></a></div>
   </div>
 </section>
 
@@ -347,9 +350,10 @@
       <div>
         <h4>Platform</h4>
         <ul>
-          <li><a href="../index.html#platform">Modules</a></li>
+          <li><a href="../platform.html">Quarri Platform</a></li>
           <li><a href="../how-it-works.html">How We Work</a></li>
           <li><a href="../security.html">Security</a></li>
+          <li><a href="../pricing.html">Pricing</a></li>
         </ul>
       </div>
       <div>
@@ -358,17 +362,24 @@
           <li><a href="../forest-management.html">Forest Management</a></li>
           <li><a href="../sawmills.html">Sawmills</a></li>
           <li><a href="../wood-products.html">Wood Products</a></li>
+          <li><a href="../pulp-paper-packaging.html">Pulp, Paper &amp; Packaging</a></li>
+          <li><a href="../finance-and-strategy-teams.html">Finance &amp; Strategy</a></li>
+          <li><a href="../operations-teams.html">Operations</a></li>
         </ul>
       </div>
       <div>
         <h4>Company</h4>
         <ul>
           <li><a href="../about.html">About</a></li>
+          <li><a href="../case-studies.html">Case studies</a></li>
           <li><a href="../insights.html">Insights</a></li>
-          <li><a href="../pricing.html">Pricing</a></li>
           <li><a href="../faq.html">FAQ</a></li>
-          <li><a href="../book-a-demo.html">Request a demo</a></li>
-          <li><a href="https://app.quarri.ai/signup">Start free</a></li>
+          <li><a href="../support.html">Support</a></li>
+          <li><a href="../book-a-demo.html">Book a call</a></li>
+          <li><a href="https://app.quarri.ai/signup">Try Quarri free</a></li>
+          <li><a href="../privacy.html">Privacy</a></li>
+          <li><a href="../terms.html">Terms</a></li>
+          <li><a href="../free-tier-terms.html">Free tier terms</a></li>
           <li><a href="https://www.linkedin.com/company/quarri" rel="me noopener" target="_blank">LinkedIn</a></li>
         </ul>
       </div>
@@ -391,7 +402,7 @@
   } else { els.forEach(function(e){e.classList.add('in')}); }
 })();
 </script>
-<script src="../assets/consent.js?v=153" defer></script>
-<script src="../assets/blueprint.js?v=153" defer></script>
+<script src="../assets/consent.js?v=245" defer></script>
+<script src="../assets/blueprint.js?v=245" defer></script>
 </body>
 </html>
